@@ -12131,5 +12131,115 @@
     "end": 21.529
    }
   ]
+ },
+ {
+  "file": "s2/audio/vc/m01-vc-1.mp3",
+  "text": "Mi tío pintó un paisaje muy bonito.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 2.8,
+  "transcript": "Mi tío pintó un paisaje muy bonito.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/vc/m01-vc-2.mp3",
+  "text": "Mi bisabuelo nació en Puebla.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 2.08,
+  "transcript": "Mi bisabuelo nació en Puebla.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/vc/m01-vc-3.mp3",
+  "text": "Hace muchos años, mi familia se mudó a Monterrey.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 3.28,
+  "transcript": "Hace muchos años, mi familia se mudó a Monterrey.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/vc/m01-vc-4.mp3",
+  "text": "Mi nieta encontró una moneda en el baúl.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 2.64,
+  "transcript": "Mi nieta encontró una moneda en el baúl.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/vc/m01-vc-5.mp3",
+  "text": "El pintor hizo un dibujo en su cuaderno de viaje.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 3.28,
+  "transcript": "El pintor hizo un dibujo en su cuaderno de viaje.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/vc/m01-vc-6.mp3",
+  "text": "Mi tía se cayó en la calle.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 2.0,
+  "transcript": "Mi tía se cayó en la calle.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/gq/m01-gq-1.mp3",
+  "text": "Ayer mi hermano se cayó en el parque.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 2.48,
+  "transcript": "Ayer mi hermano se cayó en el parque.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/gq/m01-gq-2.mp3",
+  "text": "Mis abuelos construyeron una casa en Puebla.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 2.8,
+  "transcript": "Mis abuelos construyeron una casa en Puebla.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/gq/m01-gq-3.mp3",
+  "text": "Anoche, mi nieta oyó una historia muy bonita.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 3.52,
+  "transcript": "Anoche, mi nieta oyó una historia muy bonita.",
+  "ok": true
+ },
+ {
+  "file": "s2/audio/gq/m01-gq-4.mp3",
+  "text": "En el restaurante, mis primos pidieron tacos.",
+  "voice": "Perla (e2O1QWPjCgelcidmwXnM)",
+  "model": "eleven_v4",
+  "flow": "POJDPerfevickQkPIHmV",
+  "use": "Canvas M1 quiz",
+  "duration_secs": 3.12,
+  "transcript": "En el restaurante, mis primos pidieron tacos.",
+  "ok": true
  }
 ]
