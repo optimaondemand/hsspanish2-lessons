@@ -1,0 +1,33 @@
+Dining room for "El baúl de los recuerdos · ¿Quién fue?" (Spanish 2 S2, Lesson 1.03), used by quienfue.js
+==========================================================================================================
+
+All files here come from Poly Haven (https://polyhaven.com), licensed CC0 (public domain, no attribution
+required; credited here anyway). Downloaded 2026-12-08 at 1k resolution. The three models were packed from
+Poly Haven's 1k glTF (model + 1k JPEG textures) into single .glb files, otherwise unchanged. In the game the
+chair and table colours are tinted to a darker wood; the table is scaled down to a 0.76 m dining height.
+
+  painted_wooden_chair_01.glb   "Painted Wooden Chair 01" by Kuutti Siitonen
+                                https://polyhaven.com/a/painted_wooden_chair_01
+  painted_wooden_table.glb      "Painted Wooden Table" by Kirill Sannikov
+                                https://polyhaven.com/a/painted_wooden_table
+  treasure_chest.glb            "Treasure Chest" by Rico Cilliers (used as el baúl, the old trunk; the lid is
+                                a separate node and is opened in code)
+                                https://polyhaven.com/a/treasure_chest
+  tex/plank_flooring_02_*.jpg   "Plank Flooring 02" by Dario Barresi, Dimitrios Savva (diffuse + normal)
+                                https://polyhaven.com/a/plank_flooring_02
+  tex/beige_wall_001_*.jpg      "Beige Wall 001" by Dimitrios Savva, Rico Cilliers (diffuse + normal)
+                                https://polyhaven.com/a/beige_wall_001
+
+License: CC0 1.0 Universal, https://creativecommons.org/publicdomain/zero/1.0/  (Poly Haven license page:
+https://polyhaven.com/license)
+
+The people (lib/people/) are Microsoft Rocketbox (MIT), see lib/people/README.txt. The two paintings on the
+wall and Martina the cat come from the course's own image folders (see their credits there).
+
+Martina, the 3D cat (added 2026-12-08)
+  martina/martina-fur.png, martina-head.png, martina-bandana.png: original textures drawn for this course with PIL
+  (orange tabby stripes, cream chest, yellow bee bandana, after the course's own Martina drawings). The cat's shape
+  and her poses and movements (v2: walking, jumping onto furniture, washing, sitting, sleeping curled up) are built in
+  code in quienfue.js. No third-party model is used:
+  no suitable rigged cat under CC0, CC BY, CC BY-SA or MIT was found (Quaternius packs have no cat; the Sketchfab cats
+  found were personal-use or store items).

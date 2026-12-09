@@ -1,0 +1,13 @@
+martina-blender.glb: Martina, the course's cat guide, as a rigged 3D model.
+Original work built for Optima Academy Online (Spanish 2) in Blender 5.2 from scripts (no third-party
+models, textures or assets). Design follows the course's approved 2D Martina drawings.
+Rebuild scripts: OneDrive .../HSSpanish2 0708350/02_Design/guides/3d-martina/source/ (run mc.py, then
+blender -b -P main.py, then export.py).
+
+Contents: meshes Martina_body (baked fur texture), Martina_face (lids, nose, mouth; vertex colours),
+Martina_eyes, Martina_bandana; 29-joint skin. Faces -Z in Blender = +Z in three.js; paws on y = 0;
+about 0.94 units tall (ear tip) standing.
+Animations (30 fps): idle (4 s loop, breathing, tail sway, ear twitch, blink), walk (1 s loop, in place;
+move her at 0.242 units/s for no foot sliding), sit (4 s loop, breathing, tail flick, blink),
+jump (40 frames, one-shot: crouch, leap 0.34 up, land), sleep (4 s loop, curled, eyes closed, breathing),
+celebrate (1 s loop, happy hop).

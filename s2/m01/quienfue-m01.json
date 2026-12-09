@@ -1,0 +1,349 @@
+{
+  "id": "quienfue-m01",
+  "title": "El baúl de los recuerdos",
+  "subtitle": "¿Quién fue?",
+  "where": "Spanish 2 · Módulo 1 · Lección 1.03",
+  "notes": "All paths are relative to the s2/ folder. window: an image path for the window view, or null for a plain bright sky and street.",
+  "audioBase": "audio/juego/",
+  "window": null,
+  "paintings": [
+    {
+      "img": "m01/img/velasco-valle.jpg",
+      "wall": "back",
+      "x": -1.2,
+      "w": 1.5
+    },
+    {
+      "img": "m01/img/vocab/paisaje.jpg",
+      "wall": "left",
+      "x": 0.6,
+      "w": 1.0
+    }
+  ],
+  "cat": {
+    "img": "img/guides/martina-duerme.png",
+    "purr": "audio/martina/ronroneo.mp3"
+  },
+  "people": [
+    {
+      "id": "tomas",
+      "name": "Tomás",
+      "word": "el bisabuelo",
+      "model": "rb-bisabuelo",
+      "seat": "head",
+      "intro": {
+        "es": "Soy Tomás. Soy el padre de Lupe y el bisabuelo de Diego y Sofía.",
+        "clip": "m01-intro-tomas.mp3"
+      }
+    },
+    {
+      "id": "lupe",
+      "name": "Lupe",
+      "word": "la abuela",
+      "model": "rb-abuela",
+      "seat": "foot",
+      "narrator": true,
+      "intro": {
+        "es": "Soy Lupe, la hija de Tomás. Soy la abuela de Diego y Sofía.",
+        "clip": "m01-intro-lupe.mp3"
+      }
+    },
+    {
+      "id": "pablo",
+      "name": "Pablo",
+      "word": "el tío",
+      "model": "rb-tio",
+      "seat": "back1",
+      "intro": {
+        "es": "Soy Pablo, el hijo de Lupe. Soy el tío de Diego y Sofía.",
+        "clip": "m01-intro-pablo.mp3"
+      }
+    },
+    {
+      "id": "rosa",
+      "name": "Rosa",
+      "word": "la tía",
+      "model": "rb-tia",
+      "seat": "back2",
+      "intro": {
+        "es": "Soy Rosa, la hija de Lupe. Soy la tía de Diego y Sofía.",
+        "clip": "m01-intro-rosa.mp3"
+      }
+    },
+    {
+      "id": "diego",
+      "name": "Diego",
+      "word": "el nieto",
+      "model": "rb-nieto",
+      "seat": "front1",
+      "intro": {
+        "es": "Soy Diego, el nieto de Lupe. Sofía es mi hermana.",
+        "clip": "m01-intro-diego.mp3"
+      }
+    },
+    {
+      "id": "sofia",
+      "name": "Sofía",
+      "word": "la nieta",
+      "model": "rb-nieta",
+      "seat": "front2",
+      "intro": {
+        "es": "Soy Sofía, la nieta de Lupe. Diego es mi hermano.",
+        "clip": "m01-intro-sofia.mp3"
+      }
+    }
+  ],
+  "objects": [
+    {
+      "id": "carta",
+      "es": "la carta",
+      "en": "the letter",
+      "owners": [
+        "rosa"
+      ],
+      "memory": "La tía de Diego leyó esta carta muchas veces.",
+      "clip": "m01-mem-carta.mp3",
+      "hint": "La tía de Diego: who is Diego's aunt? Listen to the introductions again.",
+      "blank": "La tía de Diego ___ esta carta muchas veces.",
+      "options": [
+        "leyó",
+        "leyeron",
+        "leí"
+      ],
+      "verb": "leer"
+    },
+    {
+      "id": "cuaderno",
+      "es": "el cuaderno de viaje",
+      "en": "the travel sketchbook",
+      "owners": [
+        "tomas"
+      ],
+      "memory": "El bisabuelo de Sofía fue pintor y dibujó en este cuaderno de viaje.",
+      "clip": "m01-mem-cuaderno.mp3",
+      "hint": "El bisabuelo de Sofía: who is Sofía's great grandfather? Fue means 'was' here.",
+      "blank": "El bisabuelo de Sofía ___ pintor y dibujó en este cuaderno de viaje.",
+      "options": [
+        "fue",
+        "fui",
+        "fueron"
+      ],
+      "verb": "ser"
+    },
+    {
+      "id": "moneda",
+      "es": "la moneda",
+      "en": "the coin",
+      "owners": [
+        "diego",
+        "sofia"
+      ],
+      "memory": "Los nietos de Lupe se cayeron en la calle y encontraron esta moneda.",
+      "clip": "m01-mem-moneda.mp3",
+      "hint": "Los nietos de Lupe: Lupe's grandchildren. Se cayeron ends in “ron”: more than one person.",
+      "blank": "Los nietos de Lupe se ___ en la calle y encontraron esta moneda.",
+      "options": [
+        "cayeron",
+        "cayó",
+        "caí"
+      ],
+      "verb": "caerse"
+    },
+    {
+      "id": "panuelo",
+      "es": "el pañuelo",
+      "en": "the handkerchief",
+      "owners": [
+        "lupe"
+      ],
+      "memory": "Yo oí música en una fiesta y bailé con este pañuelo.",
+      "clip": "m01-mem-panuelo.mp3",
+      "hint": "Yo means the person speaking. Whose voice is this? You heard it when you met the family.",
+      "blank": "Yo ___ música en una fiesta y bailé con este pañuelo.",
+      "options": [
+        "oí",
+        "oyó",
+        "oyeron"
+      ],
+      "verb": "oir",
+      "speaker": "lupe"
+    },
+    {
+      "id": "anillo",
+      "es": "el anillo",
+      "en": "the ring",
+      "owners": [
+        "pablo"
+      ],
+      "memory": "El tío de Sofía le dio este anillo a su novia.",
+      "clip": "m01-mem-anillo.mp3",
+      "hint": "El tío de Sofía: who is Sofía's uncle? Listen to the introductions again.",
+      "blank": "El tío de Sofía le ___ este anillo a su novia.",
+      "options": [
+        "dio",
+        "di",
+        "dieron"
+      ],
+      "verb": "dar"
+    },
+    {
+      "id": "dibujo",
+      "es": "el dibujo",
+      "en": "the drawing",
+      "owners": [
+        "sofia"
+      ],
+      "memory": "La nieta de Lupe hizo este dibujo de la casa.",
+      "clip": "m01-mem-dibujo.mp3",
+      "hint": "La nieta de Lupe: Lupe's granddaughter, one girl.",
+      "blank": "La nieta de Lupe ___ este dibujo de la casa.",
+      "options": [
+        "hizo",
+        "hice",
+        "hicieron"
+      ],
+      "verb": "hacer"
+    },
+    {
+      "id": "foto",
+      "es": "la foto",
+      "en": "the photo",
+      "owners": [
+        "tomas"
+      ],
+      "memory": "El padre de Lupe construyó la casa de esta foto.",
+      "clip": "m01-mem-foto.mp3",
+      "hint": "El padre de Lupe: listen to the introductions again. Who is Lupe's father?",
+      "blank": "El padre de Lupe ___ la casa de esta foto.",
+      "options": [
+        "construyó",
+        "construí",
+        "construyeron"
+      ],
+      "verb": "construir"
+    },
+    {
+      "id": "libro",
+      "es": "el libro",
+      "en": "the book",
+      "owners": [
+        "diego"
+      ],
+      "memory": "El hermano de Sofía leyó este libro y no durmió en toda la noche.",
+      "clip": "m01-mem-libro.mp3",
+      "hint": "El hermano de Sofía: Sofía's brother.",
+      "blank": "El hermano de Sofía leyó este libro y no ___ en toda la noche.",
+      "options": [
+        "durmió",
+        "dormí",
+        "durmieron"
+      ],
+      "verb": "dormir"
+    }
+  ],
+  "persons": [
+    "yo",
+    "tú",
+    "él / ella / usted",
+    "nosotros / nosotras",
+    "ellos / ellas / ustedes"
+  ],
+  "verbs": {
+    "leer": {
+      "label": "LEER",
+      "title": "leer",
+      "forms": [
+        "leí",
+        "leíste",
+        "le[y]ó",
+        "leímos",
+        "le[y]eron"
+      ],
+      "note": "Between two vowels, i becomes y in the él and ellos forms."
+    },
+    "ser": {
+      "label": "SER / IR",
+      "title": "ser / ir",
+      "forms": [
+        "fui",
+        "fuiste",
+        "fue",
+        "fuimos",
+        "fueron"
+      ],
+      "note": "ser and ir share these forms: fue = he went / he was."
+    },
+    "caerse": {
+      "label": "CAERSE",
+      "title": "caerse",
+      "forms": [
+        "me caí",
+        "te caíste",
+        "se ca[y]ó",
+        "nos caímos",
+        "se ca[y]eron"
+      ],
+      "note": "Like leer: between two vowels, i becomes y in the él and ellos forms."
+    },
+    "oir": {
+      "label": "OÍR",
+      "title": "oír",
+      "forms": [
+        "oí",
+        "oíste",
+        "o[y]ó",
+        "oímos",
+        "o[y]eron"
+      ],
+      "note": "Like leer: between two vowels, i becomes y in the él and ellos forms."
+    },
+    "dar": {
+      "label": "DAR",
+      "title": "dar",
+      "forms": [
+        "di",
+        "diste",
+        "dio",
+        "dimos",
+        "dieron"
+      ],
+      "note": "No accents on these short forms."
+    },
+    "hacer": {
+      "label": "HACER",
+      "title": "hacer",
+      "forms": [
+        "h[i]ce",
+        "h[i]ciste",
+        "h[iz]o",
+        "h[i]cimos",
+        "h[i]cieron"
+      ],
+      "note": "The a becomes i in every form, and c becomes z in hizo to keep the sound."
+    },
+    "construir": {
+      "label": "CONSTRUIR",
+      "title": "construir",
+      "forms": [
+        "construí",
+        "construiste",
+        "constru[y]ó",
+        "construimos",
+        "constru[y]eron"
+      ],
+      "note": "Between two vowels, i becomes y in the él and ellos forms."
+    },
+    "dormir": {
+      "label": "DORMIR",
+      "title": "dormir",
+      "forms": [
+        "dormí",
+        "dormiste",
+        "d[u]rmió",
+        "dormimos",
+        "d[u]rmieron"
+      ],
+      "note": "o becomes u only in the él and ellos forms."
+    }
+  }
+}
