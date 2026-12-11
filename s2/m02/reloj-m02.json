@@ -1,0 +1,344 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 2 · present, preterite",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "anunciar": {
+   "present": [
+    "anuncio",
+    "anuncias",
+    "anuncia",
+    "anunciamos",
+    "anuncian"
+   ],
+   "preterite": [
+    "anuncié",
+    "anunciaste",
+    "anunció",
+    "anunciamos",
+    "anunciaron"
+   ]
+  },
+  "decir": {
+   "present": [
+    "digo",
+    "dices",
+    "dice",
+    "decimos",
+    "dicen"
+   ],
+   "preterite": [
+    "dije",
+    "dijiste",
+    "dijo",
+    "dijimos",
+    "dijeron"
+   ]
+  },
+  "traducir": {
+   "present": [
+    "traduzco",
+    "traduces",
+    "traduce",
+    "traducimos",
+    "traducen"
+   ],
+   "preterite": [
+    "traduje",
+    "tradujiste",
+    "tradujo",
+    "tradujimos",
+    "tradujeron"
+   ]
+  },
+  "estar": {
+   "present": [
+    "estoy",
+    "estás",
+    "está",
+    "estamos",
+    "están"
+   ],
+   "preterite": [
+    "estuve",
+    "estuviste",
+    "estuvo",
+    "estuvimos",
+    "estuvieron"
+   ]
+  },
+  "venir": {
+   "present": [
+    "vengo",
+    "vienes",
+    "viene",
+    "venimos",
+    "vienen"
+   ],
+   "preterite": [
+    "vine",
+    "viniste",
+    "vino",
+    "vinimos",
+    "vinieron"
+   ]
+  },
+  "traer": {
+   "present": [
+    "traigo",
+    "traes",
+    "trae",
+    "traemos",
+    "traen"
+   ],
+   "preterite": [
+    "traje",
+    "trajiste",
+    "trajo",
+    "trajimos",
+    "trajeron"
+   ]
+  },
+  "conducir": {
+   "present": [
+    "conduzco",
+    "conduces",
+    "conduce",
+    "conducimos",
+    "conducen"
+   ],
+   "preterite": [
+    "conduje",
+    "condujiste",
+    "condujo",
+    "condujimos",
+    "condujeron"
+   ]
+  },
+  "saber": {
+   "present": [
+    "sé",
+    "sabes",
+    "sabe",
+    "sabemos",
+    "saben"
+   ],
+   "preterite": [
+    "supe",
+    "supiste",
+    "supo",
+    "supimos",
+    "supieron"
+   ]
+  },
+  "poner": {
+   "present": [
+    "pongo",
+    "pones",
+    "pone",
+    "ponemos",
+    "ponen"
+   ],
+   "preterite": [
+    "puse",
+    "pusiste",
+    "puso",
+    "pusimos",
+    "pusieron"
+   ]
+  },
+  "querer": {
+   "present": [
+    "quiero",
+    "quieres",
+    "quiere",
+    "queremos",
+    "quieren"
+   ],
+   "preterite": [
+    "quise",
+    "quisiste",
+    "quiso",
+    "quisimos",
+    "quisieron"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer el periódico ___ la noticia.",
+   "verb": "anunciar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Yesterday the newspaper announced the news.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m02/anunciar-preterite-2.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy mis amigos ___ la verdad.",
+   "verb": "decir",
+   "tense": "present",
+   "p": 4,
+   "en": "Today my friends tell the truth.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m02/decir-present-5.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Anoche…",
+   "zone": "antes",
+   "s": "Anoche yo ___ la carta al inglés.",
+   "verb": "traducir",
+   "tense": "preterite",
+   "p": 0,
+   "en": "Last night I translated the letter into English.",
+   "why": "Anoche = last night: one finished action.",
+   "hint": "Anoche = last night: finished, in the past.",
+   "audio": "formas/m02/traducir-preterite-0.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Ahora…",
+   "zone": "ahora",
+   "s": "Ahora tú ___ en la casa de tu abuela.",
+   "verb": "estar",
+   "tense": "present",
+   "p": 1,
+   "en": "Now you are at your grandmother's house.",
+   "why": "Ahora = now.",
+   "hint": "Ahora = now: not the past, not the future.",
+   "audio": "formas/m02/estar-present-1.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "El año pasado…",
+   "zone": "antes",
+   "s": "El año pasado nosotros ___ a Puerto Rico.",
+   "verb": "venir",
+   "tense": "preterite",
+   "p": 3,
+   "en": "Last year we came to Puerto Rico.",
+   "why": "El año pasado = last year: finished.",
+   "hint": "Pasado = last: the action is over.",
+   "audio": "formas/m02/venir-preterite-3.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy yo ___ un regalo para mi madre.",
+   "verb": "traer",
+   "tense": "present",
+   "p": 0,
+   "en": "Today I bring a present for my mother.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m02/traer-present-0.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer mi tío ___ el carro a San Juan.",
+   "verb": "conducir",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Yesterday my uncle drove the car to San Juan.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m02/conducir-preterite-2.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Normalmente…",
+   "zone": "ahora",
+   "s": "Normalmente nosotros ___ la verdad.",
+   "verb": "decir",
+   "tense": "present",
+   "p": 3,
+   "en": "Usually we tell the truth.",
+   "why": "Normalmente = usually, today: a habit now.",
+   "hint": "Normalmente = usually: a habit in the present.",
+   "audio": "formas/m02/decir-present-3.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Anoche…",
+   "zone": "antes",
+   "s": "Anoche ellos ___ la noticia.",
+   "verb": "saber",
+   "tense": "preterite",
+   "p": 4,
+   "en": "Last night they found out the news.",
+   "why": "Anoche = last night: one finished action.",
+   "hint": "Anoche = last night: finished, in the past.",
+   "audio": "formas/m02/saber-preterite-5.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer tú ___ la mesa.",
+   "verb": "poner",
+   "tense": "preterite",
+   "p": 1,
+   "en": "Yesterday you set the table.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m02/poner-preterite-1.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy mi hermana no ___ ir a la escuela.",
+   "verb": "querer",
+   "tense": "present",
+   "p": 2,
+   "en": "Today my sister doesn't want to go to school.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m02/querer-present-2.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  }
+ ],
+ "gloss": {
+  "anunciar": "to announce",
+  "decir": "to say, to tell",
+  "traducir": "to translate",
+  "estar": "to be",
+  "venir": "to come",
+  "traer": "to bring",
+  "conducir": "to drive",
+  "saber": "to know",
+  "poner": "to put",
+  "querer": "to want"
+ }
+}

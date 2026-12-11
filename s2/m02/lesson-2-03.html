@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson 2.03 · Cuentos y noticias · Spanish 2</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet"><style>
+:root{--ink:#3b2a1a;--sepia:#6b5137;--terra:#a5482b;--teal:#2f6f73;--paper:#f6eedb;--paper2:#fbf6ea;--leather:#5a3a25;
+--rule:#d9c9a6;--muted:#6b5d4a;--tape:rgba(226,208,150,.85);--green:#2A9D5C;--serif:Garamond,'Palatino Linotype','Book Antiqua',Georgia,serif;
+--hand:'Caveat','Segoe Print','Bradley Hand',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc9;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);background-image:radial-gradient(ellipse at 12% 6%,rgba(47,111,115,.07),transparent 40%),radial-gradient(ellipse at 90% 30%,rgba(165,72,43,.06),transparent 45%);box-shadow:0 0 0 1px #d8c8a4,0 8px 30px rgba(59,42,26,.18)}
+.band{background:var(--leather);color:#f3e6cc;display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px dashed rgba(243,230,204,.35);position:relative}
+.band img{width:38px;height:38px}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.8;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.9}
+.hero{position:relative}
+.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.95)}
+.hero .tape{position:absolute;width:120px;height:30px;background:var(--tape);top:-10px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.hero .tape.l{left:40px}.hero .tape.r{right:40px;transform:rotate(5deg)}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(59,42,26,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+.titlecard h1{font-family:var(--serif);font-size:44px;line-height:1.1;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;gap:0;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--serif);font-size:30px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--hand);font-size:28px;color:var(--terra);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}
+.card p{margin:8px 0}
+.wash{background:linear-gradient(100deg,rgba(47,111,115,.10),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+ul.goals{margin:6px 0 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:#efe3c6;border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--sepia);margin-left:8px;vertical-align:middle}
+/* guides */
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}
+.guide img{flex:0 0 auto;height:170px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:18px;padding:14px 18px;font-size:18px;box-shadow:2px 3px 0 rgba(107,81,55,.25);margin-bottom:24px}
+.bubble:after{content:'';position:absolute;left:-14px;bottom:18px;border:7px solid transparent;border-right-color:var(--sepia)}
+.bubble .who{font-family:var(--hand);font-size:24px;color:var(--terra);display:block;line-height:1}
+.tip{display:flex;gap:14px;align-items:center;background:#fffaf0;border:2px dashed #e2c27a;border-radius:14px;padding:12px 16px;margin:20px 0}
+.tip img{height:96px;flex:0 0 auto}
+.tip .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.say,.listen{font-size:20px;background:#fff;border:1px solid var(--rule);border-radius:999px;width:40px;height:40px;cursor:pointer;vertical-align:middle}
+.say.playing,.listen.playing{background:#dff0ea;border-color:var(--teal)}
+.listen{width:auto;height:auto;padding:4px 12px;font-size:15px}
+/* sketchbook table */
+.tablewrap{overflow-x:auto}
+table.vt{border-collapse:collapse;width:100%;font-size:18px;background:#fffdf7}
+table.vt th{background:#efe3c6;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sepia);padding:10px 12px;text-align:left;border-bottom:2px solid var(--rule)}
+table.vt td{padding:10px 12px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.vt .pic{width:256px}
+table.vt .pic img{display:block;width:240px;height:180px;object-fit:cover;border:6px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+table.vt .pic small{display:block;font-size:11.5px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:6px}
+table.vt .es{font-size:22px;font-weight:bold;color:var(--ink)}
+table.vt .en{font-size:18px;font-weight:600;color:#2d2a26}
+table.vt .ex{font-size:17px}
+table.vt .ex i{display:block;color:var(--muted);font-size:15px}
+/* choice checks (optima-widget) */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer}
+.widget-options button:hover{border-color:var(--teal)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+.culture{background:linear-gradient(100deg,rgba(165,72,43,.10),rgba(165,72,43,.02) 60%,transparent);border-left:5px solid var(--terra)}
+.framed{float:right;width:300px;margin:4px 0 12px 20px;background:#fff;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(0,0,0,.2);transform:rotate(1.2deg)}
+.framed img{display:block;width:100%}.framed small{display:block;font-size:12px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:5px}
+.clear{clear:both}
+/* before you leave (David 2026-12-07 big two-step box) */
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px;box-shadow:0 4px 14px rgba(26,107,61,.15)}
+.leave h3{font-size:28px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .shot{margin:12px 0 4px;display:inline-block;position:relative;padding:10px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px}
+.leave .shot img{display:block;width:440px;max-width:100%;height:auto}
+.leave .ring{position:absolute;left:calc(14px + 1%);top:6px;width:calc(62% - 6px);height:calc(100% - 12px);border:4px solid #d62828;border-radius:12px;animation:lp 1.4s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.04)}}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px;animation:lb 1.2s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.leave .lucasok{float:right;height:150px;margin:-10px 0 0 12px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:16px 18px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.lnote>img{height:150px;flex:0 0 auto}
+.lnote .who{font-family:var(--hand);font-size:26px;color:var(--teal);display:block;line-height:1}
+.lnote h3{font-family:var(--serif);font-size:24px;margin:2px 0 8px}
+.lnote table{border-collapse:collapse;font-size:19px;margin:8px 0;background:#fff;width:100%}
+.lnote th{background:#e6f0ef;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;text-align:left}
+.lnote td{padding:8px 12px;border-bottom:1px solid #eadfc4}
+.lnote td b{color:var(--terra)}
+.dicho{display:flex;gap:14px;align-items:center;background:linear-gradient(100deg,#fff6e0,#fffaf0);border:2px solid #e2c27a;border-radius:14px;padding:12px 16px;margin:22px 0}
+.dicho img{height:110px;flex:0 0 auto}
+.dicho .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.dicho .es{font-family:var(--serif);font-size:26px;font-style:italic;font-weight:bold;color:var(--ink);display:block;margin:2px 0}
+.dicho .en{font-size:17px;color:#2d2a26}
+
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:12px 16px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.forms-panel.show{display:block}
+.forms-panel h4{font-family:var(--serif);font-size:21px;margin:0 0 6px}
+.forms-panel table{border-collapse:collapse;font-size:19px;background:#fff}
+.forms-panel td{padding:6px 14px;border-bottom:1px solid #eadfc4}.forms-panel td:first-child{color:var(--muted);font-size:16px}
+.forms-panel td b{color:var(--terra)}.forms-panel p{margin:8px 0 0;font-size:16px}
+</style><script defer src="../../shared/read-aloud/read-aloud.js?target=es"></script><style>
+.lnote td .say{width:34px;height:34px;font-size:16px}
+.lnote .forms td:first-child{color:var(--muted);width:42%}
+.lnote .forms td.f{font-size:21px;font-weight:bold}
+.mw-acc{margin:8px 0 6px;background:#fffdf7;border:1px dashed #c9b58a;border-radius:8px;padding:6px 12px 8px;max-width:560px}
+.mw-acc span{display:block;font-size:13px;color:var(--muted);font-style:italic}
+.mw-acc button{min-width:36px;font-size:19px;padding:3px 8px;margin:4px 4px 0 0;border:1px solid var(--rule);border-bottom:2px solid #c7922c;background:#fff;border-radius:6px;cursor:pointer;color:var(--ink)}
+.mw-acc button:hover{border-color:var(--teal)}
+ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}
+ol.typed li{margin:6px 0}
+ol.typed textarea{width:170px;max-width:100%;font:inherit;font-size:18px;padding:2px 8px;margin-left:8px;border:1px solid #9aa6b2;border-radius:4px;vertical-align:middle;resize:none;height:36px}
+.reveal-btn{background:var(--leather);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit}
+.reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}
+.reveal-body.show{display:block}
+.dlg{margin:10px 0;border:1px solid var(--rule);background:#fffdf7;border-radius:6px;padding:8px 14px}
+.dlg p{margin:0;padding:10px 0;font-size:19px;line-height:1.6;border-top:2px solid var(--rule)}.dlg p:first-child{border-top:0}.dlg .sp{display:inline-block;min-width:118px;font:700 17px "Segoe UI",Arial,sans-serif;color:#fff;background:var(--terra);border-radius:14px;padding:3px 12px;margin-right:12px;text-align:center;letter-spacing:.02em}
+.reading{font-family:var(--serif);font-size:23px;line-height:1.75;background:#fffdf7;border:1px solid var(--rule);border-radius:4px;padding:14px 20px;margin:8px 0}
+.speaker{display:block;width:fit-content;margin:30px 0 8px;padding:4px 16px;border-radius:16px;background:var(--terra);color:#fff;font:700 19px "Segoe UI",Arial,sans-serif;letter-spacing:.02em;position:relative}.speaker:first-child{margin-top:4px}.sp.c1,.speaker.c1{background:#a5482b}.sp.c2,.speaker.c2{background:#2f6f73}.sp.c3,.speaker.c3{background:#2b5d9b}.sp.c4,.speaker.c4{background:#6b4a8a}.sp.c5,.speaker.c5{background:#4f7a2e}.lectura:has(+ .speaker){position:relative}.lectura:has(+ .speaker)::after{content:"";position:absolute;left:0;right:0;bottom:-17px;border-top:2px solid var(--rule)}
+.assess{background:#fffdf7;border:1px solid var(--rule);border-top:5px solid var(--terra);border-radius:6px;padding:16px 20px;margin:16px 0}
+.assess h3{font-family:var(--serif);font-size:26px;margin:0 0 6px}
+.btn-canvas{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:bold;font-size:18px;padding:10px 20px;border-radius:8px;margin-top:8px}
+.btn-canvas:hover{background:#245a5d}
+table.rub{border-collapse:collapse;width:100%;font-size:17px;background:#fff;margin:8px 0}
+table.rub th{background:#efe3c6;color:var(--sepia);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;text-align:left}
+table.rub td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:top}
+table.rub td:first-child{font-weight:bold;width:22%}
+.virtue{background:linear-gradient(100deg,rgba(47,111,115,.12),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 12px 4px 6px;font-size:18px}
+.chips .say{width:32px;height:32px;font-size:15px;margin-right:4px}
+</style></head>
+<body>
+<div class="page">
+<div class="band" data-ra-skip><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Spanish 2 · Semester 2<br>Módulo 2 · Cuentos y noticias</span></div>
+<div class="hero" data-ra-skip><img class="paint" src="img/oller-banda.jpg" alt="Francisco Oller&#x27;s painting of a sugar estate in Puerto Rico: buildings, a tall chimney and green fields"><span class="tape l"></span><span class="tape r"></span></div>
+<div class="titlecard"><div class="kick">Spanish 2 · Módulo 2 · Cuentos y noticias (Stories and news)</div><h1>Quise, vine, hice</h1><div class="sub">The i verbs, and a game in the newsroom · Lesson 2.03 · Day 3 of 8 · about 50 minutes</div></div>
+<div class="caption">El cuaderno de viaje, página 2: Francisco Oller, <i>Hacienda Aurora</i>, about 1899 (public domain). A sugar estate in Puerto Rico, painted by Puerto Rico's great painter of the 1800s.</div>
+<div class="info"><div><span class="l">Quarter / Module</span><span class="v">Q3 · Módulo 2</span></div><div><span class="l">Lesson</span><span class="v">Lesson 2.03 · Day 3 of 8</span></div><div><span class="l">Topic</span><span class="v">querer, venir (and hacer) in the past · the game</span></div><div><span class="l">Country</span><span class="v">Puerto Rico and the Caribbean</span></div></div>
+<main>
+<div class="guide"><img src="../img/guides/lucas-hola.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>¡Hola otra vez! Hoy hay dos verbos nuevos y un juego en la sala de redacción de un periódico. ¡Vamos!<br><span style="font-size:16px;color:#6b5d4a">(Hi again! Today there are two new verbs and a game in a newspaper's newsroom. Let's go!)</span> <button class="listen" data-audio="guias/lucas-m02-hola-3.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<section class="card wash"><span class="kick">Today's focus</span><p class="focus">Two more verbs get a new stem in the past, this time with an <b>i</b>: <i>querer → quise</i>, <i>venir → vine</i>. You know one more like them from Módulo 1: <i>hacer → hice</i>. Then you play the module's game.</p><p><b>By the end of this lesson you will be able to…</b></p><ul class="goals"><li>say and write every form of <i>querer</i> and <i>venir</i> in the past (<i>quise, vine…</i>);</li><li>tell <i>quise</i> (I wanted) from <i>no quise</i> (I refused);</li><li>tell the j verbs (<i>dijeron</i>) from the i verbs (<i>vinieron</i>);</li><li>place news from the islands on an old map and find out which witness lied, in the game <i>La sala de redacción</i>.</li></ul></section>
+<section class="card "><span class="kick">Para empezar · warm up</span><h2><span class="num">I</span>Dije, traje, conduje</h2><p>Yesterday's verbs. Choose the right form.</p><div class="optima-widget ow-eval" data-why="él: dijo, no accent." data-hint="No written accents on the j verbs."><div class="widget-kicker">Para empezar · 1</div><div class="widget-question">El testigo ___ la verdad. <i>(decir)</i></div><div class="widget-options"><button data-correct="true">dijo</button><button data-correct="false">dijó</button><button data-correct="false">dije</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the preterite forms of <b>decir</b></button><div class="forms-panel"><h4>decir · in the past (pretérito)</h4><table><tr><td>yo</td><td>dije</td></tr><tr><td>tú</td><td>dijiste</td></tr><tr><td>él / ella / usted</td><td>dijo</td></tr><tr><td>nosotros / nosotras</td><td>dijimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>dij<b>eron</b></td></tr></table><p>A new stem with <b>j</b>: dij-. No written accents on any of these forms, and the ellos form ends in <b>-eron</b>, not -ieron.</p></div></div>
+<div class="optima-widget ow-eval" data-why="ellas: condujeron, with -eron." data-hint="After a j, the ellos form ends in -eron."><div class="widget-kicker">Para empezar · 2</div><div class="widget-question">Mis tías ___ a Ponce. <i>(conducir)</i></div><div class="widget-options"><button data-correct="false">condujieron</button><button data-correct="true">condujeron</button><button data-correct="false">condujo</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the preterite forms of <b>conducir</b></button><div class="forms-panel"><h4>conducir · in the past (pretérito)</h4><table><tr><td>yo</td><td>conduje</td></tr><tr><td>tú</td><td>condujiste</td></tr><tr><td>él / ella / usted</td><td>condujo</td></tr><tr><td>nosotros / nosotras</td><td>condujimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>conduj<b>eron</b></td></tr></table><p>A new stem with <b>j</b>: conduj-. No written accents on any of these forms, and the ellos form ends in <b>-eron</b>, not -ieron.</p></div></div>
+<div class="optima-widget ow-eval" data-why="yo: traje." data-hint="Which form goes with yo?"><div class="widget-kicker">Para empezar · 3</div><div class="widget-question">Yo ___ el periódico a casa. <i>(traer)</i></div><div class="widget-options"><button data-correct="true">traje</button><button data-correct="false">trajo</button><button data-correct="false">traí</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the preterite forms of <b>traer</b></button><div class="forms-panel"><h4>traer · in the past (pretérito)</h4><table><tr><td>yo</td><td>traje</td></tr><tr><td>tú</td><td>trajiste</td></tr><tr><td>él / ella / usted</td><td>trajo</td></tr><tr><td>nosotros / nosotras</td><td>trajimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>traj<b>eron</b></td></tr></table><p>A new stem with <b>j</b>: traj-. No written accents on any of these forms, and the ellos form ends in <b>-eron</b>, not -ieron.</p></div></div>
+</section>
+<section class="card "><span class="kick">Querer y venir</span><h2><span class="num">II</span>Quise, vine… and hice</h2><p><b>Querer</b> (to want) and <b>venir</b> (to come) get a new stem with <b>i</b> in the past. They take the same endings as the j verbs (<i>-e, -iste, -o, -imos</i>), but the ellos form keeps its i: <b>-ieron</b>.</p><div class="lnote"><img src="../img/guides/lucas-cuenta.png" alt="Lucas, our guide"><div><span class="who">Lucas reminds you</span><h3>Querer and venir in the past</h3><p>In the past, the stem changes to <i>quis-</i> and <i>vin-</i>, with an <b>i</b>. Click 🔊 next to each form to hear it.</p><h3 style="margin-top:6px">querer</h3><table class="forms"><tr><th>person</th><th>querer</th><th>🔊</th></tr><tr><td>yo</td><td class="f">quise</td><td><button class="say" data-audio="gram/m02-yo-quise.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>tú</td><td class="f">quisiste</td><td><button class="say" data-audio="gram/m02-tu-quisiste.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>él / ella / usted</td><td class="f">quiso</td><td><button class="say" data-audio="gram/m02-ella-quiso.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>nosotros / nosotras</td><td class="f">quisimos</td><td><button class="say" data-audio="gram/m02-nosotros-quisimos.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>ellos / ellas / ustedes</td><td class="f">quisieron</td><td><button class="say" data-audio="gram/m02-ellos-quisieron.mp3" aria-label="Listen">🔊</button></td></tr></table><h3 style="margin-top:14px">venir</h3><table class="forms"><tr><th>person</th><th>venir</th><th>🔊</th></tr><tr><td>yo</td><td class="f">vine</td><td><button class="say" data-audio="gram/m02-yo-vine.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>tú</td><td class="f">viniste</td><td><button class="say" data-audio="gram/m02-tu-viniste.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>él / ella / usted</td><td class="f">vino</td><td><button class="say" data-audio="gram/m02-ella-vino.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>nosotros / nosotras</td><td class="f">vinimos</td><td><button class="say" data-audio="gram/m02-nosotros-vinimos.mp3" aria-label="Listen">🔊</button></td></tr><tr><td>ellos / ellas / ustedes</td><td class="f">vinieron</td><td><button class="say" data-audio="gram/m02-ellos-vinieron.mp3" aria-label="Listen">🔊</button></td></tr></table><button class="listen" data-audio="guias/lucas-4c54fde00a.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<div class="lnote"><img src="../img/guides/lucas-eureka.png" alt="Lucas, our guide"><div><span class="who">Lucas reminds you</span><h3>The same pattern as hacer</h3><p>You already know one verb of this group: <b>hacer → hice, hiciste, hizo, hicimos, hicieron</b>. Querer and venir work the same way: a new stem, <b>no written accents</b>, and <b>-ieron</b> for ellos.</p><table><tr><th>group</th><th>yo</th><th>él / ella</th><th>ellos</th></tr><tr><td>j verbs</td><td>dije, traje</td><td>dijo, trajo</td><td>dij<b>eron</b>, traj<b>eron</b></td></tr><tr><td>i verbs</td><td>quise, vine, hice</td><td>quiso, vino, hizo</td><td>quis<b>ieron</b>, vin<b>ieron</b>, hic<b>ieron</b></td></tr></table><button class="listen" data-audio="guias/lucas-a4691e63f8.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<div class="lnote"><img src="../img/guides/lucas-piensa.png" alt="Lucas, our guide"><div><span class="who">Lucas reminds you</span><h3>No quise: I refused</h3><p><i>Quise</i> means <b>I wanted</b> (and I tried). With <b>no</b>, it means <b>I refused</b>: <i>No quise mentir</i> means “I refused to lie.” <i>La periodista no quiso anunciar una mentira</i> means “the journalist refused to announce a lie.”</p><button class="listen" data-audio="guias/lucas-fcbcc20f2c.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<div class="tip"><img src="../img/guides/martina-consejo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span>Careful: <i>vino</i> is “he came” or “she came”, and <i>el vino</i> is also “wine”! In this module, <i>vino</i> always comes, it never gets poured. <button class="listen" data-audio="guias/martina-m02-tip-203.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<div class="optima-widget ow-eval" data-why="ella: vino, no accent." data-hint="No written accents on these forms."><div class="widget-kicker">A practicar · 1</div><div class="widget-question">La periodista ___ de Ponce. <i>(venir)</i></div><div class="widget-options"><button data-correct="true">vino</button><button data-correct="false">vinó</button><button data-correct="false">vine</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the preterite forms of <b>venir</b></button><div class="forms-panel"><h4>venir · in the past (pretérito)</h4><table><tr><td>yo</td><td>vine</td></tr><tr><td>tú</td><td>viniste</td></tr><tr><td>él / ella / usted</td><td>vino</td></tr><tr><td>nosotros / nosotras</td><td>vinimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>vinieron</td></tr></table><p>vin-. A new stem with <b>i</b>, and no written accents on any of these forms.</p></div></div>
+<div class="optima-widget ow-eval" data-why="ellos: quisieron, with -ieron." data-hint="The i verbs keep -ieron in the ellos form."><div class="widget-kicker">A practicar · 2</div><div class="widget-question">Los testigos no ___ hablar. <i>(querer)</i></div><div class="widget-options"><button data-correct="false">quiseron</button><button data-correct="true">quisieron</button><button data-correct="false">quiso</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the preterite forms of <b>querer</b></button><div class="forms-panel"><h4>querer · in the past (pretérito)</h4><table><tr><td>yo</td><td>quise</td></tr><tr><td>tú</td><td>quisiste</td></tr><tr><td>él / ella / usted</td><td>quiso</td></tr><tr><td>nosotros / nosotras</td><td>quisimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>quisieron</td></tr></table><p>quis-. A new stem with <b>i</b>, and no written accents on any of these forms. <i>No quise</i> = I refused.</p></div></div>
+<div class="optima-widget ow-eval" data-why="yo: vine." data-hint="Which form goes with yo?"><div class="widget-kicker">A practicar · 3</div><div class="widget-question">Ayer yo ___ a la escuela en barco. <i>(venir)</i></div><div class="widget-options"><button data-correct="true">vine</button><button data-correct="false">vino</button><button data-correct="false">vení</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the preterite forms of <b>venir</b></button><div class="forms-panel"><h4>venir · in the past (pretérito)</h4><table><tr><td>yo</td><td>vine</td></tr><tr><td>tú</td><td>viniste</td></tr><tr><td>él / ella / usted</td><td>vino</td></tr><tr><td>nosotros / nosotras</td><td>vinimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>vinieron</td></tr></table><p>vin-. A new stem with <b>i</b>, and no written accents on any of these forms.</p></div></div>
+<div class="optima-widget ow-eval" data-why="No quise = I refused." data-hint="Look at the Lucas box about no quise."><div class="widget-kicker">A practicar · 4</div><div class="widget-question">“No quise mentir.” This means…</div><div class="widget-options"><button data-correct="true">I refused to lie.</button><button data-correct="false">I wanted to lie.</button><button data-correct="false">I didn&#x27;t lie much.</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<p style="margin-top:18px">Type the form and click <b>Check</b>.</p><div class="mw-acc" data-ra-skip><span>Accents are part of the word. Click in a box, then click a letter to add it.</span><button type="button">á</button><button type="button">é</button><button type="button">í</button><button type="button">ó</button><button type="button">ú</button><button type="button">ü</button><button type="button">ñ</button><button type="button">¿</button><button type="button">¡</button></div><ol class="typed"><li class="mw-box"><span class="mw-prompt">1. Mis primos ___ a la fiesta. <i>(venir)</i></span><textarea class="mw-answer" rows="1" lang="es" spellcheck="false" autocapitalize="off" data-mw-gate="l2-03-t" data-hints="[[&quot;\\bvineron\\b&quot;, &quot;The i verbs keep -ieron: vinieron.&quot;], [&quot;\\bvenieron\\b&quot;, &quot;Venir has a new stem in the past: vin-.&quot;]]" data-hint-else="Mis primos = ellos: vin- + ieron." data-answer="vinieron" aria-label="Your answer" placeholder="your answer"></textarea><button class="forms-btn" type="button">📖 See all the preterite forms of <b>venir</b></button><div class="forms-panel"><h4>venir · in the past (pretérito)</h4><table><tr><td>yo</td><td>vine</td></tr><tr><td>tú</td><td>viniste</td></tr><tr><td>él / ella / usted</td><td>vino</td></tr><tr><td>nosotros / nosotras</td><td>vinimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>vinieron</td></tr></table><p>vin-. A new stem with <b>i</b>, and no written accents on any of these forms.</p></div></li><li class="mw-box"><span class="mw-prompt">2. Tú no ___ decir el secreto. <i>(querer)</i></span><textarea class="mw-answer" rows="1" lang="es" spellcheck="false" autocapitalize="off" data-mw-gate="l2-03-t" data-hints="[[&quot;\\bqueriste\\b&quot;, &quot;Querer has a new stem in the past: quis-.&quot;]]" data-hint-else="Tú form: quis- + iste." data-answer="quisiste" aria-label="Your answer" placeholder="your answer"></textarea><button class="forms-btn" type="button">📖 See all the preterite forms of <b>querer</b></button><div class="forms-panel"><h4>querer · in the past (pretérito)</h4><table><tr><td>yo</td><td>quise</td></tr><tr><td>tú</td><td>quisiste</td></tr><tr><td>él / ella / usted</td><td>quiso</td></tr><tr><td>nosotros / nosotras</td><td>quisimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>quisieron</td></tr></table><p>quis-. A new stem with <b>i</b>, and no written accents on any of these forms. <i>No quise</i> = I refused.</p></div></li><li class="mw-box"><span class="mw-prompt">3. Nosotros ___ la comida para todos. <i>(hacer)</i></span><textarea class="mw-answer" rows="1" lang="es" spellcheck="false" autocapitalize="off" data-mw-gate="l2-03-t" data-hints="[[&quot;\\bhacimos\\b&quot;, &quot;Hacer has a new stem in the past: hic-.&quot;]]" data-hint-else="Nosotros form: hic- + imos." data-answer="hicimos" aria-label="Your answer" placeholder="your answer"></textarea><button class="forms-btn" type="button">📖 See all the preterite forms of <b>hacer</b></button><div class="forms-panel"><h4>hacer · in the past (pretérito)</h4><table><tr><td>yo</td><td>hice</td></tr><tr><td>tú</td><td>hiciste</td></tr><tr><td>él / ella / usted</td><td>hi<b>z</b>o</td></tr><tr><td>nosotros / nosotras</td><td>hicimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>hicieron</td></tr></table><p>A new stem, hic-. In <i>hizo</i>, c becomes z to keep the sound.</p></div></li><li class="mw-box"><span class="mw-prompt">4. El periodista ___ a la hacienda. <i>(venir)</i></span><textarea class="mw-answer" rows="1" lang="es" spellcheck="false" autocapitalize="off" data-mw-gate="l2-03-t" data-hints="[[&quot;\\bvinó\\b&quot;, &quot;No written accent: vino.&quot;], [&quot;\\bvenió\\b|\\bvenio\\b&quot;, &quot;Venir has a new stem in the past: vin-.&quot;]]" data-hint-else="El periodista = él: vin- + o." data-answer="vino" aria-label="Your answer" placeholder="your answer"></textarea><button class="forms-btn" type="button">📖 See all the preterite forms of <b>venir</b></button><div class="forms-panel"><h4>venir · in the past (pretérito)</h4><table><tr><td>yo</td><td>vine</td></tr><tr><td>tú</td><td>viniste</td></tr><tr><td>él / ella / usted</td><td>vino</td></tr><tr><td>nosotros / nosotras</td><td>vinimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>vinieron</td></tr></table><p>vin-. A new stem with <b>i</b>, and no written accents on any of these forms.</p></div></li></ol><button class="reveal-btn" data-mw-gate="l2-03-t" onclick="this.nextElementSibling.classList.toggle('show')">Reveal the answers</button><div class="reveal-body"><b>1.</b> vinieron · <b>2.</b> quisiste · <b>3.</b> hicimos · <b>4.</b> vino</div></section>
+<div class="tip"><img src="../img/guides/martina-bravo.png" alt="Martina the cat"><div><span class="who">Martina says</span>The j verbs say -eron, the i verbs say -ieron. You can hear the difference now. Let's play! <button class="listen" data-audio="guias/martina-m02-animo-203a.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">El juego · the game</span><h2><span class="num">III</span>La sala de redacción</h2><p>You are working in the newsroom of an old Puerto Rican newspaper, about 1899. News comes in from all over the islands. Listen to each piece of news, then put its headline on the map. Two rounds, <b>about 20 minutes.</b></p><ul class="goals"><li><b>Round 1 · Escucha y coloca</b> (Listen and place). Click 🔊 to hear a piece of news. The headline card does not say <b>where</b> it happened: the voice does. Drag the card to that town on the map (or click the card, then click the town).</li><li><b>Round 2 · Completa el titular</b> (Complete the headline). Now the game takes you <b>into each town</b>: the map zooms in and a real photograph of the town from about 1899 appears. The headline is missing its verb: <b>choose</b> the right form from three (stuck? open <b>📖 See all the preterite forms</b>).</li><li>Your progress is saved on this computer. Use headphones if you can.</li></ul><div class="noticias" data-cfg="m02/noticias-m02.json"></div></section>
+<div class="dicho"><img src="../img/guides/martina-mira.png" alt="Martina the cat"><div><span class="who">Martina's dicho of the day</span><span class="es">«Más vale pájaro en mano que cien volando.»</span><span class="en">A bird in the hand is worth a hundred flying. One true piece of news is worth more than a hundred rumors. Every good journalist agrees!</span> <button class="listen" data-audio="guias/martina-m02-dicho-203.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">What's next</span><h2>Mañana</h2><p>Next lesson: the last group, verbs with a <b>u</b> (<i>tuve, estuve, pude, puse, supe</i>), and a real piece of news from an old Puerto Rican newspaper: <i>La noticia del huracán</i>.</p><p>Your four assessments for this module (Vocabulary Check, Lengua en acción, Tarea oral and Grammar Quiz) are listed on the Módulo 2 start page. You should complete them by the end of the module.</p></section>
+<div class="tip"><img src="../img/guides/martina-bravo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span>Great job today! Don't forget to click <b>Mark as done</b> in Canvas. ¡Hasta luego! <button class="listen" data-audio="guias/martina-m01-adios.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<div class="markdone leave" role="region" aria-label="Before you leave"><img class="lucasok" src="../img/guides/lucas-bien.png" alt=""><h3>✅ Before you leave</h3><div class="step"><div class="n">1</div><div class="txt"><b>Say it with the speaker.</b> In the <i>venir</i> table, play all five forms (🔊) and repeat each one out loud: <i>vine, viniste, vino, vinimos, vinieron</i>. Then finish at least Round 1 of the game.</div></div><div class="step"><div class="n">2</div><div class="txt"><b class="big">Click “Mark as done” in Canvas.</b> It is <b>not</b> on this lesson: scroll down <b>below this lesson</b>. At the <b>bottom right</b>, next to <b>Next</b>, click this button:<br><span class="shot"><img src="../../img/canvas-mark-as-done.png" alt="Canvas's Mark as done button, a grey button with an empty circle, just to the left of the Next button"><span class="ring" aria-hidden="true"></span></span><br>When the circle turns into a <b>check mark (✓ Done)</b>, Canvas has recorded this lesson.</div></div><div class="down" aria-hidden="true">▼ ▼ ▼</div></div>
+</main>
+<footer>Paintings, maps and photographs: public domain or open licenses, via Wikimedia Commons and museum open-access collections (each credited under its picture; full list in CREDITS-m02.json). Oller banner: public domain. Lucas and Martina: AI-generated illustrations based on photos used with permission. Voices and sounds: ElevenLabs. Spanish 2 (0708350) · Semester 2 · Módulo 2.</footer>
+</div>
+<script>
+(function(){var A='../audio/',p=new Audio(),act=null;function off(){if(act){act.classList.remove('playing');act=null}}
+p.addEventListener('ended',off);
+document.addEventListener('click',function(e){
+ var el=e.target.closest('[data-audio]');
+ if(el){e.preventDefault();if(act===el&&!p.paused){p.pause();off();return}off();p.src=A+el.getAttribute('data-audio');p.currentTime=0;
+  var q=p.play();if(q&&q.then)q.then(function(){el.classList.add('playing');act=el}).catch(function(){});return}
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent=(w2.dataset.yes||'¡Muy bien!')+' '+(w2.dataset.why||'');
+   var all=document.querySelectorAll('.ow-eval'),done=[].filter.call(all,function(x){return x.querySelector('button.correct')}).length;
+   if(all.length&&done===all.length&&window.Martina)setTimeout(window.Martina.celebrate,600);}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Martina\'s hint: '+w2.dataset.hint):(w2.dataset.no||'Not quite. Try again.');}
+  fb.classList.add('show')}
+});})();
+/* speaker labels: one color per person (David 2026-12-09: names must stand out) */
+(function(){function tag(els,key){var m={};els.forEach(function(e){if(/\bc\d\b/.test(e.className))return;var n=key(e);if(!(n in m))m[n]=Object.keys(m).length%5+1;e.classList.add('c'+m[n]);});}
+document.querySelectorAll('.dlg').forEach(function(d){tag(d.querySelectorAll('.sp'),function(e){return e.textContent.replace(':','').trim().toLowerCase();});});
+tag(document.querySelectorAll('.speaker'),function(e){return e.textContent.split(/[,\u00b7]/)[0].trim().toLowerCase();});})();
+
+(function(){document.addEventListener('click',function(e){
+ var b=e.target.closest('.forms-btn');if(b){var p=b.parentNode.querySelector('.forms-panel');if(p)p.classList.toggle('show');return}
+ var o=e.target.closest('.ow-eval .widget-options button');if(o&&o.dataset.correct!=='true'){var w=o.closest('.optima-widget');
+  if((+w.dataset.tries||0)>=2){var p2=w.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}});})();
+</script>
+<script src="../../noticias.js"></script>
+<script src="../../my-work.js"></script>
+<script src="../../martina.js" data-img="../img/guides/" data-mod="m02"></script>
+</body></html>

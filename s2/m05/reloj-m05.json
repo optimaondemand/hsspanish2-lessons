@@ -1,0 +1,431 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 5 · present, preterite, imperfect",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  },
+  {
+   "id": "imperfect",
+   "label": "imperfect",
+   "es": "imperfecto",
+   "zone": "antes"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "vivir": {
+   "present": [
+    "vivo",
+    "vives",
+    "vive",
+    "vivimos",
+    "viven"
+   ],
+   "preterite": [
+    "viví",
+    "viviste",
+    "vivió",
+    "vivimos",
+    "vivieron"
+   ],
+   "imperfect": [
+    "vivía",
+    "vivías",
+    "vivía",
+    "vivíamos",
+    "vivían"
+   ]
+  },
+  "volar": {
+   "present": [
+    "vuelo",
+    "vuelas",
+    "vuela",
+    "volamos",
+    "vuelan"
+   ],
+   "preterite": [
+    "volé",
+    "volaste",
+    "voló",
+    "volamos",
+    "volaron"
+   ],
+   "imperfect": [
+    "volaba",
+    "volabas",
+    "volaba",
+    "volábamos",
+    "volaban"
+   ]
+  },
+  "construir": {
+   "present": [
+    "construyo",
+    "construyes",
+    "construye",
+    "construimos",
+    "construyen"
+   ],
+   "preterite": [
+    "construí",
+    "construiste",
+    "construyó",
+    "construimos",
+    "construyeron"
+   ],
+   "imperfect": [
+    "construía",
+    "construías",
+    "construía",
+    "construíamos",
+    "construían"
+   ]
+  },
+  "vencer": {
+   "present": [
+    "venzo",
+    "vences",
+    "vence",
+    "vencemos",
+    "vencen"
+   ],
+   "preterite": [
+    "vencí",
+    "venciste",
+    "venció",
+    "vencimos",
+    "vencieron"
+   ],
+   "imperfect": [
+    "vencía",
+    "vencías",
+    "vencía",
+    "vencíamos",
+    "vencían"
+   ]
+  },
+  "leer": {
+   "present": [
+    "leo",
+    "lees",
+    "lee",
+    "leemos",
+    "leen"
+   ],
+   "preterite": [
+    "leí",
+    "leíste",
+    "leyó",
+    "leímos",
+    "leyeron"
+   ],
+   "imperfect": [
+    "leía",
+    "leías",
+    "leía",
+    "leíamos",
+    "leían"
+   ]
+  },
+  "luchar": {
+   "present": [
+    "lucho",
+    "luchas",
+    "lucha",
+    "luchamos",
+    "luchan"
+   ],
+   "preterite": [
+    "luché",
+    "luchaste",
+    "luchó",
+    "luchamos",
+    "lucharon"
+   ],
+   "imperfect": [
+    "luchaba",
+    "luchabas",
+    "luchaba",
+    "luchábamos",
+    "luchaban"
+   ]
+  },
+  "dormir": {
+   "present": [
+    "duermo",
+    "duermes",
+    "duerme",
+    "dormimos",
+    "duermen"
+   ],
+   "preterite": [
+    "dormí",
+    "dormiste",
+    "durmió",
+    "dormimos",
+    "durmieron"
+   ],
+   "imperfect": [
+    "dormía",
+    "dormías",
+    "dormía",
+    "dormíamos",
+    "dormían"
+   ]
+  },
+  "salvar": {
+   "present": [
+    "salvo",
+    "salvas",
+    "salva",
+    "salvamos",
+    "salvan"
+   ],
+   "preterite": [
+    "salvé",
+    "salvaste",
+    "salvó",
+    "salvamos",
+    "salvaron"
+   ],
+   "imperfect": [
+    "salvaba",
+    "salvabas",
+    "salvaba",
+    "salvábamos",
+    "salvaban"
+   ]
+  },
+  "estar": {
+   "present": [
+    "estoy",
+    "estás",
+    "está",
+    "estamos",
+    "están"
+   ],
+   "preterite": [
+    "estuve",
+    "estuviste",
+    "estuvo",
+    "estuvimos",
+    "estuvieron"
+   ],
+   "imperfect": [
+    "estaba",
+    "estabas",
+    "estaba",
+    "estábamos",
+    "estaban"
+   ]
+  },
+  "jugar": {
+   "present": [
+    "juego",
+    "juegas",
+    "juega",
+    "jugamos",
+    "juegan"
+   ],
+   "preterite": [
+    "jugué",
+    "jugaste",
+    "jugó",
+    "jugamos",
+    "jugaron"
+   ],
+   "imperfect": [
+    "jugaba",
+    "jugabas",
+    "jugaba",
+    "jugábamos",
+    "jugaban"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "Había una vez…",
+   "zone": "antes",
+   "s": "Había una vez una niña que ___ en un pueblo.",
+   "verb": "vivir",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "Once upon a time there was a girl who lived in a village.",
+   "why": "Había una vez = once upon a time: the scene of a story.",
+   "hint": "A story opening describes the scene: how things were.",
+   "audio": "formas/m05/vivir-imperfect-2.mp3",
+   "ask": "Is this an event in the story, or setting the scene (how things were)? Setting the scene takes the imperfect."
+  },
+  {
+   "clue": "De pronto…",
+   "zone": "antes",
+   "s": "De pronto, el quetzal ___.",
+   "verb": "volar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Suddenly the quetzal flew.",
+   "why": "De pronto = suddenly: one thing happened.",
+   "hint": "De pronto = suddenly: one action that happened and ended.",
+   "audio": "formas/m05/volar-preterite-2.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes, los mayas ___ ciudades grandes.",
+   "verb": "construir",
+   "tense": "imperfect",
+   "p": 4,
+   "en": "Long ago the Maya used to build big cities.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Al final…",
+   "zone": "antes",
+   "s": "Al final, el héroe ___.",
+   "verb": "vencer",
+   "tense": "preterite",
+   "p": 2,
+   "en": "In the end the hero won.",
+   "why": "Al final = in the end: one event that ends the story.",
+   "hint": "Al final = in the end: what happened, once.",
+   "audio": "formas/m05/vencer-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer nosotros ___ una leyenda maya.",
+   "verb": "leer",
+   "tense": "preterite",
+   "p": 3,
+   "en": "Yesterday we read a Maya legend.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m02/leer-preterite-3.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy yo ___ la historia en clase.",
+   "verb": "leer",
+   "tense": "present",
+   "p": 0,
+   "en": "Today I read the story in class.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m02/leer-present-0.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "De pronto…",
+   "zone": "antes",
+   "s": "De pronto, los dos héroes ___.",
+   "verb": "luchar",
+   "tense": "preterite",
+   "p": 4,
+   "en": "Suddenly the two heroes fought.",
+   "why": "De pronto = suddenly: one thing happened.",
+   "hint": "De pronto = suddenly: one action that happened and ended.",
+   "audio": "formas/m05/luchar-preterite-5.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras la niña ___, el quetzal la miraba.",
+   "verb": "dormir",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "While the girl was sleeping, the quetzal was watching her.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m04/dormir-imperfect-2.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "Una vez…",
+   "zone": "antes",
+   "s": "Una vez, el héroe ___ a su pueblo.",
+   "verb": "salvar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Once the hero saved his village.",
+   "why": "Una vez = once, one time: a single finished event.",
+   "hint": "Una vez = one time: a single event, not a habit.",
+   "audio": "formas/m05/salvar-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "De niño…",
+   "zone": "antes",
+   "s": "De niño, tú ___ muchos libros.",
+   "verb": "leer",
+   "tense": "imperfect",
+   "p": 1,
+   "en": "As a child, you used to read many books.",
+   "why": "De niño = as a child: how things used to be.",
+   "hint": "De niño = as a child: a habit or a description in the past.",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Ahora…",
+   "zone": "ahora",
+   "s": "Ahora nosotros ___ en Guatemala.",
+   "verb": "estar",
+   "tense": "present",
+   "p": 3,
+   "en": "Now we are in Guatemala.",
+   "why": "Ahora = now.",
+   "hint": "Ahora = now: not the past, not the future.",
+   "audio": "formas/m05/estar-present-3.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes, la niña ___ con los animales.",
+   "verb": "jugar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "In the old days the girl used to play with the animals.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "audio": "formas/m05/jugar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  }
+ ],
+ "gloss": {
+  "vivir": "to live",
+  "volar": "to fly",
+  "construir": "to build",
+  "vencer": "to defeat",
+  "leer": "to read",
+  "luchar": "to fight",
+  "dormir": "to sleep",
+  "salvar": "to save",
+  "estar": "to be",
+  "jugar": "to play"
+ }
+}

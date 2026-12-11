@@ -1,0 +1,457 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 4 · present, preterite, imperfect",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  },
+  {
+   "id": "imperfect",
+   "label": "imperfect",
+   "es": "imperfecto",
+   "zone": "antes"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "caminar": {
+   "present": [
+    "camino",
+    "caminas",
+    "camina",
+    "caminamos",
+    "caminan"
+   ],
+   "preterite": [
+    "caminé",
+    "caminaste",
+    "caminó",
+    "caminamos",
+    "caminaron"
+   ],
+   "imperfect": [
+    "caminaba",
+    "caminabas",
+    "caminaba",
+    "caminábamos",
+    "caminaban"
+   ]
+  },
+  "sonar": {
+   "present": [
+    "sueno",
+    "suenas",
+    "suena",
+    "sonamos",
+    "suenan"
+   ],
+   "preterite": [
+    "soné",
+    "sonaste",
+    "sonó",
+    "sonamos",
+    "sonaron"
+   ],
+   "imperfect": [
+    "sonaba",
+    "sonabas",
+    "sonaba",
+    "sonábamos",
+    "sonaban"
+   ]
+  },
+  "mirar": {
+   "present": [
+    "miro",
+    "miras",
+    "mira",
+    "miramos",
+    "miran"
+   ],
+   "preterite": [
+    "miré",
+    "miraste",
+    "miró",
+    "miramos",
+    "miraron"
+   ],
+   "imperfect": [
+    "miraba",
+    "mirabas",
+    "miraba",
+    "mirábamos",
+    "miraban"
+   ]
+  },
+  "perderse": {
+   "present": [
+    "me pierdo",
+    "te pierdes",
+    "se pierde",
+    "nos perdemos",
+    "se pierden"
+   ],
+   "preterite": [
+    "me perdí",
+    "te perdiste",
+    "se perdió",
+    "nos perdimos",
+    "se perdieron"
+   ],
+   "imperfect": [
+    "me perdía",
+    "te perdías",
+    "se perdía",
+    "nos perdíamos",
+    "se perdían"
+   ]
+  },
+  "esperar": {
+   "present": [
+    "espero",
+    "esperas",
+    "espera",
+    "esperamos",
+    "esperan"
+   ],
+   "preterite": [
+    "esperé",
+    "esperaste",
+    "esperó",
+    "esperamos",
+    "esperaron"
+   ],
+   "imperfect": [
+    "esperaba",
+    "esperabas",
+    "esperaba",
+    "esperábamos",
+    "esperaban"
+   ]
+  },
+  "resbalarse": {
+   "present": [
+    "me resbalo",
+    "te resbalas",
+    "se resbala",
+    "nos resbalamos",
+    "se resbalan"
+   ],
+   "preterite": [
+    "me resbalé",
+    "te resbalaste",
+    "se resbaló",
+    "nos resbalamos",
+    "se resbalaron"
+   ],
+   "imperfect": [
+    "me resbalaba",
+    "te resbalabas",
+    "se resbalaba",
+    "nos resbalábamos",
+    "se resbalaban"
+   ]
+  },
+  "tomar": {
+   "present": [
+    "tomo",
+    "tomas",
+    "toma",
+    "tomamos",
+    "toman"
+   ],
+   "preterite": [
+    "tomé",
+    "tomaste",
+    "tomó",
+    "tomamos",
+    "tomaron"
+   ],
+   "imperfect": [
+    "tomaba",
+    "tomabas",
+    "tomaba",
+    "tomábamos",
+    "tomaban"
+   ]
+  },
+  "olvidar": {
+   "present": [
+    "olvido",
+    "olvidas",
+    "olvida",
+    "olvidamos",
+    "olvidan"
+   ],
+   "preterite": [
+    "olvidé",
+    "olvidaste",
+    "olvidó",
+    "olvidamos",
+    "olvidaron"
+   ],
+   "imperfect": [
+    "olvidaba",
+    "olvidabas",
+    "olvidaba",
+    "olvidábamos",
+    "olvidaban"
+   ]
+  },
+  "tener": {
+   "present": [
+    "tengo",
+    "tienes",
+    "tiene",
+    "tenemos",
+    "tienen"
+   ],
+   "preterite": [
+    "tuve",
+    "tuviste",
+    "tuvo",
+    "tuvimos",
+    "tuvieron"
+   ],
+   "imperfect": [
+    "tenía",
+    "tenías",
+    "tenía",
+    "teníamos",
+    "tenían"
+   ]
+  },
+  "estar": {
+   "present": [
+    "estoy",
+    "estás",
+    "está",
+    "estamos",
+    "están"
+   ],
+   "preterite": [
+    "estuve",
+    "estuviste",
+    "estuvo",
+    "estuvimos",
+    "estuvieron"
+   ],
+   "imperfect": [
+    "estaba",
+    "estabas",
+    "estaba",
+    "estábamos",
+    "estaban"
+   ]
+  },
+  "gritar": {
+   "present": [
+    "grito",
+    "gritas",
+    "grita",
+    "gritamos",
+    "gritan"
+   ],
+   "preterite": [
+    "grité",
+    "gritaste",
+    "gritó",
+    "gritamos",
+    "gritaron"
+   ],
+   "imperfect": [
+    "gritaba",
+    "gritabas",
+    "gritaba",
+    "gritábamos",
+    "gritaban"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "Todas las tardes…",
+   "zone": "antes",
+   "s": "Todas las tardes mi familia ___ por el parque.",
+   "verb": "caminar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "Every afternoon my family used to walk in the park.",
+   "why": "Todas las tardes, in the past: a habit, what used to happen.",
+   "hint": "Every afternoon, back then: a repeated habit in the past.",
+   "audio": "formas/m04/caminar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "De repente…",
+   "zone": "antes",
+   "s": "De repente, el teléfono ___.",
+   "verb": "sonar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Suddenly the phone rang.",
+   "why": "De repente = suddenly: one thing happened.",
+   "hint": "De repente = suddenly: one action that happened and ended.",
+   "audio": "formas/m04/sonar-preterite-2.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras yo ___ la cascada, empezó a llover.",
+   "verb": "mirar",
+   "tense": "imperfect",
+   "p": 0,
+   "en": "While I was looking at the waterfall, it started to rain.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m04/mirar-imperfect-0.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "Una vez…",
+   "zone": "antes",
+   "s": "Una vez, mi hermano ___ en el bosque.",
+   "verb": "perderse",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Once my brother got lost in the forest.",
+   "why": "Una vez = once, one time: a single finished event.",
+   "hint": "Una vez = one time: a single event, not a habit.",
+   "audio": "formas/m04/perderse-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras nosotros ___ el autobús, vimos a la guía.",
+   "verb": "esperar",
+   "tense": "imperfect",
+   "p": 3,
+   "en": "While we were waiting for the bus, we saw the guide.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m04/esperar-imperfect-3.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "De repente…",
+   "zone": "antes",
+   "s": "De repente, tú ___ en las piedras.",
+   "verb": "resbalarse",
+   "tense": "preterite",
+   "p": 1,
+   "en": "Suddenly you slipped on the stones.",
+   "why": "De repente = suddenly: one thing happened.",
+   "hint": "De repente = suddenly: one action that happened and ended.",
+   "audio": "formas/m04/resbalarse-preterite-1.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  },
+  {
+   "clue": "Todas las tardes…",
+   "zone": "antes",
+   "s": "Todas las tardes mis abuelos ___ café.",
+   "verb": "tomar",
+   "tense": "imperfect",
+   "p": 4,
+   "en": "Every afternoon my grandparents used to drink coffee.",
+   "why": "Todas las tardes, in the past: a habit, what used to happen.",
+   "hint": "Every afternoon, back then: a repeated habit in the past.",
+   "audio": "formas/m03/tomar-imperfect-5.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer yo ___ la mochila en casa.",
+   "verb": "olvidar",
+   "tense": "preterite",
+   "p": 0,
+   "en": "Yesterday I forgot my backpack at home.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m04/olvidar-preterite-0.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes yo ___ miedo del agua.",
+   "verb": "tener",
+   "tense": "imperfect",
+   "p": 0,
+   "en": "In the old days I used to be afraid of the water.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "audio": "formas/m04/tener-imperfect-0.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy nosotros ___ en el parque.",
+   "verb": "estar",
+   "tense": "present",
+   "p": 3,
+   "en": "Today we are in the park.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m04/estar-present-3.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras ellos ___ por el parque, empezó a llover.",
+   "verb": "caminar",
+   "tense": "imperfect",
+   "p": 4,
+   "en": "While they were walking in the park, it started to rain.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m04/caminar-imperfect-5.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "De repente…",
+   "zone": "antes",
+   "s": "De repente, mi hermana ___.",
+   "verb": "gritar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Suddenly my sister shouted.",
+   "why": "De repente = suddenly: one thing happened.",
+   "hint": "De repente = suddenly: one action that happened and ended.",
+   "audio": "formas/m04/gritar-preterite-2.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  }
+ ],
+ "gloss": {
+  "caminar": "to walk",
+  "sonar": "to ring, to sound",
+  "mirar": "to look at, to watch",
+  "perderse": "to get lost",
+  "esperar": "to wait",
+  "resbalarse": "to slip",
+  "tomar": "to take, to drink",
+  "olvidar": "to forget",
+  "tener": "to have",
+  "estar": "to be",
+  "gritar": "to shout"
+ }
+}

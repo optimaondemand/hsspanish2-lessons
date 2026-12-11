@@ -1,0 +1,585 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 8 · present, preterite, imperfect, future, conditional",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  },
+  {
+   "id": "imperfect",
+   "label": "imperfect",
+   "es": "imperfecto",
+   "zone": "antes"
+  },
+  {
+   "id": "future",
+   "label": "future",
+   "es": "futuro",
+   "zone": "despues"
+  },
+  {
+   "id": "conditional",
+   "label": "conditional",
+   "es": "condicional",
+   "zone": "ahora"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "prestar": {
+   "present": [
+    "presto",
+    "prestas",
+    "presta",
+    "prestamos",
+    "prestan"
+   ],
+   "preterite": [
+    "presté",
+    "prestaste",
+    "prestó",
+    "prestamos",
+    "prestaron"
+   ],
+   "imperfect": [
+    "prestaba",
+    "prestabas",
+    "prestaba",
+    "prestábamos",
+    "prestaban"
+   ],
+   "future": [
+    "prestaré",
+    "prestarás",
+    "prestará",
+    "prestaremos",
+    "prestarán"
+   ],
+   "conditional": [
+    "prestaría",
+    "prestarías",
+    "prestaría",
+    "prestaríamos",
+    "prestarían"
+   ]
+  },
+  "decorar": {
+   "present": [
+    "decoro",
+    "decoras",
+    "decora",
+    "decoramos",
+    "decoran"
+   ],
+   "preterite": [
+    "decoré",
+    "decoraste",
+    "decoró",
+    "decoramos",
+    "decoraron"
+   ],
+   "imperfect": [
+    "decoraba",
+    "decorabas",
+    "decoraba",
+    "decorábamos",
+    "decoraban"
+   ],
+   "future": [
+    "decoraré",
+    "decorarás",
+    "decorará",
+    "decoraremos",
+    "decorarán"
+   ],
+   "conditional": [
+    "decoraría",
+    "decorarías",
+    "decoraría",
+    "decoraríamos",
+    "decorarían"
+   ]
+  },
+  "invitar": {
+   "present": [
+    "invito",
+    "invitas",
+    "invita",
+    "invitamos",
+    "invitan"
+   ],
+   "preterite": [
+    "invité",
+    "invitaste",
+    "invitó",
+    "invitamos",
+    "invitaron"
+   ],
+   "imperfect": [
+    "invitaba",
+    "invitabas",
+    "invitaba",
+    "invitábamos",
+    "invitaban"
+   ],
+   "future": [
+    "invitaré",
+    "invitarás",
+    "invitará",
+    "invitaremos",
+    "invitarán"
+   ],
+   "conditional": [
+    "invitaría",
+    "invitarías",
+    "invitaría",
+    "invitaríamos",
+    "invitarían"
+   ]
+  },
+  "ayudar": {
+   "present": [
+    "ayudo",
+    "ayudas",
+    "ayuda",
+    "ayudamos",
+    "ayudan"
+   ],
+   "preterite": [
+    "ayudé",
+    "ayudaste",
+    "ayudó",
+    "ayudamos",
+    "ayudaron"
+   ],
+   "imperfect": [
+    "ayudaba",
+    "ayudabas",
+    "ayudaba",
+    "ayudábamos",
+    "ayudaban"
+   ],
+   "future": [
+    "ayudaré",
+    "ayudarás",
+    "ayudará",
+    "ayudaremos",
+    "ayudarán"
+   ],
+   "conditional": [
+    "ayudaría",
+    "ayudarías",
+    "ayudaría",
+    "ayudaríamos",
+    "ayudarían"
+   ]
+  },
+  "mostrar": {
+   "present": [
+    "muestro",
+    "muestras",
+    "muestra",
+    "mostramos",
+    "muestran"
+   ],
+   "preterite": [
+    "mostré",
+    "mostraste",
+    "mostró",
+    "mostramos",
+    "mostraron"
+   ],
+   "imperfect": [
+    "mostraba",
+    "mostrabas",
+    "mostraba",
+    "mostrábamos",
+    "mostraban"
+   ],
+   "future": [
+    "mostraré",
+    "mostrarás",
+    "mostrará",
+    "mostraremos",
+    "mostrarán"
+   ],
+   "conditional": [
+    "mostraría",
+    "mostrarías",
+    "mostraría",
+    "mostraríamos",
+    "mostrarían"
+   ]
+  },
+  "regalar": {
+   "present": [
+    "regalo",
+    "regalas",
+    "regala",
+    "regalamos",
+    "regalan"
+   ],
+   "preterite": [
+    "regalé",
+    "regalaste",
+    "regaló",
+    "regalamos",
+    "regalaron"
+   ],
+   "imperfect": [
+    "regalaba",
+    "regalabas",
+    "regalaba",
+    "regalábamos",
+    "regalaban"
+   ],
+   "future": [
+    "regalaré",
+    "regalarás",
+    "regalará",
+    "regalaremos",
+    "regalarán"
+   ],
+   "conditional": [
+    "regalaría",
+    "regalarías",
+    "regalaría",
+    "regalaríamos",
+    "regalarían"
+   ]
+  },
+  "deber": {
+   "present": [
+    "debo",
+    "debes",
+    "debe",
+    "debemos",
+    "deben"
+   ],
+   "preterite": [
+    "debí",
+    "debiste",
+    "debió",
+    "debimos",
+    "debieron"
+   ],
+   "imperfect": [
+    "debía",
+    "debías",
+    "debía",
+    "debíamos",
+    "debían"
+   ],
+   "future": [
+    "deberé",
+    "deberás",
+    "deberá",
+    "deberemos",
+    "deberán"
+   ],
+   "conditional": [
+    "debería",
+    "deberías",
+    "debería",
+    "deberíamos",
+    "deberían"
+   ]
+  },
+  "mandar": {
+   "present": [
+    "mando",
+    "mandas",
+    "manda",
+    "mandamos",
+    "mandan"
+   ],
+   "preterite": [
+    "mandé",
+    "mandaste",
+    "mandó",
+    "mandamos",
+    "mandaron"
+   ],
+   "imperfect": [
+    "mandaba",
+    "mandabas",
+    "mandaba",
+    "mandábamos",
+    "mandaban"
+   ],
+   "future": [
+    "mandaré",
+    "mandarás",
+    "mandará",
+    "mandaremos",
+    "mandarán"
+   ],
+   "conditional": [
+    "mandaría",
+    "mandarías",
+    "mandaría",
+    "mandaríamos",
+    "mandarían"
+   ]
+  },
+  "sonar": {
+   "present": [
+    "sueno",
+    "suenas",
+    "suena",
+    "sonamos",
+    "suenan"
+   ],
+   "preterite": [
+    "soné",
+    "sonaste",
+    "sonó",
+    "sonamos",
+    "sonaron"
+   ],
+   "imperfect": [
+    "sonaba",
+    "sonabas",
+    "sonaba",
+    "sonábamos",
+    "sonaban"
+   ],
+   "future": [
+    "sonaré",
+    "sonarás",
+    "sonará",
+    "sonaremos",
+    "sonarán"
+   ],
+   "conditional": [
+    "sonaría",
+    "sonarías",
+    "sonaría",
+    "sonaríamos",
+    "sonarían"
+   ]
+  },
+  "pasar": {
+   "present": [
+    "paso",
+    "pasas",
+    "pasa",
+    "pasamos",
+    "pasan"
+   ],
+   "preterite": [
+    "pasé",
+    "pasaste",
+    "pasó",
+    "pasamos",
+    "pasaron"
+   ],
+   "imperfect": [
+    "pasaba",
+    "pasabas",
+    "pasaba",
+    "pasábamos",
+    "pasaban"
+   ],
+   "future": [
+    "pasaré",
+    "pasarás",
+    "pasará",
+    "pasaremos",
+    "pasarán"
+   ],
+   "conditional": [
+    "pasaría",
+    "pasarías",
+    "pasaría",
+    "pasaríamos",
+    "pasarían"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer mi tía me ___ su guitarra.",
+   "verb": "prestar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Yesterday my aunt lent me her guitar.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m08/prestar-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Mañana…",
+   "zone": "despues",
+   "s": "Mañana nosotros ___ la casa para la fiesta.",
+   "verb": "decorar",
+   "tense": "future",
+   "p": 3,
+   "en": "Tomorrow we will decorate the house for the party.",
+   "why": "Mañana = tomorrow: later.",
+   "hint": "Mañana = tomorrow: it has not happened yet.",
+   "audio": "formas/m08/decorar-future-3.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "En tu lugar…",
+   "zone": "ahora",
+   "s": "En tu lugar, yo ___ a todos tus amigos.",
+   "verb": "invitar",
+   "tense": "conditional",
+   "p": 0,
+   "en": "In your place, I would invite all your friends.",
+   "why": "En tu lugar = in your place: what I would do.",
+   "hint": "In your place, I would…: not what happens, what would happen.",
+   "audio": "formas/m08/invitar-conditional-0.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "De niña…",
+   "zone": "antes",
+   "s": "De niña, mi madre siempre ___ a su abuela.",
+   "verb": "ayudar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "As a child, my mother always used to help her grandmother.",
+   "why": "De niña = as a child: how things used to be.",
+   "hint": "De niña = as a child: a habit or a description in the past.",
+   "audio": "formas/m08/ayudar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy tú me ___ las fotos.",
+   "verb": "mostrar",
+   "tense": "present",
+   "p": 1,
+   "en": "Today you show me the photos.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m08/mostrar-present-1.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras ellos ___ la sala, yo cociné.",
+   "verb": "decorar",
+   "tense": "imperfect",
+   "p": 4,
+   "en": "While they were decorating the living room, I cooked.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m08/decorar-imperfect-5.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "El año pasado…",
+   "zone": "antes",
+   "s": "El año pasado, mi abuelo me ___ una guitarra.",
+   "verb": "regalar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Last year my grandfather gave me a guitar.",
+   "why": "El año pasado = last year: finished.",
+   "hint": "Pasado = last: the action is over.",
+   "audio": "formas/m08/regalar-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Un consejo…",
+   "zone": "ahora",
+   "s": "Un consejo: tú ___ invitar a tu vecina.",
+   "verb": "deber",
+   "tense": "conditional",
+   "p": 1,
+   "en": "A piece of advice: you should invite your neighbor.",
+   "why": "Un consejo = a piece of advice: you should, I would.",
+   "hint": "Advice sounds softer: you should…, I would…",
+   "audio": "formas/m07/deber-conditional-1.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "El año que viene…",
+   "zone": "despues",
+   "s": "El año que viene, yo te ___ una carta.",
+   "verb": "mandar",
+   "tense": "future",
+   "p": 0,
+   "en": "Next year I will send you a letter.",
+   "why": "El año que viene = next year: later.",
+   "hint": "Next year: the future.",
+   "audio": "formas/m08/mandar-future-0.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "De repente…",
+   "zone": "antes",
+   "s": "De repente, la música ___.",
+   "verb": "sonar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Suddenly the music played.",
+   "why": "De repente = suddenly: one thing happened.",
+   "hint": "De repente = suddenly: one action that happened and ended.",
+   "audio": "formas/m05/sonar-preterite-2.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes, mi familia ___ las tardes en el patio.",
+   "verb": "pasar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "In the old days my family used to spend the afternoons in the patio.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "audio": "formas/m08/pasar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Ahora…",
+   "zone": "ahora",
+   "s": "Ahora nosotros ___ a los vecinos.",
+   "verb": "ayudar",
+   "tense": "present",
+   "p": 3,
+   "en": "Now we help the neighbors.",
+   "why": "Ahora = now.",
+   "hint": "Ahora = now: not the past, not the future.",
+   "audio": "formas/m08/ayudar-present-3.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  }
+ ],
+ "gloss": {
+  "prestar": "to lend",
+  "decorar": "to decorate",
+  "invitar": "to invite",
+  "ayudar": "to help",
+  "mostrar": "to show",
+  "regalar": "to give (as a gift)",
+  "deber": "should, ought to",
+  "mandar": "to send",
+  "sonar": "to ring, to sound",
+  "pasar": "to pass, to hand"
+ }
+}

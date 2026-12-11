@@ -1,0 +1,540 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 6 · present, preterite, imperfect, future",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  },
+  {
+   "id": "imperfect",
+   "label": "imperfect",
+   "es": "imperfecto",
+   "zone": "antes"
+  },
+  {
+   "id": "future",
+   "label": "future",
+   "es": "futuro",
+   "zone": "despues"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "viajar": {
+   "present": [
+    "viajo",
+    "viajas",
+    "viaja",
+    "viajamos",
+    "viajan"
+   ],
+   "preterite": [
+    "viajé",
+    "viajaste",
+    "viajó",
+    "viajamos",
+    "viajaron"
+   ],
+   "imperfect": [
+    "viajaba",
+    "viajabas",
+    "viajaba",
+    "viajábamos",
+    "viajaban"
+   ],
+   "future": [
+    "viajaré",
+    "viajarás",
+    "viajará",
+    "viajaremos",
+    "viajarán"
+   ]
+  },
+  "estudiar": {
+   "present": [
+    "estudio",
+    "estudias",
+    "estudia",
+    "estudiamos",
+    "estudian"
+   ],
+   "preterite": [
+    "estudié",
+    "estudiaste",
+    "estudió",
+    "estudiamos",
+    "estudiaron"
+   ],
+   "imperfect": [
+    "estudiaba",
+    "estudiabas",
+    "estudiaba",
+    "estudiábamos",
+    "estudiaban"
+   ],
+   "future": [
+    "estudiaré",
+    "estudiarás",
+    "estudiará",
+    "estudiaremos",
+    "estudiarán"
+   ]
+  },
+  "ver": {
+   "present": [
+    "veo",
+    "ves",
+    "ve",
+    "vemos",
+    "ven"
+   ],
+   "preterite": [
+    "vi",
+    "viste",
+    "vio",
+    "vimos",
+    "vieron"
+   ],
+   "imperfect": [
+    "veía",
+    "veías",
+    "veía",
+    "veíamos",
+    "veían"
+   ],
+   "future": [
+    "veré",
+    "verás",
+    "verá",
+    "veremos",
+    "verán"
+   ]
+  },
+  "vivir": {
+   "present": [
+    "vivo",
+    "vives",
+    "vive",
+    "vivimos",
+    "viven"
+   ],
+   "preterite": [
+    "viví",
+    "viviste",
+    "vivió",
+    "vivimos",
+    "vivieron"
+   ],
+   "imperfect": [
+    "vivía",
+    "vivías",
+    "vivía",
+    "vivíamos",
+    "vivían"
+   ],
+   "future": [
+    "viviré",
+    "vivirás",
+    "vivirá",
+    "viviremos",
+    "vivirán"
+   ]
+  },
+  "aprender": {
+   "present": [
+    "aprendo",
+    "aprendes",
+    "aprende",
+    "aprendemos",
+    "aprenden"
+   ],
+   "preterite": [
+    "aprendí",
+    "aprendiste",
+    "aprendió",
+    "aprendimos",
+    "aprendieron"
+   ],
+   "imperfect": [
+    "aprendía",
+    "aprendías",
+    "aprendía",
+    "aprendíamos",
+    "aprendían"
+   ],
+   "future": [
+    "aprenderé",
+    "aprenderás",
+    "aprenderá",
+    "aprenderemos",
+    "aprenderán"
+   ]
+  },
+  "estar": {
+   "present": [
+    "estoy",
+    "estás",
+    "está",
+    "estamos",
+    "están"
+   ],
+   "preterite": [
+    "estuve",
+    "estuviste",
+    "estuvo",
+    "estuvimos",
+    "estuvieron"
+   ],
+   "imperfect": [
+    "estaba",
+    "estabas",
+    "estaba",
+    "estábamos",
+    "estaban"
+   ],
+   "future": [
+    "estaré",
+    "estarás",
+    "estará",
+    "estaremos",
+    "estarán"
+   ]
+  },
+  "volver": {
+   "present": [
+    "vuelvo",
+    "vuelves",
+    "vuelve",
+    "volvemos",
+    "vuelven"
+   ],
+   "preterite": [
+    "volví",
+    "volviste",
+    "volvió",
+    "volvimos",
+    "volvieron"
+   ],
+   "imperfect": [
+    "volvía",
+    "volvías",
+    "volvía",
+    "volvíamos",
+    "volvían"
+   ],
+   "future": [
+    "volveré",
+    "volverás",
+    "volverá",
+    "volveremos",
+    "volverán"
+   ]
+  },
+  "dormir": {
+   "present": [
+    "duermo",
+    "duermes",
+    "duerme",
+    "dormimos",
+    "duermen"
+   ],
+   "preterite": [
+    "dormí",
+    "dormiste",
+    "durmió",
+    "dormimos",
+    "durmieron"
+   ],
+   "imperfect": [
+    "dormía",
+    "dormías",
+    "dormía",
+    "dormíamos",
+    "dormían"
+   ],
+   "future": [
+    "dormiré",
+    "dormirás",
+    "dormirá",
+    "dormiremos",
+    "dormirán"
+   ]
+  },
+  "salir": {
+   "present": [
+    "salgo",
+    "sales",
+    "sale",
+    "salimos",
+    "salen"
+   ],
+   "preterite": [
+    "salí",
+    "saliste",
+    "salió",
+    "salimos",
+    "salieron"
+   ],
+   "imperfect": [
+    "salía",
+    "salías",
+    "salía",
+    "salíamos",
+    "salían"
+   ],
+   "future": [
+    "saldré",
+    "saldrás",
+    "saldrá",
+    "saldremos",
+    "saldrán"
+   ]
+  },
+  "tener": {
+   "present": [
+    "tengo",
+    "tienes",
+    "tiene",
+    "tenemos",
+    "tienen"
+   ],
+   "preterite": [
+    "tuve",
+    "tuviste",
+    "tuvo",
+    "tuvimos",
+    "tuvieron"
+   ],
+   "imperfect": [
+    "tenía",
+    "tenías",
+    "tenía",
+    "teníamos",
+    "tenían"
+   ],
+   "future": [
+    "tendré",
+    "tendrás",
+    "tendrá",
+    "tendremos",
+    "tendrán"
+   ]
+  },
+  "caerse": {
+   "present": [
+    "me caigo",
+    "te caes",
+    "se cae",
+    "nos caemos",
+    "se caen"
+   ],
+   "preterite": [
+    "me caí",
+    "te caíste",
+    "se cayó",
+    "nos caímos",
+    "se cayeron"
+   ],
+   "imperfect": [
+    "me caía",
+    "te caías",
+    "se caía",
+    "nos caíamos",
+    "se caían"
+   ],
+   "future": [
+    "me caeré",
+    "te caerás",
+    "se caerá",
+    "nos caeremos",
+    "se caerán"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "Mañana…",
+   "zone": "despues",
+   "s": "Mañana yo ___ a Chile.",
+   "verb": "viajar",
+   "tense": "future",
+   "p": 0,
+   "en": "Tomorrow I will travel to Chile.",
+   "why": "Mañana = tomorrow: later.",
+   "hint": "Mañana = tomorrow: it has not happened yet.",
+   "audio": "formas/m06/viajar-future-0.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "El año que viene…",
+   "zone": "despues",
+   "s": "El año que viene, mis hermanos ___ mucho.",
+   "verb": "estudiar",
+   "tense": "future",
+   "p": 4,
+   "en": "Next year my brothers will study a lot.",
+   "why": "El año que viene = next year: later.",
+   "hint": "Next year: the future.",
+   "audio": "formas/m06/estudiar-future-5.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer nosotros ___ las estrellas.",
+   "verb": "ver",
+   "tense": "preterite",
+   "p": 3,
+   "en": "Yesterday we saw the stars.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m06/ver-preterite-3.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "De niña…",
+   "zone": "antes",
+   "s": "De niña, mi madre ___ en el campo.",
+   "verb": "vivir",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "As a child, my mother lived in the country.",
+   "why": "De niña = as a child: how things used to be.",
+   "hint": "De niña = as a child: a habit or a description in the past.",
+   "audio": "formas/m06/vivir-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "En el futuro…",
+   "zone": "despues",
+   "s": "En el futuro, tú ___ muchas cosas.",
+   "verb": "aprender",
+   "tense": "future",
+   "p": 1,
+   "en": "In the future you will learn many things.",
+   "why": "En el futuro = in the future.",
+   "hint": "In the future: later.",
+   "audio": "formas/m06/aprender-future-1.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy yo ___ en casa.",
+   "verb": "estar",
+   "tense": "present",
+   "p": 0,
+   "en": "Today I am at home.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m05/estar-present-0.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Algún día…",
+   "zone": "despues",
+   "s": "Algún día, nosotros ___ a Chile.",
+   "verb": "volver",
+   "tense": "future",
+   "p": 3,
+   "en": "Someday we will return to Chile.",
+   "why": "Algún día = someday: later.",
+   "hint": "Someday: the future.",
+   "audio": "formas/m06/volver-future-3.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras mi abuelo ___, yo miraba el cielo.",
+   "verb": "dormir",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "While my grandfather was sleeping, I was looking at the sky.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m04/dormir-imperfect-2.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "Mañana…",
+   "zone": "despues",
+   "s": "Mañana mi padre ___ de casa.",
+   "verb": "salir",
+   "tense": "future",
+   "p": 2,
+   "en": "Tomorrow my father will leave home.",
+   "why": "Mañana = tomorrow: later.",
+   "hint": "Mañana = tomorrow: it has not happened yet.",
+   "audio": "formas/m06/salir-future-2.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Anoche…",
+   "zone": "antes",
+   "s": "Anoche tú ___ con tus amigos.",
+   "verb": "salir",
+   "tense": "preterite",
+   "p": 1,
+   "en": "Last night you went out with your friends.",
+   "why": "Anoche = last night: one finished action.",
+   "hint": "Anoche = last night: finished, in the past.",
+   "audio": "formas/m06/salir-preterite-1.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "El año que viene…",
+   "zone": "despues",
+   "s": "El año que viene yo ___ un trabajo.",
+   "verb": "tener",
+   "tense": "future",
+   "p": 0,
+   "en": "Next year I will have a job.",
+   "why": "El año que viene = next year: later.",
+   "hint": "Next year: the future.",
+   "audio": "formas/m06/tener-future-0.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "De repente…",
+   "zone": "antes",
+   "s": "De repente, el caballo ___.",
+   "verb": "caerse",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Suddenly the horse fell.",
+   "why": "De repente = suddenly: one thing happened.",
+   "hint": "De repente = suddenly: one action that happened and ended.",
+   "audio": "formas/m01/caerse-preterite-2.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  }
+ ],
+ "gloss": {
+  "viajar": "to travel",
+  "estudiar": "to study",
+  "ver": "to see",
+  "vivir": "to live",
+  "aprender": "to learn",
+  "estar": "to be",
+  "volver": "to return",
+  "dormir": "to sleep",
+  "salir": "to leave, to go out",
+  "tener": "to have",
+  "caerse": "to fall (down)"
+ }
+}

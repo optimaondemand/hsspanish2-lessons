@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson 9.05 · Mi historia · Spanish 2</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet"><style>
+:root{--ink:#3b2a1a;--sepia:#6b5137;--terra:#a5482b;--teal:#2f6f73;--paper:#f6eedb;--paper2:#fbf6ea;--leather:#5a3a25;
+--rule:#d9c9a6;--muted:#6b5d4a;--tape:rgba(226,208,150,.85);--green:#2A9D5C;--serif:Garamond,'Palatino Linotype','Book Antiqua',Georgia,serif;
+--hand:'Caveat','Segoe Print','Bradley Hand',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc9;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);background-image:radial-gradient(ellipse at 12% 6%,rgba(47,111,115,.07),transparent 40%),radial-gradient(ellipse at 90% 30%,rgba(165,72,43,.06),transparent 45%);box-shadow:0 0 0 1px #d8c8a4,0 8px 30px rgba(59,42,26,.18)}
+.band{background:var(--leather);color:#f3e6cc;display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px dashed rgba(243,230,204,.35);position:relative}
+.band img{width:38px;height:38px}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.8;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.9}
+.hero{position:relative}
+.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.95)}
+.hero .tape{position:absolute;width:120px;height:30px;background:var(--tape);top:-10px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.hero .tape.l{left:40px}.hero .tape.r{right:40px;transform:rotate(5deg)}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(59,42,26,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+.titlecard h1{font-family:var(--serif);font-size:44px;line-height:1.1;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;gap:0;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--serif);font-size:30px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--hand);font-size:28px;color:var(--terra);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}
+.card p{margin:8px 0}
+.wash{background:linear-gradient(100deg,rgba(47,111,115,.10),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+ul.goals{margin:6px 0 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:#efe3c6;border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--sepia);margin-left:8px;vertical-align:middle}
+/* guides */
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}
+.guide img{flex:0 0 auto;height:170px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:18px;padding:14px 18px;font-size:18px;box-shadow:2px 3px 0 rgba(107,81,55,.25);margin-bottom:24px}
+.bubble:after{content:'';position:absolute;left:-14px;bottom:18px;border:7px solid transparent;border-right-color:var(--sepia)}
+.bubble .who{font-family:var(--hand);font-size:24px;color:var(--terra);display:block;line-height:1}
+.tip{display:flex;gap:14px;align-items:center;background:#fffaf0;border:2px dashed #e2c27a;border-radius:14px;padding:12px 16px;margin:20px 0}
+.tip img{height:96px;flex:0 0 auto}
+.tip .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.say,.listen{font-size:20px;background:#fff;border:1px solid var(--rule);border-radius:999px;width:40px;height:40px;cursor:pointer;vertical-align:middle}
+.say.playing,.listen.playing{background:#dff0ea;border-color:var(--teal)}
+.listen{width:auto;height:auto;padding:4px 12px;font-size:15px}
+/* sketchbook table */
+.tablewrap{overflow-x:auto}
+table.vt{border-collapse:collapse;width:100%;font-size:18px;background:#fffdf7}
+table.vt th{background:#efe3c6;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sepia);padding:10px 12px;text-align:left;border-bottom:2px solid var(--rule)}
+table.vt td{padding:10px 12px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.vt .pic{width:256px}
+table.vt .pic img{display:block;width:240px;height:180px;object-fit:cover;border:6px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+table.vt .pic small{display:block;font-size:11.5px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:6px}
+table.vt .es{font-size:22px;font-weight:bold;color:var(--ink)}
+table.vt .en{font-size:18px;font-weight:600;color:#2d2a26}
+table.vt .ex{font-size:17px}
+table.vt .ex i{display:block;color:var(--muted);font-size:15px}
+/* choice checks (optima-widget) */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer}
+.widget-options button:hover{border-color:var(--teal)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+.culture{background:linear-gradient(100deg,rgba(165,72,43,.10),rgba(165,72,43,.02) 60%,transparent);border-left:5px solid var(--terra)}
+.framed{float:right;width:300px;margin:4px 0 12px 20px;background:#fff;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(0,0,0,.2);transform:rotate(1.2deg)}
+.framed img{display:block;width:100%}.framed small{display:block;font-size:12px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:5px}
+.clear{clear:both}
+/* before you leave (David 2026-12-07 big two-step box) */
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px;box-shadow:0 4px 14px rgba(26,107,61,.15)}
+.leave h3{font-size:28px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .shot{margin:12px 0 4px;display:inline-block;position:relative;padding:10px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px}
+.leave .shot img{display:block;width:440px;max-width:100%;height:auto}
+.leave .ring{position:absolute;left:calc(14px + 1%);top:6px;width:calc(62% - 6px);height:calc(100% - 12px);border:4px solid #d62828;border-radius:12px;animation:lp 1.4s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.04)}}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px;animation:lb 1.2s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.leave .lucasok{float:right;height:150px;margin:-10px 0 0 12px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:16px 18px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.lnote>img{height:150px;flex:0 0 auto}
+.lnote .who{font-family:var(--hand);font-size:26px;color:var(--teal);display:block;line-height:1}
+.lnote h3{font-family:var(--serif);font-size:24px;margin:2px 0 8px}
+.lnote table{border-collapse:collapse;font-size:19px;margin:8px 0;background:#fff;width:100%}
+.lnote th{background:#e6f0ef;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;text-align:left}
+.lnote td{padding:8px 12px;border-bottom:1px solid #eadfc4}
+.lnote td b{color:var(--terra)}
+.dicho{display:flex;gap:14px;align-items:center;background:linear-gradient(100deg,#fff6e0,#fffaf0);border:2px solid #e2c27a;border-radius:14px;padding:12px 16px;margin:22px 0}
+.dicho img{height:110px;flex:0 0 auto}
+.dicho .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.dicho .es{font-family:var(--serif);font-size:26px;font-style:italic;font-weight:bold;color:var(--ink);display:block;margin:2px 0}
+.dicho .en{font-size:17px;color:#2d2a26}
+
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:12px 16px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.forms-panel.show{display:block}
+.forms-panel h4{font-family:var(--serif);font-size:21px;margin:0 0 6px}
+.forms-panel table{border-collapse:collapse;font-size:19px;background:#fff}
+.forms-panel td{padding:6px 14px;border-bottom:1px solid #eadfc4}.forms-panel td:first-child{color:var(--muted);font-size:16px}
+.forms-panel td b{color:var(--terra)}.forms-panel p{margin:8px 0 0;font-size:16px}
+</style><script defer src="../../shared/read-aloud/read-aloud.js?target=es"></script><style>
+.lnote td .say{width:34px;height:34px;font-size:16px}
+.lnote .forms td:first-child{color:var(--muted);width:42%}
+.lnote .forms td.f{font-size:21px;font-weight:bold}
+.mw-acc{margin:8px 0 6px;background:#fffdf7;border:1px dashed #c9b58a;border-radius:8px;padding:6px 12px 8px;max-width:560px}
+.mw-acc span{display:block;font-size:13px;color:var(--muted);font-style:italic}
+.mw-acc button{min-width:36px;font-size:19px;padding:3px 8px;margin:4px 4px 0 0;border:1px solid var(--rule);border-bottom:2px solid #c7922c;background:#fff;border-radius:6px;cursor:pointer;color:var(--ink)}
+.mw-acc button:hover{border-color:var(--teal)}
+ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}
+ol.typed li{margin:6px 0}
+ol.typed textarea{width:170px;max-width:100%;font:inherit;font-size:18px;padding:2px 8px;margin-left:8px;border:1px solid #9aa6b2;border-radius:4px;vertical-align:middle;resize:none;height:36px}
+.reveal-btn{background:var(--leather);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit}
+.reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}
+.reveal-body.show{display:block}
+.dlg{margin:10px 0;border:1px solid var(--rule);background:#fffdf7;border-radius:6px;padding:8px 14px}
+.dlg p{margin:0;padding:10px 0;font-size:19px;line-height:1.6;border-top:2px solid var(--rule)}.dlg p:first-child{border-top:0}.dlg .sp{display:inline-block;min-width:118px;font:700 17px "Segoe UI",Arial,sans-serif;color:#fff;background:var(--terra);border-radius:14px;padding:3px 12px;margin-right:12px;text-align:center;letter-spacing:.02em}
+.reading{font-family:var(--serif);font-size:23px;line-height:1.75;background:#fffdf7;border:1px solid var(--rule);border-radius:4px;padding:14px 20px;margin:8px 0}
+.speaker{display:block;width:fit-content;margin:30px 0 8px;padding:4px 16px;border-radius:16px;background:var(--terra);color:#fff;font:700 19px "Segoe UI",Arial,sans-serif;letter-spacing:.02em;position:relative}.speaker:first-child{margin-top:4px}.sp.c1,.speaker.c1{background:#a5482b}.sp.c2,.speaker.c2{background:#2f6f73}.sp.c3,.speaker.c3{background:#2b5d9b}.sp.c4,.speaker.c4{background:#6b4a8a}.sp.c5,.speaker.c5{background:#4f7a2e}.lectura:has(+ .speaker){position:relative}.lectura:has(+ .speaker)::after{content:"";position:absolute;left:0;right:0;bottom:-17px;border-top:2px solid var(--rule)}
+.assess{background:#fffdf7;border:1px solid var(--rule);border-top:5px solid var(--terra);border-radius:6px;padding:16px 20px;margin:16px 0}
+.assess h3{font-family:var(--serif);font-size:26px;margin:0 0 6px}
+.btn-canvas{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:bold;font-size:18px;padding:10px 20px;border-radius:8px;margin-top:8px}
+.btn-canvas:hover{background:#245a5d}
+table.rub{border-collapse:collapse;width:100%;font-size:17px;background:#fff;margin:8px 0}
+table.rub th{background:#efe3c6;color:var(--sepia);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;text-align:left}
+table.rub td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:top}
+table.rub td:first-child{font-weight:bold;width:22%}
+.virtue{background:linear-gradient(100deg,rgba(47,111,115,.12),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 12px 4px 6px;font-size:18px}
+.chips .say{width:32px;height:32px;font-size:15px;margin-right:4px}
+</style><style>
+.rev{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:12px 0}
+.rev .pg{background:#fffdf7;border:1px solid var(--rule);border-radius:4px;padding:10px 12px 12px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.rev .pg img{display:block;width:100%;height:120px;object-fit:cover;border:5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25)}
+.rev .pg h4{font-family:var(--serif);font-size:20px;margin:8px 0 4px}
+.rev .pg ul{list-style:none;margin:0;padding:0}.rev .pg li{margin:6px 0;font-size:18px}
+.rev .pg li b{font-size:19px}.rev .pg li span{color:#2d2a26;font-weight:600;font-size:16px}
+.rev .say{width:32px;height:32px;font-size:15px;margin-right:6px}
+</style></head>
+<body>
+<div class="page">
+<div class="band" data-ra-skip><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Spanish 2 · Semester 2<br>Módulo 9 · Mi historia</span></div>
+<div class="hero" data-ra-skip><img class="paint" src="img/weitsch-banda.jpg" alt="A camp on a plain below a huge snowy volcano: two travelers with instruments, a tent, a dog and people by a fire"><span class="tape l"></span><span class="tape r"></span></div>
+<div class="titlecard"><div class="kick">Spanish 2 · Módulo 9 · Mi historia (My story)</div><h1>¿Qué recuerdas del año?</h1><div class="sub">Review, then the cumulative Vocabulary Check and Lengua en acción · Lesson 9.05 · Day 5 of 8 · about 50 minutes</div></div>
+<div class="caption">El cuaderno de viaje, última página: Friedrich Georg Weitsch, <i>Humboldt y Bonpland al pie del Chimborazo</i>, 1806 (public domain). The snowy volcano is Chimborazo, in Ecuador.</div>
+<div class="info"><div><span class="l">Quarter / Module</span><span class="v">Q4 · Módulo 9</span></div><div><span class="l">Lesson</span><span class="v">Lesson 9.05 · Day 5 of 8</span></div><div><span class="l">Topic</span><span class="v">Assessment hub: Vocabulary Check + Lengua en acción</span></div><div><span class="l">Country</span><span class="v">El mundo hispano · Ecuador</span></div></div>
+<main>
+<div class="guide"><img src="../img/guides/lucas-hola.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>¡Hola! Hoy recordamos las palabras de todo el año. ¿Estás listo? ¿Estás lista?<br><span style="font-size:16px;color:#6b5d4a">(Hi! Today we remember the words of the whole year. Are you ready?)</span> <button class="listen" data-audio="guias/lucas-m09-hola-5.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<section class="card wash"><span class="kick">Today's focus</span><p class="focus">Today is an <b>assessment day</b>. Warm up with the words of the whole semester, then take two of this module's four assessments: the cumulative <b>Vocabulary Check</b> and <b>Lengua en acción</b>.</p><p><b>By the end of this lesson you will be able to…</b></p><ul class="goals"><li>recognize the words of the semester by ear;</li><li>use every tense of the year in new sentences;</li><li>complete the Vocabulary Check and Lengua en acción.</li></ul></section>
+<section class="card "><span class="kick">Repaso · warm up</span><h2><span class="num">I</span>The words and the verbs of the year</h2><p>Listen to the words of the year, page by page. Then choose.</p><div class="rev"><div class="pg"><img src="img/cuaderno/m05.jpg" alt="The painting of Módulo 5 · Narrar una historia" loading="lazy"><h4>Módulo 5 · Narrar una historia</h4><ul><li><button class="say" data-audio="vocab/m09-r-habia-una-vez.mp3" aria-label="Listen: había una vez">🔊</button><b lang="es">había una vez</b> <span>· once upon a time</span></li><li><button class="say" data-audio="vocab/m09-r-de-pronto.mp3" aria-label="Listen: de pronto">🔊</button><b lang="es">de pronto</b> <span>· suddenly</span></li><li><button class="say" data-audio="vocab/m09-r-al-final.mp3" aria-label="Listen: al final">🔊</button><b lang="es">al final</b> <span>· in the end</span></li><li><button class="say" data-audio="vocab/m09-r-volcan.mp3" aria-label="Listen: el volcán">🔊</button><b lang="es">el volcán</b> <span>· the volcano</span></li><li><button class="say" data-audio="vocab/m09-r-selva.mp3" aria-label="Listen: la selva">🔊</button><b lang="es">la selva</b> <span>· the jungle, the rainforest</span></li></ul></div><div class="pg"><img src="img/cuaderno/m06.jpg" alt="The painting of Módulo 6 · El futuro que viene" loading="lazy"><h4>Módulo 6 · El futuro que viene</h4><ul><li><button class="say" data-audio="vocab/m09-r-futuro.mp3" aria-label="Listen: el futuro">🔊</button><b lang="es">el futuro</b> <span>· the future</span></li><li><button class="say" data-audio="vocab/m09-r-sueno.mp3" aria-label="Listen: el sueño">🔊</button><b lang="es">el sueño</b> <span>· the dream</span></li><li><button class="say" data-audio="vocab/m09-r-cientifico.mp3" aria-label="Listen: el científico, la científica">🔊</button><b lang="es">el científico, la científica</b> <span>· the scientist</span></li><li><button class="say" data-audio="vocab/m09-r-universidad.mp3" aria-label="Listen: la universidad">🔊</button><b lang="es">la universidad</b> <span>· the university</span></li><li><button class="say" data-audio="vocab/m09-r-algun-dia.mp3" aria-label="Listen: algún día">🔊</button><b lang="es">algún día</b> <span>· some day</span></li><li><button class="say" data-audio="vocab/m09-r-lograr.mp3" aria-label="Listen: lograr">🔊</button><b lang="es">lograr</b> <span>· to achieve</span></li></ul></div><div class="pg"><img src="img/cuaderno/m07.jpg" alt="The painting of Módulo 7 · Lo que haría yo" loading="lazy"><h4>Módulo 7 · Lo que haría yo</h4><ul><li><button class="say" data-audio="vocab/m09-r-consejo.mp3" aria-label="Listen: el consejo">🔊</button><b lang="es">el consejo</b> <span>· the piece of advice</span></li><li><button class="say" data-audio="vocab/m09-r-deber.mp3" aria-label="Listen: deber">🔊</button><b lang="es">deber</b> <span>· should, ought to</span></li><li><button class="say" data-audio="vocab/m09-r-en-tu-lugar.mp3" aria-label="Listen: en tu lugar">🔊</button><b lang="es">en tu lugar</b> <span>· if I were you</span></li><li><button class="say" data-audio="vocab/m09-r-tren.mp3" aria-label="Listen: el tren">🔊</button><b lang="es">el tren</b> <span>· the train</span></li><li><button class="say" data-audio="vocab/m09-r-me-gustaria.mp3" aria-label="Listen: me gustaría">🔊</button><b lang="es">me gustaría</b> <span>· I would like</span></li></ul></div><div class="pg"><img src="img/cuaderno/m08.jpg" alt="The painting of Módulo 8 · Consejos y favores" loading="lazy"><h4>Módulo 8 · Consejos y favores</h4><ul><li><button class="say" data-audio="vocab/m09-r-ayudar.mp3" aria-label="Listen: ayudar">🔊</button><b lang="es">ayudar</b> <span>· to help</span></li><li><button class="say" data-audio="vocab/m09-r-regalar.mp3" aria-label="Listen: regalar">🔊</button><b lang="es">regalar</b> <span>· to give as a gift</span></li><li><button class="say" data-audio="vocab/m09-r-mostrar.mp3" aria-label="Listen: mostrar">🔊</button><b lang="es">mostrar</b> <span>· to show</span></li><li><button class="say" data-audio="vocab/m09-r-pastel.mp3" aria-label="Listen: el pastel">🔊</button><b lang="es">el pastel</b> <span>· the cake</span></li><li><button class="say" data-audio="vocab/m09-r-hacer-un-favor.mp3" aria-label="Listen: hacer un favor">🔊</button><b lang="es">hacer un favor</b> <span>· to do a favor</span></li></ul></div></div><div class="optima-widget ow-eval" data-why="" data-hint="Listen again on the pages above."><div class="widget-kicker">Escucha · 1</div><div class="widget-question"><button class="say" data-audio="vocab/m09-r-niebla.mp3" aria-label="Listen">🔊</button> What does this word mean?</div><div class="widget-options"><button data-correct="false">the rain</button><button data-correct="true">the fog</button><button data-correct="false">the bridge</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="" data-hint="Listen again on the pages above."><div class="widget-kicker">Escucha · 2</div><div class="widget-question"><button class="say" data-audio="vocab/m09-r-lograr.mp3" aria-label="Listen">🔊</button> What does this word mean?</div><div class="widget-options"><button data-correct="true">to achieve</button><button data-correct="false">to help</button><button data-correct="false">to discover</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="" data-hint="Listen again on the pages above."><div class="widget-kicker">Escucha · 3</div><div class="widget-question"><button class="say" data-audio="vocab/m09-r-en-tu-lugar.mp3" aria-label="Listen">🔊</button> What does this word mean?</div><div class="widget-options"><button data-correct="false">some day</button><button data-correct="false">in the end</button><button data-correct="true">if I were you</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="" data-hint="Listen again on the pages above."><div class="widget-kicker">Escucha · 4</div><div class="widget-question"><button class="say" data-audio="vocab/m09-r-regalar.mp3" aria-label="Listen">🔊</button> What does this word mean?</div><div class="widget-options"><button data-correct="false">to show</button><button data-correct="true">to give as a gift</button><button data-correct="false">to send</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="Ayer: the preterite, the i-group: vinieron." data-hint="Look back at the lesson where you learned it."><div class="widget-kicker">Repaso · 1</div><div class="widget-question">Ayer mis tíos ___ a mi casa. <i>(venir)</i></div><div class="widget-options"><button data-correct="true">vinieron</button><button data-correct="false">venieron</button><button data-correct="false">vendrán</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the preterite forms of <b>venir</b></button><div class="forms-panel"><h4>venir · in the past (pretérito)</h4><table><tr><td>yo</td><td>v<b>i</b>ne</td></tr><tr><td>tú</td><td>v<b>i</b>niste</td></tr><tr><td>él / ella / usted</td><td>v<b>i</b>no</td></tr><tr><td>nosotros / nosotras</td><td>v<b>i</b>nimos</td></tr><tr><td>ellos / ellas / ustedes</td><td>v<b>i</b>nieron</td></tr></table><p>The i-group: stem vin-, no accents (Módulo 2).</p></div></div>
+<div class="optima-widget ow-eval" data-why="De niño: a habit, iba." data-hint="Look back at the lesson where you learned it."><div class="widget-kicker">Repaso · 2</div><div class="widget-question">De niño, yo ___ a la escuela en bicicleta. <i>(ir)</i></div><div class="widget-options"><button data-correct="false">fui</button><button data-correct="true">iba</button><button data-correct="false">iré</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the imperfect forms of <b>ir</b></button><div class="forms-panel"><h4>ir · in the past: the imperfect (imperfecto)</h4><table><tr><td>yo</td><td>iba</td></tr><tr><td>tú</td><td>ibas</td></tr><tr><td>él / ella / usted</td><td>iba</td></tr><tr><td>nosotros / nosotras</td><td>íbamos</td></tr><tr><td>ellos / ellas / ustedes</td><td>iban</td></tr></table><p>One of the three irregular verbs of the imperfect: ser, ir, ver (Módulo 3).</p></div></div>
+<div class="optima-widget ow-eval" data-why="Dentro de diez años: the future." data-hint="Look back at the lesson where you learned it."><div class="widget-kicker">Repaso · 3</div><div class="widget-question">Dentro de diez años, ellos ___ en la universidad. <i>(estar)</i></div><div class="widget-options"><button data-correct="true">estarán</button><button data-correct="false">estuvieron</button><button data-correct="false">estaban</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button><button class="forms-btn" type="button">📖 See all the future forms of <b>estar</b></button><div class="forms-panel"><h4>estar · in the future (futuro)</h4><table><tr><td>yo</td><td>estar<b>é</b></td></tr><tr><td>tú</td><td>estar<b>ás</b></td></tr><tr><td>él / ella / usted</td><td>estar<b>á</b></td></tr><tr><td>nosotros / nosotras</td><td>estar<b>emos</b></td></tr><tr><td>ellos / ellas / ustedes</td><td>estar<b>án</b></td></tr></table><p>Regular: the whole infinitive + é, ás, á, emos, án. Every form but nosotros has an accent (Módulo 6).</p></div></div>
+<div class="optima-widget ow-eval" data-why="las fotos = las; to us = nos, first." data-hint="Look back at the lesson where you learned it."><div class="widget-kicker">Repaso · 4</div><div class="widget-question">Las fotos: mi abuela ___ mostró.</div><div class="widget-options"><button data-correct="true">nos las</button><button data-correct="false">nos los</button><button data-correct="false">las nos</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+</section>
+<div class="tip"><img src="../img/guides/martina-consejo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span>Before the quizzes, open the <b>vocabulary page</b> and listen to the year in review, page by page. It takes ten minutes! <button class="listen" data-audio="guias/martina-m09-tip-905.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">Evaluación · Lesson 9.05</span><h2><span class="num">II</span>Vocabulary Check and Lengua en acción</h2><div class="assess"><h3>Vocabulary Check · Módulo 9 (cumulative) <span class="pill">20 points</span></h3><p>A <b>listening</b> quiz on the words of the whole semester, with the six new words of this module. Use headphones.</p><ul class="goals"><li><b>Listen and choose:</b> hear a word, choose its meaning.</li><li><b>Word in a sentence:</b> hear a sentence, choose the word that fits.</li></ul><p><b>One attempt.</b> It grades itself. It should be completed by the end of the module.</p><p class="canvas-where" data-canvas="vc-m09" style="margin:10px 0 0;padding:10px 14px;background:#eef6f6;border:2px solid #2f6f73;border-radius:8px;font-size:17px;line-height:1.5;color:#1f3f41">&#9654; <strong>To open it:</strong> go back to Módulo 9 in Canvas. It is on the Módulo 9 start page and in the module list, right after this lesson.</p></div>
+<div class="assess"><h3>Lengua en acción · Módulo 9 (cumulative) <span class="pill">20 points</span></h3><p>A new story across every tense, in three kinds of items, all practiced this semester:</p><ul class="goals"><li><b>Understand:</b> questions in English about the story.</li><li><b>Put the words in order:</b> build a sentence. Every correct order counts.</li><li><b>Complete the passage:</b> choose the right tense.</li></ul><p><b>One attempt.</b> It grades itself. It should be completed by the end of the module.</p><p class="canvas-where" data-canvas="lea-m09" style="margin:10px 0 0;padding:10px 14px;background:#eef6f6;border:2px solid #2f6f73;border-radius:8px;font-size:17px;line-height:1.5;color:#1f3f41">&#9654; <strong>To open it:</strong> go back to Módulo 9 in Canvas. It is on the Módulo 9 start page and in the module list, right after this lesson.</p></div>
+<div class="lnote"><img src="../img/guides/lucas-rasca.png" alt="Lucas, our guide"><div><span class="who">Lucas reminds you</span><h3>Typing in a quiz</h3><p>In graded items, a missing accent, capital or period is <b>not</b> marked wrong. One exception: an accent that makes a <b>different word</b> counts (<i>tú</i> = you, <i>tu</i> = your; <i>hablé</i> = I spoke, <i>hable</i>).</p><p>Under each typed item there is a line of accented letters (<i>á é í ó ú ñ</i>) you can copy.</p><button class="listen" data-audio="guias/lucas-def0938bbe.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+</section>
+<div class="tip"><img src="../img/guides/martina-bravo.png" alt="Martina the cat"><div><span class="who">Martina says</span>A whole year of words, and they are all yours. ¡Tú puedes! <button class="listen" data-audio="guias/martina-m09-animo-905.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<div class="dicho"><img src="../img/guides/martina-mira.png" alt="Martina the cat"><div><span class="who">Martina's dicho of the day</span><span class="es">«El saber no ocupa lugar.»</span><span class="en">Knowledge takes up no space. You can never know too much. Everything you learned this year still fits in your head!</span> <button class="listen" data-audio="guias/martina-m09-dicho-905.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">What's next</span><h2>Mañana</h2><p>Next lesson: the sounds of the year, and your capstone <b>Tarea oral</b>, <i>Mi historia</i>.</p><p>Your four assessments for this module (Vocabulary Check, Lengua en acción, Tarea oral and Grammar Quiz) are listed on the Módulo 9 start page. You should complete them by the end of the module. The Semester 2 Final is in this module too.</p></section>
+<div class="tip"><img src="../img/guides/martina-bravo.png" alt="Martina the cat"><div><span class="who">Martina says</span>Great job today! Don't forget to click <b>Mark as done</b> in Canvas. ¡Hasta luego! <button class="listen" data-audio="guias/martina-m09-adios.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<div class="markdone leave" role="region" aria-label="Before you leave"><img class="lucasok" src="../img/guides/lucas-bien.png" alt=""><h3>✅ Before you leave</h3><div class="step"><div class="n">1</div><div class="txt"><b>Take the two assessments.</b> Go back to Módulo 9 in Canvas and open the Vocabulary Check and Lengua en acción. Both should be completed by the end of the module.</div></div><div class="step"><div class="n">2</div><div class="txt"><b class="big">Click “Mark as done” in Canvas.</b> It is <b>not</b> on this lesson: scroll down <b>below this lesson</b>. At the <b>bottom right</b>, next to <b>Next</b>, click this button:<br><span class="shot"><img src="../../img/canvas-mark-as-done.png" alt="Canvas's Mark as done button, a grey button with an empty circle, just to the left of the Next button"><span class="ring" aria-hidden="true"></span></span><br>When the circle turns into a <b>check mark (✓ Done)</b>, Canvas has recorded this lesson.</div></div><div class="down" aria-hidden="true">▼ ▼ ▼</div></div>
+</main>
+<footer>Paintings, plates and photographs: public domain or open licenses, via Wikimedia Commons (each credited under its picture and in CREDITS-m09.json). Weitsch banner: public domain. Lucas and Martina: AI-generated illustrations based on photos used with permission. Voices and sounds: ElevenLabs. Spanish 2 (0708350) · Semester 2 · Módulo 9.</footer>
+</div>
+<script>
+(function(){var A='../audio/',p=new Audio(),act=null;function off(){if(act){act.classList.remove('playing');act=null}}
+p.addEventListener('ended',off);
+document.addEventListener('click',function(e){
+ var el=e.target.closest('[data-audio]');
+ if(el){e.preventDefault();if(act===el&&!p.paused){p.pause();off();return}off();p.src=A+el.getAttribute('data-audio');p.currentTime=0;
+  var q=p.play();if(q&&q.then)q.then(function(){el.classList.add('playing');act=el}).catch(function(){});return}
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent=(w2.dataset.yes||'¡Muy bien!')+' '+(w2.dataset.why||'');
+   var all=document.querySelectorAll('.ow-eval'),done=[].filter.call(all,function(x){return x.querySelector('button.correct')}).length;
+   if(all.length&&done===all.length&&window.Martina)setTimeout(window.Martina.celebrate,600);}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Martina\'s hint: '+w2.dataset.hint):(w2.dataset.no||'Not quite. Try again.');}
+  fb.classList.add('show')}
+});})();
+/* speaker labels: one color per person (David 2026-12-09: names must stand out) */
+(function(){function tag(els,key){var m={};els.forEach(function(e){if(/\bc\d\b/.test(e.className))return;var n=key(e);if(!(n in m))m[n]=Object.keys(m).length%5+1;e.classList.add('c'+m[n]);});}
+document.querySelectorAll('.dlg').forEach(function(d){tag(d.querySelectorAll('.sp'),function(e){return e.textContent.replace(':','').trim().toLowerCase();});});
+tag(document.querySelectorAll('.speaker'),function(e){return e.textContent.split(/[,\u00b7]/)[0].trim().toLowerCase();});})();
+
+(function(){document.addEventListener('click',function(e){
+ var b=e.target.closest('.forms-btn');if(b){var p=b.parentNode.querySelector('.forms-panel');if(p)p.classList.toggle('show');return}
+ var o=e.target.closest('.ow-eval .widget-options button');if(o&&o.dataset.correct!=='true'){var w=o.closest('.optima-widget');
+  if((+w.dataset.tries||0)>=2){var p2=w.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}});})();
+</script>
+<script src="../../my-work.js"></script>
+<script src="../../martina.js" data-img="../img/guides/" data-mod="m09"></script>
+</body></html>

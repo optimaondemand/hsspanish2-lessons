@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vocabulario · Módulo 4 · Spanish 2</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet"><style>
+:root{--ink:#3b2a1a;--sepia:#6b5137;--terra:#a5482b;--teal:#2f6f73;--paper:#f6eedb;--paper2:#fbf6ea;--leather:#5a3a25;
+--rule:#d9c9a6;--muted:#6b5d4a;--tape:rgba(226,208,150,.85);--green:#2A9D5C;--serif:Garamond,'Palatino Linotype','Book Antiqua',Georgia,serif;
+--hand:'Caveat','Segoe Print','Bradley Hand',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc9;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);background-image:radial-gradient(ellipse at 12% 6%,rgba(47,111,115,.07),transparent 40%),radial-gradient(ellipse at 90% 30%,rgba(165,72,43,.06),transparent 45%);box-shadow:0 0 0 1px #d8c8a4,0 8px 30px rgba(59,42,26,.18)}
+.band{background:var(--leather);color:#f3e6cc;display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px dashed rgba(243,230,204,.35);position:relative}
+.band img{width:38px;height:38px}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.8;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.9}
+.hero{position:relative}
+.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.95)}
+.hero .tape{position:absolute;width:120px;height:30px;background:var(--tape);top:-10px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.hero .tape.l{left:40px}.hero .tape.r{right:40px;transform:rotate(5deg)}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(59,42,26,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+.titlecard h1{font-family:var(--serif);font-size:44px;line-height:1.1;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;gap:0;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--serif);font-size:30px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--hand);font-size:28px;color:var(--terra);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}
+.card p{margin:8px 0}
+.wash{background:linear-gradient(100deg,rgba(47,111,115,.10),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+ul.goals{margin:6px 0 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:#efe3c6;border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--sepia);margin-left:8px;vertical-align:middle}
+/* guides */
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}
+.guide img{flex:0 0 auto;height:170px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:18px;padding:14px 18px;font-size:18px;box-shadow:2px 3px 0 rgba(107,81,55,.25);margin-bottom:24px}
+.bubble:after{content:'';position:absolute;left:-14px;bottom:18px;border:7px solid transparent;border-right-color:var(--sepia)}
+.bubble .who{font-family:var(--hand);font-size:24px;color:var(--terra);display:block;line-height:1}
+.tip{display:flex;gap:14px;align-items:center;background:#fffaf0;border:2px dashed #e2c27a;border-radius:14px;padding:12px 16px;margin:20px 0}
+.tip img{height:96px;flex:0 0 auto}
+.tip .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.say,.listen{font-size:20px;background:#fff;border:1px solid var(--rule);border-radius:999px;width:40px;height:40px;cursor:pointer;vertical-align:middle}
+.say.playing,.listen.playing{background:#dff0ea;border-color:var(--teal)}
+.listen{width:auto;height:auto;padding:4px 12px;font-size:15px}
+/* sketchbook table */
+.tablewrap{overflow-x:auto}
+table.vt{border-collapse:collapse;width:100%;font-size:18px;background:#fffdf7}
+table.vt th{background:#efe3c6;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sepia);padding:10px 12px;text-align:left;border-bottom:2px solid var(--rule)}
+table.vt td{padding:10px 12px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.vt .pic{width:256px}
+table.vt .pic img{display:block;width:240px;height:180px;object-fit:cover;border:6px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+table.vt .pic small{display:block;font-size:11.5px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:6px}
+table.vt .es{font-size:22px;font-weight:bold;color:var(--ink)}
+table.vt .en{font-size:18px;font-weight:600;color:#2d2a26}
+table.vt .ex{font-size:17px}
+table.vt .ex i{display:block;color:var(--muted);font-size:15px}
+/* choice checks (optima-widget) */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer}
+.widget-options button:hover{border-color:var(--teal)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+.culture{background:linear-gradient(100deg,rgba(165,72,43,.10),rgba(165,72,43,.02) 60%,transparent);border-left:5px solid var(--terra)}
+.framed{float:right;width:300px;margin:4px 0 12px 20px;background:#fff;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(0,0,0,.2);transform:rotate(1.2deg)}
+.framed img{display:block;width:100%}.framed small{display:block;font-size:12px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:5px}
+.clear{clear:both}
+/* before you leave (David 2026-12-07 big two-step box) */
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px;box-shadow:0 4px 14px rgba(26,107,61,.15)}
+.leave h3{font-size:28px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .shot{margin:12px 0 4px;display:inline-block;position:relative;padding:10px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px}
+.leave .shot img{display:block;width:440px;max-width:100%;height:auto}
+.leave .ring{position:absolute;left:calc(14px + 1%);top:6px;width:calc(62% - 6px);height:calc(100% - 12px);border:4px solid #d62828;border-radius:12px;animation:lp 1.4s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.04)}}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px;animation:lb 1.2s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.leave .lucasok{float:right;height:150px;margin:-10px 0 0 12px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:16px 18px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.lnote>img{height:150px;flex:0 0 auto}
+.lnote .who{font-family:var(--hand);font-size:26px;color:var(--teal);display:block;line-height:1}
+.lnote h3{font-family:var(--serif);font-size:24px;margin:2px 0 8px}
+.lnote table{border-collapse:collapse;font-size:19px;margin:8px 0;background:#fff;width:100%}
+.lnote th{background:#e6f0ef;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;text-align:left}
+.lnote td{padding:8px 12px;border-bottom:1px solid #eadfc4}
+.lnote td b{color:var(--terra)}
+.dicho{display:flex;gap:14px;align-items:center;background:linear-gradient(100deg,#fff6e0,#fffaf0);border:2px solid #e2c27a;border-radius:14px;padding:12px 16px;margin:22px 0}
+.dicho img{height:110px;flex:0 0 auto}
+.dicho .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.dicho .es{font-family:var(--serif);font-size:26px;font-style:italic;font-weight:bold;color:var(--ink);display:block;margin:2px 0}
+.dicho .en{font-size:17px;color:#2d2a26}
+
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:12px 16px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.forms-panel.show{display:block}
+.forms-panel h4{font-family:var(--serif);font-size:21px;margin:0 0 6px}
+.forms-panel table{border-collapse:collapse;font-size:19px;background:#fff}
+.forms-panel td{padding:6px 14px;border-bottom:1px solid #eadfc4}.forms-panel td:first-child{color:var(--muted);font-size:16px}
+.forms-panel td b{color:var(--terra)}.forms-panel p{margin:8px 0 0;font-size:16px}
+</style><script defer src="../../shared/read-aloud/read-aloud.js?target=es"></script></head>
+<body>
+<div class="page">
+<div class="band" data-ra-skip><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Spanish 2 · Semester 2<br>Módulo 4 · Aquel día</span></div>
+<div class="hero" data-ra-skip><img class="paint" src="img/church-banda.jpg" alt="A tall waterfall falls into a deep green canyon; mist rises and the sky is cloudy"><span class="tape l"></span><span class="tape r"></span></div>
+<div class="titlecard"><div class="kick">Spanish 2 · Módulo 4 · Aquel día</div><h1>Vocabulario · Módulo 4</h1><div class="sub">Rain, fog, surprises, and how to keep calm · 22 new words</div></div>
+<div class="caption">El cuaderno de viaje, página 4: Frederic Edwin Church, <i>El salto del Tequendama, cerca de Bogotá</i>, 1854 (public domain). <i>El salto</i> here means “the falls”: a river drops into a deep canyon in the fog.</div>
+<div class="info"><div><span class="l">Course</span><span class="v">Spanish 2 · Semester 2</span></div><div><span class="l">Module</span><span class="v">Módulo 4 · Aquel día</span></div><div><span class="l">Page</span><span class="v">Vocabulary (use it all module long)</span></div></div>
+<main>
+<div class="guide"><img src="../img/guides/lucas-mira.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>This is your word page for the whole module. Click 🔊 to hear each word, then say it out loud. Click the second 🔊 to hear it in a sentence. Come back here whenever you need a word. <button class="listen" data-audio="guias/lucas-66b52dde72.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<section class="card wash"><span class="kick">How to use this page</span><ul class="goals"><li><b>Listen, then repeat</b> each word, article and all (<i>la niebla</i>, <i>el puente</i>).</li><li><b>Look at the picture</b> while you say the word: your memory links them.</li><li>The examples use Spanish you already know. Read the English only after you have tried the Spanish.</li></ul></section>
+<section class="card "><span class="kick">Sección A · weather and place</span><h2>El tiempo y el lugar</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-sorpresa.mp3" aria-label="Listen: la sorpresa">🔊</button></td><td class="pic"><img src="img/vocab/sorpresa.jpg" alt="the surprise" loading="lazy"><small>Nithyanandan Babu, <i>Child - Surprise</i>, 2012-07-04 (CC BY-SA 4.0)</small></td><td><span class="es">la sorpresa</span><br><span class="en">the surprise</span></td><td class="ex"><button class="say" data-audio="vocab/m04-sorpresa-ej.mp3" aria-label="Listen to the example">🔊</button> ¡Qué sorpresa! Mi abuela está aquí.<i>What a surprise! My grandmother is here.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-ruido.mp3" aria-label="Listen: el ruido">🔊</button></td><td class="pic"><img src="img/vocab/ruido.jpg" alt="the noise" loading="lazy"><small>Luis Miguel Bugallo Sánchez, <i>Ruído Noise 041113GFDL</i>, 2005</small></td><td><span class="es">el ruido</span><br><span class="en">the noise</span></td><td class="ex"><button class="say" data-audio="vocab/m04-ruido-ej.mp3" aria-label="Listen to the example">🔊</button> Hay mucho ruido en la calle.<i>There is a lot of noise in the street.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-lluvia.mp3" aria-label="Listen: la lluvia">🔊</button></td><td class="pic"><img src="img/vocab/lluvia.jpg" alt="the rain" loading="lazy"><small>StephenWright, <i>People with umbrellas in the United Kingdom</i> (CC BY-SA 3.0)</small></td><td><span class="es">la lluvia</span><br><span class="en">the rain</span></td><td class="ex"><button class="say" data-audio="vocab/m04-lluvia-ej.mp3" aria-label="Listen to the example">🔊</button> En Bogotá hay lluvia casi todas las tardes.<i>In Bogotá there is rain almost every afternoon.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-tormenta.mp3" aria-label="Listen: la tormenta">🔊</button></td><td class="pic"><img src="img/vocab/tormenta.jpg" alt="the storm" loading="lazy"><small>Arnold Paul, <i>Cloud cumulonimbus at baltic sea(1)</i>, 2005-07-18 (CC BY-SA 2.5)</small></td><td><span class="es">la tormenta</span><br><span class="en">the storm</span></td><td class="ex"><button class="say" data-audio="vocab/m04-tormenta-ej.mp3" aria-label="Listen to the example">🔊</button> La tormenta empezó a las tres.<i>The storm started at three.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-trueno.mp3" aria-label="Listen: el trueno">🔊</button></td><td class="pic"><img src="img/vocab/trueno.jpg" alt="the thunder" loading="lazy"><small>Mathias Krumbholz, <i>Lightning Pritzerbe 01 (MK)</i>, 2010-09-24 (CC BY-SA 3.0)</small></td><td><span class="es">el trueno</span><br><span class="en">the thunder</span></td><td class="ex"><button class="say" data-audio="vocab/m04-trueno-ej.mp3" aria-label="Listen to the example">🔊</button> El trueno fue muy fuerte.<i>The thunder was very loud.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-relampago.mp3" aria-label="Listen: el relámpago">🔊</button></td><td class="pic"><img src="img/vocab/relampago.jpg" alt="the lightning" loading="lazy"><small>Hansueli Krapf, <i>Lightning 14.07.2009 20-42-33</i>, 2009-07-14 (CC BY-SA 3.0)</small></td><td><span class="es">el relámpago</span><br><span class="en">the lightning</span></td><td class="ex"><button class="say" data-audio="vocab/m04-relampago-ej.mp3" aria-label="Listen to the example">🔊</button> Vi un relámpago y oí un trueno.<i>I saw a flash of lightning and heard thunder.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-niebla.mp3" aria-label="Listen: la niebla">🔊</button></td><td class="pic"><img src="img/vocab/niebla.jpg" alt="the fog" loading="lazy"><small>Jedidiahhorne, <i>WLE2026 CO - Bosque de niebla, Parque Natural Chicaque (81)</i>, 2025-07-26 (CC BY-SA 4.0)</small></td><td><span class="es">la niebla</span><br><span class="en">the fog</span></td><td class="ex"><button class="say" data-audio="vocab/m04-niebla-ej.mp3" aria-label="Listen to the example">🔊</button> Hay mucha niebla en la montaña.<i>There is a lot of fog on the mountain.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-cascada.mp3" aria-label="Listen: la cascada">🔊</button></td><td class="pic"><img src="img/vocab/cascada.jpg" alt="the waterfall" loading="lazy"><small>t_y_l, <i>Cascada de la Chorrera, Choachi</i>, 2018-09-01 (CC BY 2.0)</small></td><td><span class="es">la cascada</span><br><span class="en">the waterfall</span></td><td class="ex"><button class="say" data-audio="vocab/m04-cascada-ej.mp3" aria-label="Listen to the example">🔊</button> La cascada es muy alta.<i>The waterfall is very tall.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-puente.mp3" aria-label="Listen: el puente">🔊</button></td><td class="pic"><img src="img/vocab/puente.jpg" alt="the bridge" loading="lazy"><small>Kamilokardona, <i>Puente de Boyacá, vista lateral.</i>, 2006-07-20 (CC BY-SA 3.0)</small></td><td><span class="es">el puente</span><br><span class="en">the bridge</span></td><td class="ex"><button class="say" data-audio="vocab/m04-puente-ej.mp3" aria-label="Listen to the example">🔊</button> El puente está cerca del río.<i>The bridge is near the river.</i></td></tr></tbody></table></div></section>
+<div class="tip"><img src="../img/guides/martina-consejo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span><i>El relámpago</i> is the flash you <b>see</b>; <i>el trueno</i> is the boom you <b>hear</b>. First the light, then the noise! <button class="listen" data-audio="guias/martina-m04-tip-voc-a.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">Sección B · what happened?</span><h2>¿Qué pasó?</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-sonar.mp3" aria-label="Listen: sonar (o → ue)">🔊</button></td><td class="pic"><img src="img/vocab/sonar.jpg" alt="to ring, to sound" loading="lazy"><small>Popular Science Monthly, volume 70, <i>PSM V70 D323 Wall mounted magneto ringing telephones</i>, 1907</small></td><td><span class="es">sonar (o → ue)</span><br><span class="en">to ring, to sound</span></td><td class="ex"><button class="say" data-audio="vocab/m04-sonar-ej.mp3" aria-label="Listen to the example">🔊</button> Sonó el teléfono a las seis.<i>The phone rang at six.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-gritar.mp3" aria-label="Listen: gritar">🔊</button></td><td class="pic"><img src="img/vocab/gritar.jpg" alt="to shout" loading="lazy"><small>Matthias Grünewald, <i>Matthias Grünewald - Head of a Shouting Man - WGA10821</i>, circa 1520</small></td><td><span class="es">gritar</span><br><span class="en">to shout</span></td><td class="ex"><button class="say" data-audio="vocab/m04-gritar-ej.mp3" aria-label="Listen to the example">🔊</button> El guía gritó mi nombre.<i>The guide shouted my name.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-resbalarse.mp3" aria-label="Listen: resbalarse">🔊</button></td><td class="pic"><img src="img/vocab/resbalarse.jpg" alt="to slip" loading="lazy"><small>Mike Mozart from Funny YouTube, USA, <i>Slippery When Wet Sign, Caution, Floor (16209750221)</i>, 2015-01-05 (CC BY 2.0)</small></td><td><span class="es">resbalarse</span><br><span class="en">to slip</span></td><td class="ex"><button class="say" data-audio="vocab/m04-resbalarse-ej.mp3" aria-label="Listen to the example">🔊</button> Me resbalé en el puente.<i>I slipped on the bridge.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-romperse.mp3" aria-label="Listen: romperse">🔊</button></td><td class="pic"><img src="img/vocab/romperse.jpg" alt="to break" loading="lazy"><small>AshokaJegroo, <i>Broken umbrella after Sandy</i>, 2012-10-29 (CC BY-SA 3.0)</small></td><td><span class="es">romperse</span><br><span class="en">to break</span></td><td class="ex"><button class="say" data-audio="vocab/m04-romperse-ej.mp3" aria-label="Listen to the example">🔊</button> Se rompió mi paraguas.<i>My umbrella broke.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-mojarse.mp3" aria-label="Listen: mojarse">🔊</button></td><td class="pic"><img src="img/vocab/mojarse.jpg" alt="to get wet" loading="lazy"><small>Rodrigo Della Fávera from Rio de Janeiro, Brasil, <i>Rain of Happiness</i>, 2006-01-08 (CC BY 2.0)</small></td><td><span class="es">mojarse</span><br><span class="en">to get wet</span></td><td class="ex"><button class="say" data-audio="vocab/m04-mojarse-ej.mp3" aria-label="Listen to the example">🔊</button> Nos mojamos en la lluvia.<i>We got wet in the rain.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-perderse.mp3" aria-label="Listen: perderse (e → ie)">🔊</button></td><td class="pic"><img src="img/vocab/perderse.jpg" alt="to get lost" loading="lazy"><small>U.S. National Park Service, <i>NPS buffalo-lost-valley-trail-map</i>, 2016-07-03</small></td><td><span class="es">perderse (e → ie)</span><br><span class="en">to get lost</span></td><td class="ex"><button class="say" data-audio="vocab/m04-perderse-ej.mp3" aria-label="Listen to the example">🔊</button> Me perdí en la ciudad.<i>I got lost in the city.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-asustarse.mp3" aria-label="Listen: asustarse">🔊</button></td><td class="pic"><img src="img/vocab/asustarse.jpg" alt="to get scared" loading="lazy"><small>maggie jones, <i>Frightened face by oigie</i>, 2015-03-09</small></td><td><span class="es">asustarse</span><br><span class="en">to get scared</span></td><td class="ex"><button class="say" data-audio="vocab/m04-asustarse-ej.mp3" aria-label="Listen to the example">🔊</button> El niño se asustó con el trueno.<i>The boy got scared by the thunder.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-olvidar.mp3" aria-label="Listen: olvidar">🔊</button></td><td class="pic"><img src="img/vocab/olvidar.jpg" alt="to forget" loading="lazy"><small>רנדום, <i>Forgotten umbrella</i>, 2009-09-04 (CC BY-SA 3.0)</small></td><td><span class="es">olvidar</span><br><span class="en">to forget</span></td><td class="ex"><button class="say" data-audio="vocab/m04-olvidar-ej.mp3" aria-label="Listen to the example">🔊</button> Olvidé mi paraguas en casa.<i>I forgot my umbrella at home.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-darse-cuenta.mp3" aria-label="Listen: darse cuenta (de)">🔊</button></td><td class="pic"><img src="img/vocab/darse-cuenta.jpg" alt="to realize" loading="lazy"><small>Shixart1985, <i>Depressed woman stands by glass door with hand on forehead and eyes closed</i>, 2026-05-17 (CC BY 2.0)</small></td><td><span class="es">darse cuenta (de)</span><br><span class="en">to realize</span></td><td class="ex"><button class="say" data-audio="vocab/m04-darse-cuenta-ej.mp3" aria-label="Listen to the example">🔊</button> Me di cuenta de mi error.<i>I realized my mistake.</i></td></tr></tbody></table></div></section>
+<div class="tip"><img src="../img/guides/martina-mira.png" alt="Martina the cat"><div><span class="who">Martina's tip</span>Most of these verbs are <b>reflexive</b>, like <i>levantarse</i>: <i>me resbalé, se rompió, nos mojamos, me perdí</i>. In the past they are all <b>regular</b>. Only <i>darse cuenta</i> uses <i>dar</i>: <i>me di cuenta</i>. <button class="listen" data-audio="guias/martina-m04-tip-voc-b.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">Sección C · keeping calm</span><h2>Mantener la calma</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-calmarse.mp3" aria-label="Listen: calmarse">🔊</button></td><td class="pic"><img src="img/vocab/calmarse.jpg" alt="to calm down" loading="lazy"><small>Sachinyadav99990, <i>Meditation at the bank of river</i>, 2025-02-27 (CC BY-SA 4.0)</small></td><td><span class="es">calmarse</span><br><span class="en">to calm down</span></td><td class="ex"><button class="say" data-audio="vocab/m04-calmarse-ej.mp3" aria-label="Listen to the example">🔊</button> Respiré hondo y me calmé.<i>I took a deep breath and calmed down.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-respirar-hondo.mp3" aria-label="Listen: respirar hondo">🔊</button></td><td class="pic"><img src="img/vocab/respirar-hondo.jpg" alt="to take a deep breath" loading="lazy"><small>Pinkpanther0, <i>Pranayama in goa</i>, 2017-03-11 (CC BY 4.0)</small></td><td><span class="es">respirar hondo</span><br><span class="en">to take a deep breath</span></td><td class="ex"><button class="say" data-audio="vocab/m04-respirar-hondo-ej.mp3" aria-label="Listen to the example">🔊</button> Siempre respiro hondo antes de un examen.<i>I always take a deep breath before a test.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-esperar.mp3" aria-label="Listen: esperar">🔊</button></td><td class="pic"><img src="img/vocab/esperar.jpg" alt="to wait" loading="lazy"><small>David Martin, <i>284 waiting at bus stop in Marvels Lane - geograph.org.uk - 4318751</i>, 2015-01-21 (CC BY-SA 2.0)</small></td><td><span class="es">esperar</span><br><span class="en">to wait</span></td><td class="ex"><button class="say" data-audio="vocab/m04-esperar-ej.mp3" aria-label="Listen to the example">🔊</button> Esperamos a mi hermano en el puente.<i>We waited for my brother on the bridge.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m04-paciencia.mp3" aria-label="Listen: la paciencia">🔊</button></td><td class="pic"><img src="img/vocab/paciencia.jpg" alt="patience" loading="lazy"><small>vastateparksstaff, <i>Waiting patiently for a bite (16601341754)</i>, 2015-04-09 (CC BY 2.0)</small></td><td><span class="es">la paciencia</span><br><span class="en">patience</span></td><td class="ex"><button class="say" data-audio="vocab/m04-paciencia-ej.mp3" aria-label="Listen to the example">🔊</button> Mi abuela tiene mucha paciencia.<i>My grandmother has a lot of patience.</i></td></tr></tbody></table></div></section>
+</main>
+<footer>Paintings and photographs: public domain or open licenses, via Wikimedia Commons (each credited under its picture). Church banner: public domain. Lucas and Martina: AI-generated illustrations based on photos used with permission. Voices and sounds: ElevenLabs. Spanish 2 (0708350) · Semester 2 · Módulo 4.</footer>
+</div>
+<script>
+(function(){var A='../audio/',p=new Audio(),act=null;function off(){if(act){act.classList.remove('playing');act=null}}
+p.addEventListener('ended',off);
+document.addEventListener('click',function(e){
+ var el=e.target.closest('[data-audio]');
+ if(el){e.preventDefault();if(act===el&&!p.paused){p.pause();off();return}off();p.src=A+el.getAttribute('data-audio');p.currentTime=0;
+  var q=p.play();if(q&&q.then)q.then(function(){el.classList.add('playing');act=el}).catch(function(){});return}
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent=(w2.dataset.yes||'¡Muy bien!')+' '+(w2.dataset.why||'');
+   var all=document.querySelectorAll('.ow-eval'),done=[].filter.call(all,function(x){return x.querySelector('button.correct')}).length;
+   if(all.length&&done===all.length&&window.Martina)setTimeout(window.Martina.celebrate,600);}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Martina\'s hint: '+w2.dataset.hint):(w2.dataset.no||'Not quite. Try again.');}
+  fb.classList.add('show')}
+});})();
+/* speaker labels: one color per person (David 2026-12-09: names must stand out) */
+(function(){function tag(els,key){var m={};els.forEach(function(e){if(/\bc\d\b/.test(e.className))return;var n=key(e);if(!(n in m))m[n]=Object.keys(m).length%5+1;e.classList.add('c'+m[n]);});}
+document.querySelectorAll('.dlg').forEach(function(d){tag(d.querySelectorAll('.sp'),function(e){return e.textContent.replace(':','').trim().toLowerCase();});});
+tag(document.querySelectorAll('.speaker'),function(e){return e.textContent.split(/[,\u00b7]/)[0].trim().toLowerCase();});})();
+
+(function(){document.addEventListener('click',function(e){
+ var b=e.target.closest('.forms-btn');if(b){var p=b.parentNode.querySelector('.forms-panel');if(p)p.classList.toggle('show');return}
+ var o=e.target.closest('.ow-eval .widget-options button');if(o&&o.dataset.correct!=='true'){var w=o.closest('.optima-widget');
+  if((+w.dataset.tries||0)>=2){var p2=w.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}});})();
+</script>
+<script src="../../my-work.js"></script>
+<script src="../../martina.js" data-img="../img/guides/" data-mod="m04"></script>
+</body></html>

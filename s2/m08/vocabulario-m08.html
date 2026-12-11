@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vocabulario · Módulo 8 · Spanish 2</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet"><style>
+:root{--ink:#3b2a1a;--sepia:#6b5137;--terra:#a5482b;--teal:#2f6f73;--paper:#f6eedb;--paper2:#fbf6ea;--leather:#5a3a25;
+--rule:#d9c9a6;--muted:#6b5d4a;--tape:rgba(226,208,150,.85);--green:#2A9D5C;--serif:Garamond,'Palatino Linotype','Book Antiqua',Georgia,serif;
+--hand:'Caveat','Segoe Print','Bradley Hand',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc9;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);background-image:radial-gradient(ellipse at 12% 6%,rgba(47,111,115,.07),transparent 40%),radial-gradient(ellipse at 90% 30%,rgba(165,72,43,.06),transparent 45%);box-shadow:0 0 0 1px #d8c8a4,0 8px 30px rgba(59,42,26,.18)}
+.band{background:var(--leather);color:#f3e6cc;display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px dashed rgba(243,230,204,.35);position:relative}
+.band img{width:38px;height:38px}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.8;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.9}
+.hero{position:relative}
+.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.95)}
+.hero .tape{position:absolute;width:120px;height:30px;background:var(--tape);top:-10px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.hero .tape.l{left:40px}.hero .tape.r{right:40px;transform:rotate(5deg)}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(59,42,26,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+.titlecard h1{font-family:var(--serif);font-size:44px;line-height:1.1;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;gap:0;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--serif);font-size:30px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--hand);font-size:28px;color:var(--terra);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}
+.card p{margin:8px 0}
+.wash{background:linear-gradient(100deg,rgba(47,111,115,.10),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+ul.goals{margin:6px 0 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:#efe3c6;border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--sepia);margin-left:8px;vertical-align:middle}
+/* guides */
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}
+.guide img{flex:0 0 auto;height:170px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:18px;padding:14px 18px;font-size:18px;box-shadow:2px 3px 0 rgba(107,81,55,.25);margin-bottom:24px}
+.bubble:after{content:'';position:absolute;left:-14px;bottom:18px;border:7px solid transparent;border-right-color:var(--sepia)}
+.bubble .who{font-family:var(--hand);font-size:24px;color:var(--terra);display:block;line-height:1}
+.tip{display:flex;gap:14px;align-items:center;background:#fffaf0;border:2px dashed #e2c27a;border-radius:14px;padding:12px 16px;margin:20px 0}
+.tip img{height:96px;flex:0 0 auto}
+.tip .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.say,.listen{font-size:20px;background:#fff;border:1px solid var(--rule);border-radius:999px;width:40px;height:40px;cursor:pointer;vertical-align:middle}
+.say.playing,.listen.playing{background:#dff0ea;border-color:var(--teal)}
+.listen{width:auto;height:auto;padding:4px 12px;font-size:15px}
+/* sketchbook table */
+.tablewrap{overflow-x:auto}
+table.vt{border-collapse:collapse;width:100%;font-size:18px;background:#fffdf7}
+table.vt th{background:#efe3c6;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sepia);padding:10px 12px;text-align:left;border-bottom:2px solid var(--rule)}
+table.vt td{padding:10px 12px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.vt .pic{width:256px}
+table.vt .pic img{display:block;width:240px;height:180px;object-fit:cover;border:6px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+table.vt .pic small{display:block;font-size:11.5px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:6px}
+table.vt .es{font-size:22px;font-weight:bold;color:var(--ink)}
+table.vt .en{font-size:18px;font-weight:600;color:#2d2a26}
+table.vt .ex{font-size:17px}
+table.vt .ex i{display:block;color:var(--muted);font-size:15px}
+/* choice checks (optima-widget) */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer}
+.widget-options button:hover{border-color:var(--teal)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+.culture{background:linear-gradient(100deg,rgba(165,72,43,.10),rgba(165,72,43,.02) 60%,transparent);border-left:5px solid var(--terra)}
+.framed{float:right;width:300px;margin:4px 0 12px 20px;background:#fff;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(0,0,0,.2);transform:rotate(1.2deg)}
+.framed img{display:block;width:100%}.framed small{display:block;font-size:12px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:5px}
+.clear{clear:both}
+/* before you leave (David 2026-12-07 big two-step box) */
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px;box-shadow:0 4px 14px rgba(26,107,61,.15)}
+.leave h3{font-size:28px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .shot{margin:12px 0 4px;display:inline-block;position:relative;padding:10px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px}
+.leave .shot img{display:block;width:440px;max-width:100%;height:auto}
+.leave .ring{position:absolute;left:calc(14px + 1%);top:6px;width:calc(62% - 6px);height:calc(100% - 12px);border:4px solid #d62828;border-radius:12px;animation:lp 1.4s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.04)}}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px;animation:lb 1.2s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.leave .lucasok{float:right;height:150px;margin:-10px 0 0 12px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:16px 18px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.lnote>img{height:150px;flex:0 0 auto}
+.lnote .who{font-family:var(--hand);font-size:26px;color:var(--teal);display:block;line-height:1}
+.lnote h3{font-family:var(--serif);font-size:24px;margin:2px 0 8px}
+.lnote table{border-collapse:collapse;font-size:19px;margin:8px 0;background:#fff;width:100%}
+.lnote th{background:#e6f0ef;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;text-align:left}
+.lnote td{padding:8px 12px;border-bottom:1px solid #eadfc4}
+.lnote td b{color:var(--terra)}
+.dicho{display:flex;gap:14px;align-items:center;background:linear-gradient(100deg,#fff6e0,#fffaf0);border:2px solid #e2c27a;border-radius:14px;padding:12px 16px;margin:22px 0}
+.dicho img{height:110px;flex:0 0 auto}
+.dicho .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.dicho .es{font-family:var(--serif);font-size:26px;font-style:italic;font-weight:bold;color:var(--ink);display:block;margin:2px 0}
+.dicho .en{font-size:17px;color:#2d2a26}
+
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:12px 16px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.forms-panel.show{display:block}
+.forms-panel h4{font-family:var(--serif);font-size:21px;margin:0 0 6px}
+.forms-panel table{border-collapse:collapse;font-size:19px;background:#fff}
+.forms-panel td{padding:6px 14px;border-bottom:1px solid #eadfc4}.forms-panel td:first-child{color:var(--muted);font-size:16px}
+.forms-panel td b{color:var(--terra)}.forms-panel p{margin:8px 0 0;font-size:16px}
+</style><script defer src="../../shared/read-aloud/read-aloud.js?target=es"></script></head>
+<body>
+<div class="page">
+<div class="band" data-ra-skip><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Spanish 2 · Semester 2<br>Módulo 8 · Consejos y favores</span></div>
+<div class="hero" data-ra-skip><img class="paint" src="img/landaluze-banda.jpg" alt="A country dance on a porch in Cuba: a man in a straw hat and a woman in a white skirt dance, neighbors watch, a man plays a small guitar"><span class="tape l"></span><span class="tape r"></span></div>
+<div class="titlecard"><div class="kick">Spanish 2 · Módulo 8 · Consejos y favores</div><h1>Vocabulario · Módulo 8</h1><div class="sub">Favors, a party for a neighbor, and the music of the Caribbean · 22 new words</div></div>
+<div class="caption">El cuaderno de viaje, página 8: Víctor Patricio de Landaluze, <i>El zapateo</i>, Cuba, 1800s (public domain). A country dance on a porch: a couple taps out the zapateo while a man plays a small guitar and the neighbors watch.</div>
+<div class="info"><div><span class="l">Course</span><span class="v">Spanish 2 · Semester 2</span></div><div><span class="l">Module</span><span class="v">Módulo 8 · Consejos y favores</span></div><div><span class="l">Page</span><span class="v">Vocabulary (use it all module long)</span></div></div>
+<main>
+<div class="guide"><img src="../img/guides/lucas-mira.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>This is your word page for the whole module. Click 🔊 to hear each word, then say it out loud. Click the second 🔊 to hear it in a sentence. Come back here whenever you need a word. <button class="listen" data-audio="guias/lucas-66b52dde72.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<section class="card wash"><span class="kick">How to use this page</span><ul class="goals"><li><b>Listen, then repeat</b> each word, article and all (<i>el pastel</i>, <i>la flor</i>).</li><li><b>Look at the picture</b> while you say the word: your memory links them.</li><li>The examples use Spanish you already know. Read the English only after you have tried the Spanish.</li></ul></section>
+<section class="card "><span class="kick">Sección A · favors</span><h2>Los favores</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-hacer-un-favor.mp3" aria-label="Listen: hacer un favor">🔊</button></td><td class="pic"><img src="img/vocab/hacer-un-favor.jpg" alt="to do a favor" loading="lazy"><small>梁柏堅 Pakkin Leung, <i>Volunteer helping senior</i>, 2022-03-17</small></td><td><span class="es">hacer un favor</span><br><span class="en">to do a favor</span></td><td class="ex"><button class="say" data-audio="vocab/m08-hacer-un-favor-ej.mp3" aria-label="Listen to the example">🔊</button> ¿Me haces un favor?<i>Will you do me a favor?</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-ayudar.mp3" aria-label="Listen: ayudar">🔊</button></td><td class="pic"><img src="img/vocab/ayudar.jpg" alt="to help" loading="lazy"><small>Unknown artist (trade card); digitized by Boston Public Library, <i>Woman and girl helping an older man walk to the dinner table, cat by the woman&#x27;s feet. -front- (9923045803)</i>, c. 1880s (digitized 2013)</small></td><td><span class="es">ayudar</span><br><span class="en">to help</span></td><td class="ex"><button class="say" data-audio="vocab/m08-ayudar-ej.mp3" aria-label="Listen to the example">🔊</button> Mi vecina siempre me ayuda.<i>My neighbor always helps me.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-pasar.mp3" aria-label="Listen: pasar">🔊</button></td><td class="pic"><img src="img/vocab/pasar.jpg" alt="to pass, to hand" loading="lazy"><small>F. Julian Carroll, NATO Training Mission-Afghanistan, <i>Ariane Hiriart passes a student’s plate of food (4510648431)</i>, 2010-04-11</small></td><td><span class="es">pasar</span><br><span class="en">to pass, to hand</span></td><td class="ex"><button class="say" data-audio="vocab/m08-pasar-ej.mp3" aria-label="Listen to the example">🔊</button> ¿Me pasas el pan, por favor?<i>Will you pass me the bread, please?</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-mostrar.mp3" aria-label="Listen: mostrar (o → ue)">🔊</button></td><td class="pic"><img src="img/vocab/mostrar.jpg" alt="to show" loading="lazy"><small>Unknown photographer, <i>Eva-Lisa-Lennartsson-shows-her-book-to-a-boy-in-the-audience-391758908952</i>, 1951-02-17</small></td><td><span class="es">mostrar (o → ue)</span><br><span class="en">to show</span></td><td class="ex"><button class="say" data-audio="vocab/m08-mostrar-ej.mp3" aria-label="Listen to the example">🔊</button> Te muestro mis fotos.<i>I show you my photos.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-mandar.mp3" aria-label="Listen: mandar">🔊</button></td><td class="pic"><img src="img/vocab/mandar.jpg" alt="to send" loading="lazy"><small>UK GPO, <i>UK airmail cover (1934)</i>, 1934</small></td><td><span class="es">mandar</span><br><span class="en">to send</span></td><td class="ex"><button class="say" data-audio="vocab/m08-mandar-ej.mp3" aria-label="Listen to the example">🔊</button> Mi abuela me manda una carta.<i>My grandmother sends me a letter.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-regalar.mp3" aria-label="Listen: regalar">🔊</button></td><td class="pic"><img src="img/vocab/regalar.jpg" alt="to give (as a gift)" loading="lazy"><small>asenat29, <i>Giving a gift</i>, 2006-12-03</small></td><td><span class="es">regalar</span><br><span class="en">to give (as a gift)</span></td><td class="ex"><button class="say" data-audio="vocab/m08-regalar-ej.mp3" aria-label="Listen to the example">🔊</button> Le regalo un libro a mi hermano.<i>I give my brother a book (as a gift).</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-invitar.mp3" aria-label="Listen: invitar">🔊</button></td><td class="pic"><img src="img/vocab/invitar.jpg" alt="to invite" loading="lazy"><small>Mack Male, <i>Dessert Party Invitation (2399991238)</i>, 2008-03-24</small></td><td><span class="es">invitar</span><br><span class="en">to invite</span></td><td class="ex"><button class="say" data-audio="vocab/m08-invitar-ej.mp3" aria-label="Listen to the example">🔊</button> Invito a mis amigos a la fiesta.<i>I invite my friends to the party.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-invitacion.mp3" aria-label="Listen: la invitación">🔊</button></td><td class="pic"><img src="img/vocab/invitacion.jpg" alt="the invitation" loading="lazy"><small>Mack Male, <i>Dessert Party Invitation (2399991238)</i>, 2008-03-24</small></td><td><span class="es">la invitación</span><br><span class="en">the invitation</span></td><td class="ex"><button class="say" data-audio="vocab/m08-invitacion-ej.mp3" aria-label="Listen to the example">🔊</button> La invitación es para el sábado.<i>The invitation is for Saturday.</i></td></tr></tbody></table></div></section>
+<div class="tip"><img src="../img/guides/martina-consejo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span><i>Pasar</i> is an old friend with a new job! You know <i>pasar tiempo</i> (to spend time). At the table, <i>¿Me pasas el pan?</i> means “Will you pass me the bread?” <button class="listen" data-audio="guias/martina-m08-tip-voc-a.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">Sección B · we get the party ready</span><h2>Preparamos la fiesta</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-cumpleanos.mp3" aria-label="Listen: el cumpleaños">🔊</button></td><td class="pic"><img src="img/vocab/cumpleanos.jpg" alt="the birthday" loading="lazy"><small>Francesca Cesa Bianchi, <i>Italy - birthday cake with candles 5</i>, 2012-12-25</small></td><td><span class="es">el cumpleaños</span><br><span class="en">the birthday</span></td><td class="ex"><button class="say" data-audio="vocab/m08-cumpleanos-ej.mp3" aria-label="Listen to the example">🔊</button> Mañana es el cumpleaños de mi abuela.<i>Tomorrow is my grandmother&#x27;s birthday.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-pastel.mp3" aria-label="Listen: el pastel">🔊</button></td><td class="pic"><img src="img/vocab/pastel.jpg" alt="the cake" loading="lazy"><small>Calamondin laurie, <i>Frosted Calamondin Cake (cropped)</i>, 2013-04-10</small></td><td><span class="es">el pastel</span><br><span class="en">the cake</span></td><td class="ex"><button class="say" data-audio="vocab/m08-pastel-ej.mp3" aria-label="Listen to the example">🔊</button> El pastel es de chocolate.<i>The cake is chocolate.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-plato.mp3" aria-label="Listen: el plato">🔊</button></td><td class="pic"><img src="img/vocab/plato.jpg" alt="the plate, the dish" loading="lazy"><small>Daniel Sone (Photographer), <i>Dinner plates</i>, 2010-05-04</small></td><td><span class="es">el plato</span><br><span class="en">the plate, the dish</span></td><td class="ex"><button class="say" data-audio="vocab/m08-plato-ej.mp3" aria-label="Listen to the example">🔊</button> Pongo los platos en la mesa.<i>I put the plates on the table.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-vaso.mp3" aria-label="Listen: el vaso">🔊</button></td><td class="pic"><img src="img/vocab/vaso.jpg" alt="the glass" loading="lazy"><small>Kurt Kaiser, <i>Glass of water ouside</i>, 2021-05-15</small></td><td><span class="es">el vaso</span><br><span class="en">the glass</span></td><td class="ex"><button class="say" data-audio="vocab/m08-vaso-ej.mp3" aria-label="Listen to the example">🔊</button> ¿Quieres un vaso de agua?<i>Do you want a glass of water?</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-bebida.mp3" aria-label="Listen: la bebida">🔊</button></td><td class="pic"><img src="img/vocab/bebida.jpg" alt="the drink" loading="lazy"><small>U.S. Department of Agriculture (edited by Arad), <i>Orange juice 1 edit1</i></small></td><td><span class="es">la bebida</span><br><span class="en">the drink</span></td><td class="ex"><button class="say" data-audio="vocab/m08-bebida-ej.mp3" aria-label="Listen to the example">🔊</button> Hay bebidas en la mesa.<i>There are drinks on the table.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-flor.mp3" aria-label="Listen: la flor">🔊</button></td><td class="pic"><img src="img/vocab/flor.jpg" alt="the flower" loading="lazy"><small>B.navez, <i>Hibiscus rosa-sinensis flower 2</i>, 2008-01-12</small></td><td><span class="es">la flor</span><br><span class="en">the flower</span></td><td class="ex"><button class="say" data-audio="vocab/m08-flor-ej.mp3" aria-label="Listen to the example">🔊</button> Las flores son para mi madre.<i>The flowers are for my mother.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-adorno.mp3" aria-label="Listen: el adorno">🔊</button></td><td class="pic"><img src="img/vocab/adorno.jpg" alt="the decoration" loading="lazy"><small>A J Paxton, <i>Home-made bunting hanging from the trees, Leamington Peace Festival - geograph.org.uk - 6872572</i>, 2017-06-18</small></td><td><span class="es">el adorno</span><br><span class="en">the decoration</span></td><td class="ex"><button class="say" data-audio="vocab/m08-adorno-ej.mp3" aria-label="Listen to the example">🔊</button> Los adornos son muy bonitos.<i>The decorations are very pretty.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-decorar.mp3" aria-label="Listen: decorar">🔊</button></td><td class="pic"><img src="img/vocab/decorar.jpg" alt="to decorate" loading="lazy"><small>Kikku33, <i>Youth putting up a street decoration for the village festa</i>, 2021-09-02</small></td><td><span class="es">decorar</span><br><span class="en">to decorate</span></td><td class="ex"><button class="say" data-audio="vocab/m08-decorar-ej.mp3" aria-label="Listen to the example">🔊</button> Decoramos el patio para la fiesta.<i>We decorate the patio for the party.</i></td></tr></tbody></table></div></section>
+<section class="card "><span class="kick">Sección C · music of the Caribbean</span><h2>Música del Caribe</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-maracas.mp3" aria-label="Listen: las maracas">🔊</button></td><td class="pic"><img src="img/vocab/maracas.jpg" alt="maracas" loading="lazy"><small>luistorresotero, <i>Pair of crossed yellow maracas</i>, 2012-02-29</small></td><td><span class="es">las maracas</span><br><span class="en">maracas</span></td><td class="ex"><button class="say" data-audio="vocab/m08-maracas-ej.mp3" aria-label="Listen to the example">🔊</button> Mi hermano toca las maracas.<i>My brother plays the maracas.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-guiro.mp3" aria-label="Listen: el güiro">🔊</button></td><td class="pic"><img src="img/vocab/guiro.jpg" alt="the güiro (a scraped gourd)" loading="lazy"><small>Miguel Andrade (assumed), <i>Guiro cubano</i>, 2006-03-03</small></td><td><span class="es">el güiro</span><br><span class="en">the güiro (a scraped gourd)</span></td><td class="ex"><button class="say" data-audio="vocab/m08-guiro-ej.mp3" aria-label="Listen to the example">🔊</button> El güiro tiene un ritmo muy bonito.<i>The güiro has a very nice rhythm.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-cuatro.mp3" aria-label="Listen: el cuatro">🔊</button></td><td class="pic"><img src="img/vocab/cuatro.jpg" alt="the cuatro (Puerto Rico&#x27;s small guitar)" loading="lazy"><small>Kitb, <i>Puerto rican cuatro</i>, 2007-09-01</small></td><td><span class="es">el cuatro</span><br><span class="en">the cuatro (Puerto Rico&#x27;s small guitar)</span></td><td class="ex"><button class="say" data-audio="vocab/m08-cuatro-ej.mp3" aria-label="Listen to the example">🔊</button> En Puerto Rico, mi tío toca el cuatro.<i>In Puerto Rico, my uncle plays the cuatro.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-son.mp3" aria-label="Listen: el son">🔊</button></td><td class="pic"><img src="img/vocab/son.jpg" alt="son (Cuban music)" loading="lazy"><small>Unknown author, <i>Sexteto Habanero</i>, 1925</small></td><td><span class="es">el son</span><br><span class="en">son (Cuban music)</span></td><td class="ex"><button class="say" data-audio="vocab/m08-son-ej.mp3" aria-label="Listen to the example">🔊</button> El son es la música de Cuba.<i>Son is the music of Cuba.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-zapateo.mp3" aria-label="Listen: el zapateo">🔊</button></td><td class="pic"><img src="img/vocab/zapateo.jpg" alt="the zapateo (a country dance with tapping feet)" loading="lazy"><small>Víctor Patricio de Landaluze, <i>El zapateo con sombreros</i>, 19th century</small></td><td><span class="es">el zapateo</span><br><span class="en">the zapateo (a country dance with tapping feet)</span></td><td class="ex"><button class="say" data-audio="vocab/m08-zapateo-ej.mp3" aria-label="Listen to the example">🔊</button> El zapateo es un baile del campo.<i>The zapateo is a dance from the countryside.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m08-orquesta.mp3" aria-label="Listen: la orquesta">🔊</button></td><td class="pic"><img src="img/vocab/orquesta.jpg" alt="the band, the orchestra" loading="lazy"><small>Sgt. Emily Greene, <i>Jazz Band Spyro Gyra Performs at Naval Station Guantanamo DVIDS231361</i>, 2009-12-07</small></td><td><span class="es">la orquesta</span><br><span class="en">the band, the orchestra</span></td><td class="ex"><button class="say" data-audio="vocab/m08-orquesta-ej.mp3" aria-label="Listen to the example">🔊</button> La orquesta toca en la plaza.<i>The band plays in the square.</i></td></tr></tbody></table></div></section>
+<div class="tip"><img src="../img/guides/martina-mira.png" alt="Martina the cat"><div><span class="who">Martina's tip</span>The <i>güiro</i> has two dots on the <b>ü</b>: they tell you to say the u. Listen: <i>güiro</i>. <button class="listen" data-audio="guias/martina-m08-tip-voc-c.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+</main>
+<footer>Paintings and photographs: public domain or open licenses, via Wikimedia Commons (each credited under its picture). Landaluze banner: <i>El zapateo</i>, public domain. Lucas and Martina: AI-generated illustrations based on photos used with permission. Voices, sounds and the game music: ElevenLabs (AI-generated). Spanish 2 (0708350) · Semester 2 · Módulo 8.</footer>
+</div>
+<script>
+(function(){var A='../audio/',p=new Audio(),act=null;function off(){if(act){act.classList.remove('playing');act=null}}
+p.addEventListener('ended',off);
+document.addEventListener('click',function(e){
+ var el=e.target.closest('[data-audio]');
+ if(el){e.preventDefault();if(act===el&&!p.paused){p.pause();off();return}off();p.src=A+el.getAttribute('data-audio');p.currentTime=0;
+  var q=p.play();if(q&&q.then)q.then(function(){el.classList.add('playing');act=el}).catch(function(){});return}
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent=(w2.dataset.yes||'¡Muy bien!')+' '+(w2.dataset.why||'');
+   var all=document.querySelectorAll('.ow-eval'),done=[].filter.call(all,function(x){return x.querySelector('button.correct')}).length;
+   if(all.length&&done===all.length&&window.Martina)setTimeout(window.Martina.celebrate,600);}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Martina\'s hint: '+w2.dataset.hint):(w2.dataset.no||'Not quite. Try again.');}
+  fb.classList.add('show')}
+});})();
+/* speaker labels: one color per person (David 2026-12-09: names must stand out) */
+(function(){function tag(els,key){var m={};els.forEach(function(e){if(/\bc\d\b/.test(e.className))return;var n=key(e);if(!(n in m))m[n]=Object.keys(m).length%5+1;e.classList.add('c'+m[n]);});}
+document.querySelectorAll('.dlg').forEach(function(d){tag(d.querySelectorAll('.sp'),function(e){return e.textContent.replace(':','').trim().toLowerCase();});});
+tag(document.querySelectorAll('.speaker'),function(e){return e.textContent.split(/[,\u00b7]/)[0].trim().toLowerCase();});})();
+
+(function(){document.addEventListener('click',function(e){
+ var b=e.target.closest('.forms-btn');if(b){var p=b.parentNode.querySelector('.forms-panel');if(p)p.classList.toggle('show');return}
+ var o=e.target.closest('.ow-eval .widget-options button');if(o&&o.dataset.correct!=='true'){var w=o.closest('.optima-widget');
+  if((+w.dataset.tries||0)>=2){var p2=w.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}});})();
+</script>
+<script src="../../my-work.js"></script>
+<script src="../../martina.js" data-img="../img/guides/" data-mod="m08"></script>
+</body></html>

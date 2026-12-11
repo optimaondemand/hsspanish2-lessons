@@ -1,0 +1,352 @@
+[
+ {
+  "slug": "periodico",
+  "word": "el periódico",
+  "title": "La Democracia (Ponce, Puerto Rico), front page, 10 January 1893",
+  "author": "La Democracia",
+  "date": "1893",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Peri%C3%B3dico_La_Democracia,_Ponce,_Puerto_Rico,_edici%C3%B3n_de_10_de_enero_de_1893_(DP33v2).jpg"
+ },
+ {
+  "slug": "noticia",
+  "word": "la noticia",
+  "title": "Family reads newspaper on Armistice Day",
+  "author": "William James",
+  "date": "1918",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Family_reads_newspaper_on_Armistice_Day.jpg"
+ },
+ {
+  "slug": "titular",
+  "word": "el titular",
+  "title": "Bytown Museum exhibit displaying Ottawa Citizen front page November 11 1918",
+  "author": "Salwa Farwaneh Dameh",
+  "date": "2010",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Bytown_Museum_exhibit_displaying_Ottawa_Citizen_front_page_November_11_1918.jpg"
+ },
+ {
+  "slug": "periodista",
+  "word": "el / la periodista",
+  "title": "Henri Knap (journalist) at his desk, 30 March 1955",
+  "author": "IISG (International Institute of Social History)",
+  "date": "1955",
+  "license": "CC BY-SA 2.0",
+  "source_url": "https://www.flickr.com/photos/29780762@N07/4078099006"
+ },
+ {
+  "slug": "entrevista",
+  "word": "la entrevista",
+  "title": "Radio reporter Alexis af Enehjelm interviewing a man fixing a car",
+  "author": "Archives of the Finnish Broadcasting Company Yle",
+  "date": "1930s",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Radio_reporter_Alexis_af_Enehjelm_interviewing_a_man_fixing_a_car,_1930s.jpg"
+ },
+ {
+  "slug": "testigo",
+  "word": "el / la testigo",
+  "title": "A witness speaks in a present-day courtroom",
+  "author": "AI-generated illustration (ElevenLabs)",
+  "date": "2026",
+  "license": "Course-made image",
+  "source_url": ""
+ },
+ {
+  "slug": "ocurrir",
+  "word": "ocurrir",
+  "title": "Crowd watching a circus parade on Second Avenue, Seattle (MOHAI 9684)",
+  "author": "Unknown photographer",
+  "date": "circa 1900",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Crowd_watching_a_circus_parade_on_Second_Avenue,_Seattle,_circa_1900_(MOHAI_9684).jpg"
+ },
+ {
+  "slug": "anunciar",
+  "word": "anunciar",
+  "title": "Town Crier, Provincetown, Massachusetts (postcard)",
+  "author": "Unknown",
+  "date": "1909",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Town_Crier,_Provincetown,_MA.jpg"
+ },
+ {
+  "slug": "cuento",
+  "word": "el cuento",
+  "title": "Mufeida reading a story",
+  "author": "Pratham Books",
+  "date": "",
+  "license": "CC BY 2.0",
+  "source_url": "https://www.flickr.com/photos/35026043@N03/3378184309"
+ },
+ {
+  "slug": "leyenda",
+  "word": "la leyenda",
+  "title": "The Pied Piper of Hamelin (illustration)",
+  "author": "Kate Greenaway",
+  "date": "1888",
+  "license": "Public domain (CC0 scan, rawpixel)",
+  "source_url": "https://www.rawpixel.com/image/7667095/illustration-from-the-pied-piper-hamelin"
+ },
+ {
+  "slug": "personaje",
+  "word": "el personaje",
+  "title": "Don Quixote and Sancho Panza",
+  "author": "Cyprián Majerník",
+  "date": "",
+  "license": "CC0 (rawpixel)",
+  "source_url": "https://www.rawpixel.com/image/8899276/don-quixote-and-sancho-panza-cyprian-majernik"
+ },
+ {
+  "slug": "isla",
+  "word": "la isla",
+  "title": "Aerial view of Cayo Cardona, Ponce harbor, Puerto Rico (HAER PR,6-PONCE.V,1-6)",
+  "author": "Historic American Engineering Record",
+  "date": "after 1968",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:AERIAL_VIEW_LOOKING_NORTH,_SHOWING_LOCATION_OF_CAYO_CARDONA_-_Faro_del_Puerto_de_Ponce,_Calo_Cardona,Puerto_de_Ponce,_Ponce,_Ponce_Municipio,_PR_HAER_PR,6-PONCE.V,1-6.tif"
+ },
+ {
+  "slug": "huracan",
+  "word": "el huracán",
+  "title": "Hurricane Ivan in the middle of the Caribbean",
+  "author": "NOAA",
+  "date": "2004",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Hurricane_Ivan_in_the_middle_of_the_Caribbean_(2268-523).jpg"
+ },
+ {
+  "slug": "barco",
+  "word": "el barco",
+  "title": "Sailing-Ships (c. 1886-1890), painting by Constantinos Volanakis; photo by Tilemahos Efthimiadis",
+  "author": "Constantinos Volanakis (painting); Tilemahos Efthimiadis (photo)",
+  "date": "c. 1886-1890",
+  "license": "CC BY 2.0 (photo of a public-domain painting)",
+  "source_url": "https://www.flickr.com/photos/64379474@N00/3304139364"
+ },
+ {
+  "slug": "puerto",
+  "word": "el puerto",
+  "title": "Havengezicht in San Juan in Puerto Rico (harbor view, San Juan), RP-F-F02338",
+  "author": "Unknown photographer (Rijksmuseum)",
+  "date": "1880 to 1940",
+  "license": "CC0 (Rijksmuseum)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Havengezicht_in_San_Juan_in_Puerto_Rico,_RP-F-F02338.jpg"
+ },
+ {
+  "slug": "cana-de-azucar",
+  "word": "la caña de azúcar",
+  "title": "Cutting the sugar cane, Río Piedras, Porto Rico (stereograph)",
+  "author": "Keystone View Company; Boston Public Library",
+  "date": "c. 1900",
+  "license": "CC BY 2.0",
+  "source_url": "https://www.flickr.com/photos/24029425@N06/14003449483"
+ },
+ {
+  "slug": "hacienda",
+  "word": "la hacienda",
+  "title": "Complejo Museo Hacienda Buena Vista, Ponce, Puerto Rico",
+  "author": "Tito Caraballo",
+  "date": "",
+  "license": "CC BY-SA 2.0",
+  "source_url": "https://commons.wikimedia.org/w/index.php?curid=76084318"
+ },
+ {
+  "slug": "mentir",
+  "word": "mentir",
+  "title": "Pinocchio and the Fairy (illustration for Le avventure di Pinocchio)",
+  "author": "Carlo Chiostri",
+  "date": "1901",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:PinocchioChiostri22.jpg"
+ },
+ {
+  "slug": "mentira",
+  "word": "la mentira",
+  "title": "Le avventure di Pinocchio, cover (Bemporad edition)",
+  "author": "Carlo Chiostri",
+  "date": "1902",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Le_avventure_di_Pinocchio-pag007.jpg"
+ },
+ {
+  "slug": "prometer",
+  "word": "prometer",
+  "title": "pinky promise.",
+  "author": "kayladavis",
+  "date": "",
+  "license": "CC BY 2.0",
+  "source_url": "https://www.flickr.com/photos/24463588@N07/2462794723"
+ },
+ {
+  "slug": "secreto",
+  "word": "el secreto",
+  "title": "One girl whispering secrets to another little girl",
+  "author": "PersonalCreations.com",
+  "date": "",
+  "license": "CC BY 2.0",
+  "source_url": "https://www.flickr.com/photos/127294011@N07/16214699701"
+ },
+ {
+  "slug": "traducir",
+  "word": "traducir",
+  "title": "Diccionario nuevo de las dos lenguas española é inglesa (title page)",
+  "author": "Tomás Connelly and Tomás Higgins; scan: Fondo Antiguo de la Biblioteca de la Universidad de Sevilla",
+  "date": "1798",
+  "license": "Public domain",
+  "source_url": "https://www.flickr.com/photos/154183737@N06/38960639605"
+ },
+ {
+  "slug": "descubrir",
+  "word": "descubrir",
+  "title": "Barbara McClintock in her laboratory",
+  "author": "Smithsonian Institution / Science Service",
+  "date": "1947",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg"
+ },
+ {
+  "slug": "oller-banda",
+  "word": "(banner) Hacienda Aurora",
+  "title": "Hacienda Aurora (banner crop)",
+  "author": "Francisco Oller",
+  "date": "1898-1899",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Oller_-_Hacienda_Aurora.jpg"
+ },
+ {
+  "slug": "oller-hacienda",
+  "word": "(painting) Hacienda Aurora",
+  "title": "Hacienda Aurora",
+  "author": "Francisco Oller",
+  "date": "1898-1899",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco_Oller_-_Hacienda_Aurora.jpg"
+ },
+ {
+  "slug": "marti-retrato",
+  "word": "(portrait) José Martí",
+  "title": "José Martí, Kingston, Jamaica (his best-known portrait)",
+  "author": "Cuba. Secretaría de Instrucción Pública y Bellas Artes (photo 1892)",
+  "date": "1892",
+  "license": "CC0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mart%C3%AD_retrato_m%C3%A1s_conocido_Jamaica_1892.jpg"
+ },
+ {
+  "slug": "oller-retrato",
+  "word": "(portrait) Francisco Oller",
+  "title": "Self-portrait",
+  "author": "Francisco Oller",
+  "date": "c. 1892",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Francisco-Oller.jpg"
+ },
+ {
+  "slug": "sanjuan-puerto",
+  "word": "(culture) San Juan harbor",
+  "title": "Havengezicht in San Juan in Puerto Rico (harbor view, San Juan), RP-F-F02338",
+  "author": "Unknown photographer (Rijksmuseum)",
+  "date": "1880 to 1940",
+  "license": "CC0 (Rijksmuseum)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Havengezicht_in_San_Juan_in_Puerto_Rico,_RP-F-F02338.jpg"
+ },
+ {
+  "slug": "antillas-mapa",
+  "word": "Map of the Greater Antilles (game and Lesson 2.01)",
+  "title": "West Indies (cropped to Cuba, Jamaica, Hispaniola and Puerto Rico)",
+  "author": "Samuel Augustus Mitchell, published by Thomas Cowperthwait & Co.",
+  "date": "1850",
+  "license": "Public domain (PD-old)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1850_Cowperthwait_Map_of_Cuba_and_West_Indies_-_Geographicus_-_WestIndies-m-1850.jpg"
+ },
+ {
+  "slug": "puerto-rico-mapa",
+  "word": "Map of Puerto Rico (game)",
+  "title": "Mapa topográfico de la isla de Puerto Rico (cropped to the island)",
+  "author": "G.W. & C.B. Colton & Co., New York",
+  "date": "1886",
+  "license": "Public domain (PD-old; Library of Congress, no known restrictions)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mapa_topogr%C3%A1fico_de_la_isla_de_Puerto_Rico._LOC_98687140_(retocada).jpg"
+ },
+ {
+  "slug": "town-ponce",
+  "word": "Ponce, Puerto Rico (game 2.03, Round 2 photo)",
+  "title": "File:The Plaza or Public Square in Ponce.jpg",
+  "author": "Margherita Arlina Hamm, Porto Rico and the West Indies (book plate; British Library scan)",
+  "date": "1899",
+  "license": "Public domain (PD-old-100-expired; CC-PD-Mark)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:The_Plaza_or_Public_Square_in_Ponce.jpg",
+  "file": "s2/m02/img/towns/ponce.jpg"
+ },
+ {
+  "slug": "town-sanjuan",
+  "word": "San Juan, Puerto Rico (game 2.03, Round 2 photo)",
+  "title": "File:1898 street San Juan Porto Rico.png",
+  "author": "Mast, Crowell & Kirkpatrick (publisher)",
+  "date": "1898",
+  "license": "Public domain (PD-US-expired)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:1898_street_San_Juan_Porto_Rico.png",
+  "file": "s2/m02/img/towns/sanjuan.jpg"
+ },
+ {
+  "slug": "town-mayaguez",
+  "word": "Mayagüez, Puerto Rico (game 2.03, Round 2 photo)",
+  "title": "File:Mayaguez - Plaza.jpg",
+  "author": "Arthur Livingston, New York (postcard publisher)",
+  "date": "c. 1900",
+  "license": "Public domain (PD-US-expired)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Mayaguez_-_Plaza.jpg",
+  "file": "s2/m02/img/towns/mayaguez.jpg"
+ },
+ {
+  "slug": "town-arecibo",
+  "word": "Arecibo, Puerto Rico (game 2.03, Round 2 photo)",
+  "title": "File:Cathedral and Plaza at Arecibo.jpg",
+  "author": "Albert G. Robinson, The Porto Rico of To-day",
+  "date": "1899",
+  "license": "Public domain (PD-old-70-expired; CC-PD-Mark)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Cathedral_and_Plaza_at_Arecibo.jpg",
+  "file": "s2/m02/img/towns/arecibo.jpg"
+ },
+ {
+  "slug": "town-habana",
+  "word": "La Habana, Cuba (game 2.03, Round 2 photo)",
+  "title": "File:Central Park, Havana, Cuba - 1898.jpg",
+  "author": "Anonymous (albumen photograph)",
+  "date": "1898",
+  "license": "Public domain (PD-US-expired)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Central_Park,_Havana,_Cuba_-_1898.jpg",
+  "file": "s2/m02/img/towns/habana.jpg"
+ },
+ {
+  "slug": "town-santiago",
+  "word": "Santiago de Cuba, Cuba (game 2.03, Round 2 photo)",
+  "title": "File:CLARK(1899) Cuba p537 - STREET IN SANTIAGO DE CUBE, LOOKING DOWN HILL TOWARDS THE HARBOR.jpg",
+  "author": "From William J. Clark, Commercial Cuba (1899); British Library scan",
+  "date": "1899",
+  "license": "Public domain (PD-old-70-expired; CC-PD-Mark)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:CLARK(1899)_Cuba_p537_-_STREET_IN_SANTIAGO_DE_CUBE,_LOOKING_DOWN_HILL_TOWARDS_THE_HARBOR.jpg",
+  "file": "s2/m02/img/towns/santiago.jpg"
+ },
+ {
+  "slug": "town-pplata",
+  "word": "Puerto Plata, Dominican Republic (game 2.03, Round 2 photo)",
+  "title": "File:Teatro curiel puerto plata.jpg",
+  "author": "Unknown",
+  "date": "c. 1900 (file dated 1900-08-27)",
+  "license": "Public domain (PD-because: Dominican photographs expire 50 years after publication)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Teatro_curiel_puerto_plata.jpg",
+  "file": "s2/m02/img/towns/pplata.jpg"
+ },
+ {
+  "slug": "town-sdomingo",
+  "word": "Santo Domingo, Dominican Republic (game 2.03, Round 2 photo)",
+  "title": "File:Santo Domingo Cathedral (1899).jpg",
+  "author": "Anonymous, published in Munsey's Magazine",
+  "date": "1899",
+  "license": "Public domain (PD-US-expired)",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Santo_Domingo_Cathedral_(1899).jpg",
+  "file": "s2/m02/img/towns/sdomingo.jpg"
+ }
+]

@@ -1,0 +1,457 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 3 · present, preterite, imperfect",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  },
+  {
+   "id": "imperfect",
+   "label": "imperfect",
+   "es": "imperfecto",
+   "zone": "antes"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "jugar": {
+   "present": [
+    "juego",
+    "juegas",
+    "juega",
+    "jugamos",
+    "juegan"
+   ],
+   "preterite": [
+    "jugué",
+    "jugaste",
+    "jugó",
+    "jugamos",
+    "jugaron"
+   ],
+   "imperfect": [
+    "jugaba",
+    "jugabas",
+    "jugaba",
+    "jugábamos",
+    "jugaban"
+   ]
+  },
+  "trepar": {
+   "present": [
+    "trepo",
+    "trepas",
+    "trepa",
+    "trepamos",
+    "trepan"
+   ],
+   "preterite": [
+    "trepé",
+    "trepaste",
+    "trepó",
+    "trepamos",
+    "treparon"
+   ],
+   "imperfect": [
+    "trepaba",
+    "trepabas",
+    "trepaba",
+    "trepábamos",
+    "trepaban"
+   ]
+  },
+  "vivir": {
+   "present": [
+    "vivo",
+    "vives",
+    "vive",
+    "vivimos",
+    "viven"
+   ],
+   "preterite": [
+    "viví",
+    "viviste",
+    "vivió",
+    "vivimos",
+    "vivieron"
+   ],
+   "imperfect": [
+    "vivía",
+    "vivías",
+    "vivía",
+    "vivíamos",
+    "vivían"
+   ]
+  },
+  "montar": {
+   "present": [
+    "monto",
+    "montas",
+    "monta",
+    "montamos",
+    "montan"
+   ],
+   "preterite": [
+    "monté",
+    "montaste",
+    "montó",
+    "montamos",
+    "montaron"
+   ],
+   "imperfect": [
+    "montaba",
+    "montabas",
+    "montaba",
+    "montábamos",
+    "montaban"
+   ]
+  },
+  "pelearse": {
+   "present": [
+    "me peleo",
+    "te peleas",
+    "se pelea",
+    "nos peleamos",
+    "se pelean"
+   ],
+   "preterite": [
+    "me peleé",
+    "te peleaste",
+    "se peleó",
+    "nos peleamos",
+    "se pelearon"
+   ],
+   "imperfect": [
+    "me peleaba",
+    "te peleabas",
+    "se peleaba",
+    "nos peleábamos",
+    "se peleaban"
+   ]
+  },
+  "venir": {
+   "present": [
+    "vengo",
+    "vienes",
+    "viene",
+    "venimos",
+    "vienen"
+   ],
+   "preterite": [
+    "vine",
+    "viniste",
+    "vino",
+    "vinimos",
+    "vinieron"
+   ],
+   "imperfect": [
+    "venía",
+    "venías",
+    "venía",
+    "veníamos",
+    "venían"
+   ]
+  },
+  "tomar": {
+   "present": [
+    "tomo",
+    "tomas",
+    "toma",
+    "tomamos",
+    "toman"
+   ],
+   "preterite": [
+    "tomé",
+    "tomaste",
+    "tomó",
+    "tomamos",
+    "tomaron"
+   ],
+   "imperfect": [
+    "tomaba",
+    "tomabas",
+    "tomaba",
+    "tomábamos",
+    "tomaban"
+   ]
+  },
+  "estudiar": {
+   "present": [
+    "estudio",
+    "estudias",
+    "estudia",
+    "estudiamos",
+    "estudian"
+   ],
+   "preterite": [
+    "estudié",
+    "estudiaste",
+    "estudió",
+    "estudiamos",
+    "estudiaron"
+   ],
+   "imperfect": [
+    "estudiaba",
+    "estudiabas",
+    "estudiaba",
+    "estudiábamos",
+    "estudiaban"
+   ]
+  },
+  "trabajar": {
+   "present": [
+    "trabajo",
+    "trabajas",
+    "trabaja",
+    "trabajamos",
+    "trabajan"
+   ],
+   "preterite": [
+    "trabajé",
+    "trabajaste",
+    "trabajó",
+    "trabajamos",
+    "trabajaron"
+   ],
+   "imperfect": [
+    "trabajaba",
+    "trabajabas",
+    "trabajaba",
+    "trabajábamos",
+    "trabajaban"
+   ]
+  },
+  "dibujar": {
+   "present": [
+    "dibujo",
+    "dibujas",
+    "dibuja",
+    "dibujamos",
+    "dibujan"
+   ],
+   "preterite": [
+    "dibujé",
+    "dibujaste",
+    "dibujó",
+    "dibujamos",
+    "dibujaron"
+   ],
+   "imperfect": [
+    "dibujaba",
+    "dibujabas",
+    "dibujaba",
+    "dibujábamos",
+    "dibujaban"
+   ]
+  },
+  "obedecer": {
+   "present": [
+    "obedezco",
+    "obedeces",
+    "obedece",
+    "obedecemos",
+    "obedecen"
+   ],
+   "preterite": [
+    "obedecí",
+    "obedeciste",
+    "obedeció",
+    "obedecimos",
+    "obedecieron"
+   ],
+   "imperfect": [
+    "obedecía",
+    "obedecías",
+    "obedecía",
+    "obedecíamos",
+    "obedecían"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "De niña…",
+   "zone": "antes",
+   "s": "De niña, mi abuela ___ en el patio.",
+   "verb": "jugar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "As a child, my grandmother used to play in the patio.",
+   "why": "De niña = as a child: how things used to be.",
+   "hint": "De niña = as a child: a habit or a description in the past.",
+   "audio": "formas/m03/jugar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer mi hermano ___ al árbol.",
+   "verb": "trepar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Yesterday my brother climbed the tree.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m03/trepar-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy nosotros ___ en la ciudad.",
+   "verb": "vivir",
+   "tense": "present",
+   "p": 3,
+   "en": "Today we live in the city.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m03/vivir-present-3.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes yo ___ a caballo.",
+   "verb": "montar",
+   "tense": "imperfect",
+   "p": 0,
+   "en": "In the old days I used to ride horses.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "audio": "formas/m03/montar-imperfect-0.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "De niño…",
+   "zone": "antes",
+   "s": "De niño, tú ___ mucho con tu hermano.",
+   "verb": "pelearse",
+   "tense": "imperfect",
+   "p": 1,
+   "en": "As a child, you used to fight a lot with your brother.",
+   "why": "De niño = as a child: how things used to be.",
+   "hint": "De niño = as a child: a habit or a description in the past.",
+   "audio": "formas/m03/pelearse-imperfect-1.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "El año pasado…",
+   "zone": "antes",
+   "s": "El año pasado mis primos ___ a la estancia.",
+   "verb": "venir",
+   "tense": "preterite",
+   "p": 4,
+   "en": "Last year my cousins came to the ranch.",
+   "why": "El año pasado = last year: finished.",
+   "hint": "Pasado = last: the action is over.",
+   "audio": "formas/m03/venir-preterite-5.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes los gauchos ___ mate.",
+   "verb": "tomar",
+   "tense": "imperfect",
+   "p": 4,
+   "en": "In the old days the gauchos used to drink mate.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "audio": "formas/m03/tomar-imperfect-5.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Ahora…",
+   "zone": "ahora",
+   "s": "Ahora yo ___ en la escuela.",
+   "verb": "estudiar",
+   "tense": "present",
+   "p": 0,
+   "en": "Now I study at school.",
+   "why": "Ahora = now.",
+   "hint": "Ahora = now: not the past, not the future.",
+   "audio": "formas/m03/estudiar-present-0.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes nosotros ___ en el campo.",
+   "verb": "trabajar",
+   "tense": "imperfect",
+   "p": 3,
+   "en": "In the old days we used to work in the country.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "audio": "formas/m03/trabajar-imperfect-3.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Anoche…",
+   "zone": "antes",
+   "s": "Anoche mi padre ___ un caballo.",
+   "verb": "dibujar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Last night my father drew a horse.",
+   "why": "Anoche = last night: one finished action.",
+   "hint": "Anoche = last night: finished, in the past.",
+   "audio": "formas/m03/dibujar-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "De niña…",
+   "zone": "antes",
+   "s": "De niña, yo ___ a mis padres.",
+   "verb": "obedecer",
+   "tense": "imperfect",
+   "p": 0,
+   "en": "As a child, I used to obey my parents.",
+   "why": "De niña = as a child: how things used to be.",
+   "hint": "De niña = as a child: a habit or a description in the past.",
+   "audio": "formas/m03/obedecer-imperfect-0.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer nosotros ___ en el patio.",
+   "verb": "jugar",
+   "tense": "preterite",
+   "p": 3,
+   "en": "Yesterday we played in the patio.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m03/jugar-preterite-3.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  }
+ ],
+ "gloss": {
+  "jugar": "to play",
+  "trepar": "to climb",
+  "vivir": "to live",
+  "montar": "to ride",
+  "pelearse": "to fight, to argue",
+  "venir": "to come",
+  "tomar": "to take, to drink",
+  "estudiar": "to study",
+  "trabajar": "to work",
+  "dibujar": "to draw",
+  "obedecer": "to obey"
+ }
+}

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson 9.08 · Mi historia · Spanish 2</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet"><style>
+:root{--ink:#3b2a1a;--sepia:#6b5137;--terra:#a5482b;--teal:#2f6f73;--paper:#f6eedb;--paper2:#fbf6ea;--leather:#5a3a25;
+--rule:#d9c9a6;--muted:#6b5d4a;--tape:rgba(226,208,150,.85);--green:#2A9D5C;--serif:Garamond,'Palatino Linotype','Book Antiqua',Georgia,serif;
+--hand:'Caveat','Segoe Print','Bradley Hand',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc9;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);background-image:radial-gradient(ellipse at 12% 6%,rgba(47,111,115,.07),transparent 40%),radial-gradient(ellipse at 90% 30%,rgba(165,72,43,.06),transparent 45%);box-shadow:0 0 0 1px #d8c8a4,0 8px 30px rgba(59,42,26,.18)}
+.band{background:var(--leather);color:#f3e6cc;display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px dashed rgba(243,230,204,.35);position:relative}
+.band img{width:38px;height:38px}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.8;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.9}
+.hero{position:relative}
+.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.95)}
+.hero .tape{position:absolute;width:120px;height:30px;background:var(--tape);top:-10px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.hero .tape.l{left:40px}.hero .tape.r{right:40px;transform:rotate(5deg)}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(59,42,26,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+.titlecard h1{font-family:var(--serif);font-size:44px;line-height:1.1;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;gap:0;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--serif);font-size:30px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--hand);font-size:28px;color:var(--terra);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}
+.card p{margin:8px 0}
+.wash{background:linear-gradient(100deg,rgba(47,111,115,.10),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+ul.goals{margin:6px 0 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:#efe3c6;border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--sepia);margin-left:8px;vertical-align:middle}
+/* guides */
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}
+.guide img{flex:0 0 auto;height:170px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:18px;padding:14px 18px;font-size:18px;box-shadow:2px 3px 0 rgba(107,81,55,.25);margin-bottom:24px}
+.bubble:after{content:'';position:absolute;left:-14px;bottom:18px;border:7px solid transparent;border-right-color:var(--sepia)}
+.bubble .who{font-family:var(--hand);font-size:24px;color:var(--terra);display:block;line-height:1}
+.tip{display:flex;gap:14px;align-items:center;background:#fffaf0;border:2px dashed #e2c27a;border-radius:14px;padding:12px 16px;margin:20px 0}
+.tip img{height:96px;flex:0 0 auto}
+.tip .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.say,.listen{font-size:20px;background:#fff;border:1px solid var(--rule);border-radius:999px;width:40px;height:40px;cursor:pointer;vertical-align:middle}
+.say.playing,.listen.playing{background:#dff0ea;border-color:var(--teal)}
+.listen{width:auto;height:auto;padding:4px 12px;font-size:15px}
+/* sketchbook table */
+.tablewrap{overflow-x:auto}
+table.vt{border-collapse:collapse;width:100%;font-size:18px;background:#fffdf7}
+table.vt th{background:#efe3c6;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sepia);padding:10px 12px;text-align:left;border-bottom:2px solid var(--rule)}
+table.vt td{padding:10px 12px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.vt .pic{width:256px}
+table.vt .pic img{display:block;width:240px;height:180px;object-fit:cover;border:6px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+table.vt .pic small{display:block;font-size:11.5px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:6px}
+table.vt .es{font-size:22px;font-weight:bold;color:var(--ink)}
+table.vt .en{font-size:18px;font-weight:600;color:#2d2a26}
+table.vt .ex{font-size:17px}
+table.vt .ex i{display:block;color:var(--muted);font-size:15px}
+/* choice checks (optima-widget) */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer}
+.widget-options button:hover{border-color:var(--teal)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+.culture{background:linear-gradient(100deg,rgba(165,72,43,.10),rgba(165,72,43,.02) 60%,transparent);border-left:5px solid var(--terra)}
+.framed{float:right;width:300px;margin:4px 0 12px 20px;background:#fff;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(0,0,0,.2);transform:rotate(1.2deg)}
+.framed img{display:block;width:100%}.framed small{display:block;font-size:12px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:5px}
+.clear{clear:both}
+/* before you leave (David 2026-12-07 big two-step box) */
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px;box-shadow:0 4px 14px rgba(26,107,61,.15)}
+.leave h3{font-size:28px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .shot{margin:12px 0 4px;display:inline-block;position:relative;padding:10px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px}
+.leave .shot img{display:block;width:440px;max-width:100%;height:auto}
+.leave .ring{position:absolute;left:calc(14px + 1%);top:6px;width:calc(62% - 6px);height:calc(100% - 12px);border:4px solid #d62828;border-radius:12px;animation:lp 1.4s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.04)}}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px;animation:lb 1.2s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.leave .lucasok{float:right;height:150px;margin:-10px 0 0 12px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:16px 18px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.lnote>img{height:150px;flex:0 0 auto}
+.lnote .who{font-family:var(--hand);font-size:26px;color:var(--teal);display:block;line-height:1}
+.lnote h3{font-family:var(--serif);font-size:24px;margin:2px 0 8px}
+.lnote table{border-collapse:collapse;font-size:19px;margin:8px 0;background:#fff;width:100%}
+.lnote th{background:#e6f0ef;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;text-align:left}
+.lnote td{padding:8px 12px;border-bottom:1px solid #eadfc4}
+.lnote td b{color:var(--terra)}
+.dicho{display:flex;gap:14px;align-items:center;background:linear-gradient(100deg,#fff6e0,#fffaf0);border:2px solid #e2c27a;border-radius:14px;padding:12px 16px;margin:22px 0}
+.dicho img{height:110px;flex:0 0 auto}
+.dicho .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.dicho .es{font-family:var(--serif);font-size:26px;font-style:italic;font-weight:bold;color:var(--ink);display:block;margin:2px 0}
+.dicho .en{font-size:17px;color:#2d2a26}
+
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:12px 16px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.forms-panel.show{display:block}
+.forms-panel h4{font-family:var(--serif);font-size:21px;margin:0 0 6px}
+.forms-panel table{border-collapse:collapse;font-size:19px;background:#fff}
+.forms-panel td{padding:6px 14px;border-bottom:1px solid #eadfc4}.forms-panel td:first-child{color:var(--muted);font-size:16px}
+.forms-panel td b{color:var(--terra)}.forms-panel p{margin:8px 0 0;font-size:16px}
+</style><script defer src="../../shared/read-aloud/read-aloud.js?target=es"></script><style>
+.lnote td .say{width:34px;height:34px;font-size:16px}
+.lnote .forms td:first-child{color:var(--muted);width:42%}
+.lnote .forms td.f{font-size:21px;font-weight:bold}
+.mw-acc{margin:8px 0 6px;background:#fffdf7;border:1px dashed #c9b58a;border-radius:8px;padding:6px 12px 8px;max-width:560px}
+.mw-acc span{display:block;font-size:13px;color:var(--muted);font-style:italic}
+.mw-acc button{min-width:36px;font-size:19px;padding:3px 8px;margin:4px 4px 0 0;border:1px solid var(--rule);border-bottom:2px solid #c7922c;background:#fff;border-radius:6px;cursor:pointer;color:var(--ink)}
+.mw-acc button:hover{border-color:var(--teal)}
+ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}
+ol.typed li{margin:6px 0}
+ol.typed textarea{width:170px;max-width:100%;font:inherit;font-size:18px;padding:2px 8px;margin-left:8px;border:1px solid #9aa6b2;border-radius:4px;vertical-align:middle;resize:none;height:36px}
+.reveal-btn{background:var(--leather);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit}
+.reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}
+.reveal-body.show{display:block}
+.dlg{margin:10px 0;border:1px solid var(--rule);background:#fffdf7;border-radius:6px;padding:8px 14px}
+.dlg p{margin:0;padding:10px 0;font-size:19px;line-height:1.6;border-top:2px solid var(--rule)}.dlg p:first-child{border-top:0}.dlg .sp{display:inline-block;min-width:118px;font:700 17px "Segoe UI",Arial,sans-serif;color:#fff;background:var(--terra);border-radius:14px;padding:3px 12px;margin-right:12px;text-align:center;letter-spacing:.02em}
+.reading{font-family:var(--serif);font-size:23px;line-height:1.75;background:#fffdf7;border:1px solid var(--rule);border-radius:4px;padding:14px 20px;margin:8px 0}
+.speaker{display:block;width:fit-content;margin:30px 0 8px;padding:4px 16px;border-radius:16px;background:var(--terra);color:#fff;font:700 19px "Segoe UI",Arial,sans-serif;letter-spacing:.02em;position:relative}.speaker:first-child{margin-top:4px}.sp.c1,.speaker.c1{background:#a5482b}.sp.c2,.speaker.c2{background:#2f6f73}.sp.c3,.speaker.c3{background:#2b5d9b}.sp.c4,.speaker.c4{background:#6b4a8a}.sp.c5,.speaker.c5{background:#4f7a2e}.lectura:has(+ .speaker){position:relative}.lectura:has(+ .speaker)::after{content:"";position:absolute;left:0;right:0;bottom:-17px;border-top:2px solid var(--rule)}
+.assess{background:#fffdf7;border:1px solid var(--rule);border-top:5px solid var(--terra);border-radius:6px;padding:16px 20px;margin:16px 0}
+.assess h3{font-family:var(--serif);font-size:26px;margin:0 0 6px}
+.btn-canvas{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:bold;font-size:18px;padding:10px 20px;border-radius:8px;margin-top:8px}
+.btn-canvas:hover{background:#245a5d}
+table.rub{border-collapse:collapse;width:100%;font-size:17px;background:#fff;margin:8px 0}
+table.rub th{background:#efe3c6;color:var(--sepia);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;text-align:left}
+table.rub td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:top}
+table.rub td:first-child{font-weight:bold;width:22%}
+.virtue{background:linear-gradient(100deg,rgba(47,111,115,.12),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 12px 4px 6px;font-size:18px}
+.chips .say{width:32px;height:32px;font-size:15px;margin-right:4px}
+</style><style>
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.gal .optima-widget{margin:0}.gal .gimg{display:flex;gap:12px;align-items:center}
+.gal .gimg img{width:110px;height:140px;object-fit:cover;border:5px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+.gal .gimg small{display:block;font-size:11px;color:var(--muted);font-style:italic;line-height:1.25}
+</style></head>
+<body>
+<div class="page">
+<div class="band" data-ra-skip><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Spanish 2 · Semester 2<br>Módulo 9 · Mi historia</span></div>
+<div class="hero" data-ra-skip><img class="paint" src="img/weitsch-banda.jpg" alt="A camp on a plain below a huge snowy volcano: two travelers with instruments, a tent, a dog and people by a fire"><span class="tape l"></span><span class="tape r"></span></div>
+<div class="titlecard"><div class="kick">Spanish 2 · Módulo 9 · Mi historia (My story)</div><h1>El cuaderno de viaje</h1><div class="sub">Listening, the Grammar Quiz, the Final, and the close of Spanish 2 · Lesson 9.08 · Day 8 of 8 · about 50 minutes</div></div>
+<div class="caption">El cuaderno de viaje, última página: Friedrich Georg Weitsch, <i>Humboldt y Bonpland al pie del Chimborazo</i>, 1806 (public domain). The snowy volcano is Chimborazo, in Ecuador.</div>
+<div class="info"><div><span class="l">Quarter / Module</span><span class="v">Q4 · Módulo 9</span></div><div><span class="l">Lesson</span><span class="v">Lesson 9.08 · Day 8 of 8</span></div><div><span class="l">Topic</span><span class="v">Listening · cumulative Grammar Quiz · the Final · the seven virtues</span></div><div><span class="l">Country</span><span class="v">El mundo hispano · Ecuador</span></div></div>
+<main>
+<div class="guide"><img src="../img/guides/lucas-hola.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>¡Hola! Hoy es el último día de Español 2. ¡Qué año tan bonito!<br><span style="font-size:16px;color:#6b5d4a">(Hi! Today is the last day of Spanish 2. What a wonderful year!)</span> <button class="listen" data-audio="guias/lucas-m09-hola-8.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<section class="card wash"><span class="kick">Today's focus</span><p class="focus">The last lesson of the year. Warm up your ears, take the cumulative <b>Grammar Quiz</b>, learn how the <b>Final</b> works, and close the sketchbook with a last look at the people you met this semester.</p><p><b>By the end of this lesson you will be able to…</b></p><ul class="goals"><li>understand sentences in every tense by ear;</li><li>complete the cumulative Grammar Quiz;</li><li>know what the Semester 2 Final covers and how it works.</li></ul></section>
+<section class="card "><span class="kick">Escucha · warm up</span><h2><span class="num">I</span>Every tense by ear</h2><p>Click 🔊, listen (twice if you need to), and choose what you heard. The sentences are only in the audio.</p><div class="optima-widget ow-eval" data-why="“Mi abuela vivía en un pueblo pequeño.”" data-hint="Listen for the person and the ending of the verb."><div class="widget-kicker">Escucha · 1</div><div class="widget-question"><button class="say" data-audio="escucha/m09-908-1.mp3" aria-label="Listen">🔊</button> What did you hear?</div><div class="widget-options"><button data-correct="false">My grandmother lives in a small town.</button><button data-correct="true">My grandmother used to live in a small town.</button><button data-correct="false">My grandmother will live in a small town.</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="“Ayer mis primos vinieron a mi casa.”" data-hint="Listen for the person and the ending of the verb."><div class="widget-kicker">Escucha · 2</div><div class="widget-question"><button class="say" data-audio="escucha/m09-908-2.mp3" aria-label="Listen">🔊</button> What did you hear?</div><div class="widget-options"><button data-correct="true">Yesterday my cousins came to my house.</button><button data-correct="false">Tomorrow my cousins will come to my house.</button><button data-correct="false">Yesterday my cousin came to my house.</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="“El año que viene, estudiaré en Quito.”" data-hint="Listen for the person and the ending of the verb."><div class="widget-kicker">Escucha · 3</div><div class="widget-question"><button class="say" data-audio="escucha/m09-908-3.mp3" aria-label="Listen">🔊</button> What did you hear?</div><div class="widget-options"><button data-correct="false">Last year, I studied in Quito.</button><button data-correct="false">Next year, I would study in Quito.</button><button data-correct="true">Next year, I will study in Quito.</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="“¿Me podría ayudar, por favor?”" data-hint="Listen for the person and the ending of the verb."><div class="widget-kicker">Escucha · 4</div><div class="widget-question"><button class="say" data-audio="escucha/m09-908-4.mp3" aria-label="Listen">🔊</button> What did you hear?</div><div class="widget-options"><button data-correct="true">Could you help me, please?</button><button data-correct="false">Can I help you, please?</button><button data-correct="false">Will you help me, please?</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="“Las flores: se las doy a mi madre.”" data-hint="Listen for the person and the ending of the verb."><div class="widget-kicker">Escucha · 5</div><div class="widget-question"><button class="say" data-audio="escucha/m09-908-5.mp3" aria-label="Listen">🔊</button> What did you hear?</div><div class="widget-options"><button data-correct="false">The flowers: my mother gives them to me.</button><button data-correct="true">The flowers: I give them to my mother.</button><button data-correct="false">The flowers: I gave them to my mother.</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="“Mientras dormíamos, empezó la tormenta.”" data-hint="Listen for the person and the ending of the verb."><div class="widget-kicker">Escucha · 6</div><div class="widget-question"><button class="say" data-audio="escucha/m09-908-6.mp3" aria-label="Listen">🔊</button> What did you hear?</div><div class="widget-options"><button data-correct="true">While we were sleeping, the storm started.</button><button data-correct="false">While the storm started, we slept.</button><button data-correct="false">When we woke up, the storm started.</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+</section>
+<section class="card "><span class="kick">Grammar Quiz · Lesson 9.08</span><h2><span class="num">II</span>The cumulative Grammar Quiz</h2><div class="lnote"><img src="../img/guides/lucas-cuenta.png" alt="Lucas, our guide"><div><span class="who">Lucas reminds you</span><h3>The whole year on one page</h3><table><tr><th>tense</th><th>what it says</th><th>yo · él</th></tr><tr><td>present</td><td>now, every day</td><td>subo · sube</td></tr><tr><td>preterite</td><td>an event, once</td><td>subí · subió · dije · tuvo</td></tr><tr><td>imperfect</td><td>the scene, used to, was …ing</td><td>subía · subía · era · iba</td></tr><tr><td>future</td><td>will</td><td>subiré · subirá · tendré</td></tr><tr><td>conditional</td><td>would</td><td>subiría · subiría · tendría</td></tr></table><p>And the two pronouns: <i>te lo presto, se las doy</i>.</p><button class="listen" data-audio="guias/lucas-a00bfa987b.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<div class="assess"><h3>Grammar Quiz · Módulo 9 (cumulative) <span class="pill">30 points</span></h3><p>The grammar of the whole semester: the irregular preterite, the imperfect, preterite or imperfect in context, the future, the conditional, and double-object pronouns.</p><ul class="goals"><li><b>Choose</b> the right form.</li><li><b>Type</b> the form.</li><li>Two short <b>listening</b> items: use headphones.</li></ul><p><b>Two attempts</b>: your highest score is kept. It should be completed by the end of the module.</p><p class="canvas-where" data-canvas="gq-m09" style="margin:10px 0 0;padding:10px 14px;background:#eef6f6;border:2px solid #2f6f73;border-radius:8px;font-size:17px;line-height:1.5;color:#1f3f41">&#9654; <strong>To open it:</strong> go back to Módulo 9 in Canvas. It is on the Módulo 9 start page and in the module list, right after this lesson.</p></div>
+</section>
+<section class="card "><span class="kick">El examen final</span><h2><span class="num">III</span>The bridge to the Final</h2><p>The <b>Semester 2 Final</b> is the last item of Módulo 9. It is worth <b>10% of your grade</b> and covers the whole year.</p><ul class="goals"><li><b>Five parts:</b> Escuchar, Leer, Gramática, Vocabulario, Escribir (you tried one item of each in Lesson 9.07).</li><li><b>One attempt</b>, 50 points. Plan on about 50 minutes in a quiet place, with headphones.</li><li>Typed answers: a missing accent costs points only when it changes the word (<i>tú / tu, hablé / hable</i>).</li><li>Your teacher will tell you when to take it, at the end of the quarter.</li></ul><div class="assess"><h3>Semester 2 Final · Spanish 2 <span class="pill">50 points</span></h3><p>Cumulative: every module of Semester 2, with a few items from Semester 1.</p><p class="canvas-where" data-canvas="final-m09" style="margin:10px 0 0;padding:10px 14px;background:#eef6f6;border:2px solid #2f6f73;border-radius:8px;font-size:17px;line-height:1.5;color:#1f3f41">&#9654; <strong>To open it:</strong> go back to Módulo 9 in Canvas. It is on the Módulo 9 start page and in the module list, right after this lesson.</p></div>
+</section>
+<section class="card virtue"><span class="kick">Las siete virtudes</span><h2><span class="num">IV</span>The people of the sketchbook</h2><p>Every module of the semester had a virtue and a real person who lived it. Here they are together, page by page, one last look before you close the sketchbook.</p><div class="gal"><div class="optima-widget"><div class="gimg"><img src="../m01/img/vocab/velasco-retrato.jpg" alt="Portrait of José María Velasco"><div><b>José María Velasco</b> (1840 to 1912)<br>Módulo 1 · <b>Responsibility</b><br>He taught landscape painting in Mexico City for decades.<small>Self-portrait, public domain</small></div></div></div><div class="optima-widget"><div class="gimg"><img src="img/virtudes/marti.jpg" alt="Portrait of José Martí"><div><b>José Martí</b> (1853 to 1895)<br>Módulo 2 · <b>Honesty</b><br>A Cuban writer and journalist: “Yo soy un hombre sincero.”<small>Hermann Norman, <i>José Martí</i>, 1891, CC0</small></div></div></div><div class="optima-widget"><div class="gimg"><img src="img/virtudes/sarmiento.jpg" alt="Portrait of Domingo Faustino Sarmiento"><div><b>Domingo Faustino Sarmiento</b> (1811 to 1888)<br>Módulo 3 · <b>Perseverance</b><br>He taught himself, taught school at fifteen and founded schools in Argentina.<small>Eugenia Belín Sarmiento, <i>Domingo Faustino Sarmiento</i>, public domain</small></div></div></div><div class="optima-widget"><div class="gimg"><img src="img/virtudes/caldas.jpg" alt="Portrait of Francisco José de Caldas"><div><b>Francisco José de Caldas</b> (1768 to 1816)<br>Módulo 4 · <b>Self-Government</b><br>A Colombian scientist who studied every day and built his own instruments.<small>José María Espinosa Prieto, <i>Francisco José de Caldas</i>, about 1836, public domain</small></div></div></div><div class="optima-widget"><div class="gimg"><img src="img/virtudes/morazan.jpg" alt="Portrait of Francisco Morazán"><div><b>Francisco Morazán</b> (1792 to 1842)<br>Módulo 5 · <b>Courage</b><br>He led the union of Central America and defended it even when it cost him everything.<small>Aquiles Bigot, <i>Francisco Morazán</i>, 1878, Public domain</small></div></div></div><div class="optima-widget"><div class="gimg"><img src="img/virtudes/bello.jpg" alt="Portrait of Andrés Bello"><div><b>Andrés Bello</b> (1781 to 1865)<br>Módulo 6 · <b>Perseverance</b><br>He wrote a Spanish grammar and worked for years on Chile&#x27;s laws.<small>Raymond Monvoisin, <i>Andrés Bello</i>, 1843 to 1858, public domain</small></div></div></div><div class="optima-widget"><div class="gimg"><img src="img/virtudes/giner.jpg" alt="Portrait of Francisco Giner de los Ríos"><div><b>Francisco Giner de los Ríos</b> (1839 to 1915)<br>Módulo 7 · <b>Courtesy</b><br>A Spanish teacher who treated every student with respect.<small>unknown photographer, <i>Francisco Giner de los Ríos</i>, 1881, public domain</small></div></div></div><div class="optima-widget"><div class="gimg"><img src="img/virtudes/betances.jpg" alt="Portrait of Ramón Emeterio Betances"><div><b>Ramón Emeterio Betances</b> (1827 to 1898)<br>Módulo 8 · <b>Service</b><br>A Puerto Rican doctor who cared for the poor without charge.<small>Félix Ojeda, <i>Ramón Emeterio Betances</i>, 1860s, public domain</small></div></div></div></div></section>
+<section class="card wash"><span class="kick">Fin del cuaderno</span><h2><span class="num">V</span>What you learned in Spanish 2</h2><p>This semester you…</p><ul class="goals"><li>told the past with every irregular family (<i>fui, dije, vine, tuve</i>) and painted its scenes with the imperfect (<i>era, vivía, iba</i>);</li><li>told stories with a scene and events, and the connectors of a good storyteller;</li><li>talked about the future (<i>tendré</i>) and what you would do (<i>tendría</i>), with courtesy (<i>¿Podría…?</i>);</li><li>asked and did favors with two pronouns (<i>te lo presto</i>);</li><li>traveled through México, the Caribbean, Argentina, Colombia, the Maya world, Chile, Spain, Cuba and Ecuador, and met eight figures who lived the seven virtues;</li><li>and told <b>your own story</b>, in every tense, in your own voice.</li></ul></section>
+<div class="tip"><img src="../img/guides/martina-fiesta-m09.png" alt="Martina the cat"><div><span class="who">Martina says</span>The sketchbook is full, and so is your Spanish. It was a joy to travel with you. ¡Hasta pronto! <button class="listen" data-audio="guias/martina-m09-tip-908.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<div class="guide"><img src="../img/guides/lucas-aplaude.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>¡Felicidades! Terminaste Español 2. ¡Nos vemos en Español 3!<br><span style="font-size:16px;color:#6b5d4a">(Congratulations! You finished Spanish 2. See you in Spanish 3!)</span> <button class="listen" data-audio="guias/lucas-m09-adios.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<div class="dicho"><img src="../img/guides/martina-mira.png" alt="Martina the cat"><div><span class="who">Martina's dicho of the day</span><span class="es">«Colorín colorado, este cuento se ha acabado.»</span><span class="en">And that is the end of the story. This is how many Spanish stories for children end, like “happily ever after.” The end of Spanish 2!</span> <button class="listen" data-audio="guias/martina-m09-dicho-908.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<div class="markdone leave" role="region" aria-label="Before you leave"><img class="lucasok" src="../img/guides/lucas-bien.png" alt=""><h3>✅ Before you leave</h3><div class="step"><div class="n">1</div><div class="txt"><b>Check your assessments for Módulo 9.</b> Make sure each one is submitted: <b>Vocabulary Check</b> (20) · <b>Lengua en acción</b> (20) · <b>Tarea oral</b> (20) · <b>Grammar Quiz</b> (30). All four should be completed by the end of the module. The Semester 2 Final comes at the end of the quarter, when your teacher says so.</div></div><div class="step"><div class="n">2</div><div class="txt"><b class="big">Click “Mark as done” in Canvas.</b> It is <b>not</b> on this lesson: scroll down <b>below this lesson</b>. At the <b>bottom right</b>, next to <b>Next</b>, click this button:<br><span class="shot"><img src="../../img/canvas-mark-as-done.png" alt="Canvas's Mark as done button, a grey button with an empty circle, just to the left of the Next button"><span class="ring" aria-hidden="true"></span></span><br>When the circle turns into a <b>check mark (✓ Done)</b>, Canvas has recorded this lesson.</div></div><div class="down" aria-hidden="true">▼ ▼ ▼</div></div>
+</main>
+<footer>Paintings, plates and photographs: public domain or open licenses, via Wikimedia Commons (each credited under its picture and in CREDITS-m09.json). Weitsch banner: public domain. Lucas and Martina: AI-generated illustrations based on photos used with permission. Voices and sounds: ElevenLabs. Spanish 2 (0708350) · Semester 2 · Módulo 9.</footer>
+</div>
+<script>
+(function(){var A='../audio/',p=new Audio(),act=null;function off(){if(act){act.classList.remove('playing');act=null}}
+p.addEventListener('ended',off);
+document.addEventListener('click',function(e){
+ var el=e.target.closest('[data-audio]');
+ if(el){e.preventDefault();if(act===el&&!p.paused){p.pause();off();return}off();p.src=A+el.getAttribute('data-audio');p.currentTime=0;
+  var q=p.play();if(q&&q.then)q.then(function(){el.classList.add('playing');act=el}).catch(function(){});return}
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent=(w2.dataset.yes||'¡Muy bien!')+' '+(w2.dataset.why||'');
+   var all=document.querySelectorAll('.ow-eval'),done=[].filter.call(all,function(x){return x.querySelector('button.correct')}).length;
+   if(all.length&&done===all.length&&window.Martina)setTimeout(window.Martina.celebrate,600);}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Martina\'s hint: '+w2.dataset.hint):(w2.dataset.no||'Not quite. Try again.');}
+  fb.classList.add('show')}
+});})();
+/* speaker labels: one color per person (David 2026-12-09: names must stand out) */
+(function(){function tag(els,key){var m={};els.forEach(function(e){if(/\bc\d\b/.test(e.className))return;var n=key(e);if(!(n in m))m[n]=Object.keys(m).length%5+1;e.classList.add('c'+m[n]);});}
+document.querySelectorAll('.dlg').forEach(function(d){tag(d.querySelectorAll('.sp'),function(e){return e.textContent.replace(':','').trim().toLowerCase();});});
+tag(document.querySelectorAll('.speaker'),function(e){return e.textContent.split(/[,\u00b7]/)[0].trim().toLowerCase();});})();
+
+(function(){document.addEventListener('click',function(e){
+ var b=e.target.closest('.forms-btn');if(b){var p=b.parentNode.querySelector('.forms-panel');if(p)p.classList.toggle('show');return}
+ var o=e.target.closest('.ow-eval .widget-options button');if(o&&o.dataset.correct!=='true'){var w=o.closest('.optima-widget');
+  if((+w.dataset.tries||0)>=2){var p2=w.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}});})();
+</script>
+<script src="../../borrador.js"></script>
+<script src="../../my-work.js"></script>
+<script src="../../martina.js" data-img="../img/guides/" data-mod="m09"></script>
+</body></html>

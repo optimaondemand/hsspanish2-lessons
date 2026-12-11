@@ -1,0 +1,130 @@
+[
+  {
+    "slug": "cumbre",
+    "author": "ProfessorX",
+    "title": "Chimborazo climbers on top",
+    "date": "",
+    "license": "CC BY-SA 3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chimborazo_climbers_on_top.jpg"
+  },
+  {
+    "slug": "subir",
+    "author": "David Ceballos",
+    "title": "Permiso a la montaña (Subida al Cotopaxi)",
+    "date": "",
+    "license": "CC BY 2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Permiso_a_la_monta%C3%B1a_(46869986752).jpg"
+  },
+  {
+    "slug": "planta",
+    "author": "Aimé Bonpland and Alexander von Humboldt",
+    "title": "Plantes équinoxiales, plate 6",
+    "date": "1808",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Plantes_%C3%A9quinoxiales_recueillies_au_Mexique_(Plate_06)_BHL279708.jpg"
+  },
+  {
+    "slug": "explorador",
+    "author": "Friedrich Georg Weitsch",
+    "title": "Alexander von Humboldt",
+    "date": "1806",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Alexander_von_Humboldt_by_Friedrich_Georg_Weitsch.jpg"
+  },
+  {
+    "slug": "vida",
+    "author": "Jozef020",
+    "title": "Maize sprouting",
+    "date": "",
+    "license": "CC BY-SA 4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Maize_sprouting_early_01.jpg"
+  },
+  {
+    "slug": "historia",
+    "author": "Albert Anker",
+    "title": "Grandfather tells a story",
+    "date": "1884",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Anker_Grossvater_erz%C3%A4hlt_eine_Geschichte_1884.jpg"
+  },
+  {
+    "slug": "v-marti",
+    "author": "Hermann Norman",
+    "title": "José Martí",
+    "date": "1891",
+    "license": "CC0",
+    "source": "https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mart%C3%AD_%C3%B3leo_Hermann_Norman_1891.jpg"
+  },
+  {
+    "slug": "v-sarmiento",
+    "author": "Eugenia Belín Sarmiento",
+    "title": "Domingo Faustino Sarmiento",
+    "date": "",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Domingo_Faustino_Sarmiento_6.jpg"
+  },
+  {
+    "slug": "v-caldas",
+    "author": "José María Espinosa Prieto",
+    "title": "Francisco José de Caldas",
+    "date": "about 1836",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Francisco_Jos%C3%A9_de_Caldas,_ca._1836.jpg"
+  },
+  {
+    "slug": "v-bello",
+    "author": "Raymond Monvoisin",
+    "title": "Andrés Bello",
+    "date": "1843 to 1858",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:AndresBello.jpg"
+  },
+  {
+    "slug": "v-giner",
+    "author": "unknown photographer",
+    "title": "Francisco Giner de los Ríos",
+    "date": "1881",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Francisco_Giner_de_los_R%C3%ADos_(1881).jpg"
+  },
+  {
+    "slug": "v-betances",
+    "author": "Félix Ojeda",
+    "title": "Ramón Emeterio Betances",
+    "date": "1860s",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Ram%C3%B3n_Betances,_c.1860s.jpg"
+  },
+  {
+    "slug": "weitsch",
+    "author": "Friedrich Georg Weitsch",
+    "title": "Humboldt y Bonpland al pie del Chimborazo",
+    "date": "1806",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Humboldt-Bonpland_Chimborazo.jpg"
+  },
+  {
+    "slug": "humboldt-tableau",
+    "author": "Alexander von Humboldt and Aimé Bonpland",
+    "title": "Géographie des plantes équinoxiales: Tableau physique des Andes",
+    "date": "1807",
+    "license": "public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:BML_Le_Lointain_partie_3_86_130662_g%C3%A9ographie_des_plantes_equinoxiales.jpg"
+  },
+  {
+    "slug": "cuaderno-m01..m09",
+    "author": "see the home page of the course",
+    "title": "the nine module paintings",
+    "date": "",
+    "license": "public domain",
+    "source": "~/fourday/cuaderno/img/src/sources.json"
+  },
+  {
+    "slug": "v-morazan",
+    "author": "Aquiles Bigot",
+    "title": "Francisco Morazán",
+    "date": "1878",
+    "license": "Public domain",
+    "source": "https://commons.wikimedia.org/wiki/File:Francisco_Moraz%C3%A1n_Quesada.JPG"
+  }
+]

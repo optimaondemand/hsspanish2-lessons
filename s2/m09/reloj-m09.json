@@ -1,0 +1,725 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 9 · present, preterite, imperfect, future, conditional",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  },
+  {
+   "id": "imperfect",
+   "label": "imperfect",
+   "es": "imperfecto",
+   "zone": "antes"
+  },
+  {
+   "id": "future",
+   "label": "future",
+   "es": "futuro",
+   "zone": "despues"
+  },
+  {
+   "id": "conditional",
+   "label": "conditional",
+   "es": "condicional",
+   "zone": "ahora"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "subir": {
+   "present": [
+    "subo",
+    "subes",
+    "sube",
+    "subimos",
+    "suben"
+   ],
+   "preterite": [
+    "subí",
+    "subiste",
+    "subió",
+    "subimos",
+    "subieron"
+   ],
+   "imperfect": [
+    "subía",
+    "subías",
+    "subía",
+    "subíamos",
+    "subían"
+   ],
+   "future": [
+    "subiré",
+    "subirás",
+    "subirá",
+    "subiremos",
+    "subirán"
+   ],
+   "conditional": [
+    "subiría",
+    "subirías",
+    "subiría",
+    "subiríamos",
+    "subirían"
+   ]
+  },
+  "ver": {
+   "present": [
+    "veo",
+    "ves",
+    "ve",
+    "vemos",
+    "ven"
+   ],
+   "preterite": [
+    "vi",
+    "viste",
+    "vio",
+    "vimos",
+    "vieron"
+   ],
+   "imperfect": [
+    "veía",
+    "veías",
+    "veía",
+    "veíamos",
+    "veían"
+   ],
+   "future": [
+    "veré",
+    "verás",
+    "verá",
+    "veremos",
+    "verán"
+   ],
+   "conditional": [
+    "vería",
+    "verías",
+    "vería",
+    "veríamos",
+    "verían"
+   ]
+  },
+  "viajar": {
+   "present": [
+    "viajo",
+    "viajas",
+    "viaja",
+    "viajamos",
+    "viajan"
+   ],
+   "preterite": [
+    "viajé",
+    "viajaste",
+    "viajó",
+    "viajamos",
+    "viajaron"
+   ],
+   "imperfect": [
+    "viajaba",
+    "viajabas",
+    "viajaba",
+    "viajábamos",
+    "viajaban"
+   ],
+   "future": [
+    "viajaré",
+    "viajarás",
+    "viajará",
+    "viajaremos",
+    "viajarán"
+   ],
+   "conditional": [
+    "viajaría",
+    "viajarías",
+    "viajaría",
+    "viajaríamos",
+    "viajarían"
+   ]
+  },
+  "llevar": {
+   "present": [
+    "llevo",
+    "llevas",
+    "lleva",
+    "llevamos",
+    "llevan"
+   ],
+   "preterite": [
+    "llevé",
+    "llevaste",
+    "llevó",
+    "llevamos",
+    "llevaron"
+   ],
+   "imperfect": [
+    "llevaba",
+    "llevabas",
+    "llevaba",
+    "llevábamos",
+    "llevaban"
+   ],
+   "future": [
+    "llevaré",
+    "llevarás",
+    "llevará",
+    "llevaremos",
+    "llevarán"
+   ],
+   "conditional": [
+    "llevaría",
+    "llevarías",
+    "llevaría",
+    "llevaríamos",
+    "llevarían"
+   ]
+  },
+  "caerse": {
+   "present": [
+    "me caigo",
+    "te caes",
+    "se cae",
+    "nos caemos",
+    "se caen"
+   ],
+   "preterite": [
+    "me caí",
+    "te caíste",
+    "se cayó",
+    "nos caímos",
+    "se cayeron"
+   ],
+   "imperfect": [
+    "me caía",
+    "te caías",
+    "se caía",
+    "nos caíamos",
+    "se caían"
+   ],
+   "future": [
+    "me caeré",
+    "te caerás",
+    "se caerá",
+    "nos caeremos",
+    "se caerán"
+   ],
+   "conditional": [
+    "me caería",
+    "te caerías",
+    "se caería",
+    "nos caeríamos",
+    "se caerían"
+   ]
+  },
+  "leer": {
+   "present": [
+    "leo",
+    "lees",
+    "lee",
+    "leemos",
+    "leen"
+   ],
+   "preterite": [
+    "leí",
+    "leíste",
+    "leyó",
+    "leímos",
+    "leyeron"
+   ],
+   "imperfect": [
+    "leía",
+    "leías",
+    "leía",
+    "leíamos",
+    "leían"
+   ],
+   "future": [
+    "leeré",
+    "leerás",
+    "leerá",
+    "leeremos",
+    "leerán"
+   ],
+   "conditional": [
+    "leería",
+    "leerías",
+    "leería",
+    "leeríamos",
+    "leerían"
+   ]
+  },
+  "caminar": {
+   "present": [
+    "camino",
+    "caminas",
+    "camina",
+    "caminamos",
+    "caminan"
+   ],
+   "preterite": [
+    "caminé",
+    "caminaste",
+    "caminó",
+    "caminamos",
+    "caminaron"
+   ],
+   "imperfect": [
+    "caminaba",
+    "caminabas",
+    "caminaba",
+    "caminábamos",
+    "caminaban"
+   ],
+   "future": [
+    "caminaré",
+    "caminarás",
+    "caminará",
+    "caminaremos",
+    "caminarán"
+   ],
+   "conditional": [
+    "caminaría",
+    "caminarías",
+    "caminaría",
+    "caminaríamos",
+    "caminarían"
+   ]
+  },
+  "vivir": {
+   "present": [
+    "vivo",
+    "vives",
+    "vive",
+    "vivimos",
+    "viven"
+   ],
+   "preterite": [
+    "viví",
+    "viviste",
+    "vivió",
+    "vivimos",
+    "vivieron"
+   ],
+   "imperfect": [
+    "vivía",
+    "vivías",
+    "vivía",
+    "vivíamos",
+    "vivían"
+   ],
+   "future": [
+    "viviré",
+    "vivirás",
+    "vivirá",
+    "viviremos",
+    "vivirán"
+   ],
+   "conditional": [
+    "viviría",
+    "vivirías",
+    "viviría",
+    "viviríamos",
+    "vivirían"
+   ]
+  },
+  "trepar": {
+   "present": [
+    "trepo",
+    "trepas",
+    "trepa",
+    "trepamos",
+    "trepan"
+   ],
+   "preterite": [
+    "trepé",
+    "trepaste",
+    "trepó",
+    "trepamos",
+    "treparon"
+   ],
+   "imperfect": [
+    "trepaba",
+    "trepabas",
+    "trepaba",
+    "trepábamos",
+    "trepaban"
+   ],
+   "future": [
+    "treparé",
+    "treparás",
+    "trepará",
+    "treparemos",
+    "treparán"
+   ],
+   "conditional": [
+    "treparía",
+    "treparías",
+    "treparía",
+    "treparíamos",
+    "treparían"
+   ]
+  },
+  "deber": {
+   "present": [
+    "debo",
+    "debes",
+    "debe",
+    "debemos",
+    "deben"
+   ],
+   "preterite": [
+    "debí",
+    "debiste",
+    "debió",
+    "debimos",
+    "debieron"
+   ],
+   "imperfect": [
+    "debía",
+    "debías",
+    "debía",
+    "debíamos",
+    "debían"
+   ],
+   "future": [
+    "deberé",
+    "deberás",
+    "deberá",
+    "deberemos",
+    "deberán"
+   ],
+   "conditional": [
+    "debería",
+    "deberías",
+    "debería",
+    "deberíamos",
+    "deberían"
+   ]
+  },
+  "ir": {
+   "present": [
+    "voy",
+    "vas",
+    "va",
+    "vamos",
+    "van"
+   ],
+   "preterite": [
+    "fui",
+    "fuiste",
+    "fue",
+    "fuimos",
+    "fueron"
+   ],
+   "imperfect": [
+    "iba",
+    "ibas",
+    "iba",
+    "íbamos",
+    "iban"
+   ],
+   "future": [
+    "iré",
+    "irás",
+    "irá",
+    "iremos",
+    "irán"
+   ],
+   "conditional": [
+    "iría",
+    "irías",
+    "iría",
+    "iríamos",
+    "irían"
+   ]
+  },
+  "dormir": {
+   "present": [
+    "duermo",
+    "duermes",
+    "duerme",
+    "dormimos",
+    "duermen"
+   ],
+   "preterite": [
+    "dormí",
+    "dormiste",
+    "durmió",
+    "dormimos",
+    "durmieron"
+   ],
+   "imperfect": [
+    "dormía",
+    "dormías",
+    "dormía",
+    "dormíamos",
+    "dormían"
+   ],
+   "future": [
+    "dormiré",
+    "dormirás",
+    "dormirá",
+    "dormiremos",
+    "dormirán"
+   ],
+   "conditional": [
+    "dormiría",
+    "dormirías",
+    "dormiría",
+    "dormiríamos",
+    "dormirían"
+   ]
+  },
+  "dar": {
+   "present": [
+    "doy",
+    "das",
+    "da",
+    "damos",
+    "dan"
+   ],
+   "preterite": [
+    "di",
+    "diste",
+    "dio",
+    "dimos",
+    "dieron"
+   ],
+   "imperfect": [
+    "daba",
+    "dabas",
+    "daba",
+    "dábamos",
+    "daban"
+   ],
+   "future": [
+    "daré",
+    "darás",
+    "dará",
+    "daremos",
+    "darán"
+   ],
+   "conditional": [
+    "daría",
+    "darías",
+    "daría",
+    "daríamos",
+    "darían"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "Mañana…",
+   "zone": "despues",
+   "s": "Mañana nosotros ___ la montaña.",
+   "verb": "subir",
+   "tense": "future",
+   "p": 3,
+   "en": "Tomorrow we will climb the mountain.",
+   "why": "Mañana = tomorrow: later.",
+   "hint": "Mañana = tomorrow: it has not happened yet.",
+   "audio": "formas/m09/subir-future-3.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer mi guía ___ la cumbre.",
+   "verb": "ver",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Yesterday my guide saw the summit.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m09/ver-preterite-2.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Todos los veranos…",
+   "zone": "antes",
+   "s": "Todos los veranos, mi familia ___ a Ecuador.",
+   "verb": "viajar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "Every summer my family used to travel to Ecuador.",
+   "why": "Todos los veranos, back then: what used to happen.",
+   "hint": "Every summer, back then: a repeated habit in the past.",
+   "audio": "formas/m07/viajar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "En tu lugar…",
+   "zone": "ahora",
+   "s": "En tu lugar, yo ___ agua.",
+   "verb": "llevar",
+   "tense": "conditional",
+   "p": 0,
+   "en": "In your place, I would bring water.",
+   "why": "En tu lugar = in your place: what I would do.",
+   "hint": "In your place, I would…: not what happens, what would happen.",
+   "audio": "formas/m07/llevar-conditional-0.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "De repente…",
+   "zone": "antes",
+   "s": "De repente, tú ___ en el camino.",
+   "verb": "caerse",
+   "tense": "preterite",
+   "p": 1,
+   "en": "Suddenly you fell on the path.",
+   "why": "De repente = suddenly: one thing happened.",
+   "hint": "De repente = suddenly: one action that happened and ended.",
+   "audio": "formas/m01/caerse-preterite-1.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy ellos ___ la historia.",
+   "verb": "leer",
+   "tense": "present",
+   "p": 4,
+   "en": "Today they read the story.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m09/leer-present-5.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras nosotros ___, empezó a llover.",
+   "verb": "caminar",
+   "tense": "imperfect",
+   "p": 3,
+   "en": "While we were walking, it started to rain.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m09/caminar-imperfect-3.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "En el futuro…",
+   "zone": "despues",
+   "s": "En el futuro, yo ___ en las montañas.",
+   "verb": "vivir",
+   "tense": "future",
+   "p": 0,
+   "en": "In the future I will live in the mountains.",
+   "why": "En el futuro = in the future.",
+   "hint": "In the future: later.",
+   "audio": "formas/m09/vivir-future-0.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "De niño…",
+   "zone": "antes",
+   "s": "De niño, mi padre ___ a los árboles.",
+   "verb": "trepar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "As a child, my father used to climb trees.",
+   "why": "De niño = as a child: how things used to be.",
+   "hint": "De niño = as a child: a habit or a description in the past.",
+   "audio": "formas/m03/trepar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "Un consejo…",
+   "zone": "ahora",
+   "s": "Un consejo: ustedes ___ descansar.",
+   "verb": "deber",
+   "tense": "conditional",
+   "p": 4,
+   "en": "A piece of advice: you all should rest.",
+   "why": "Un consejo = a piece of advice: you should, I would.",
+   "hint": "Advice sounds softer: you should…, I would…",
+   "audio": "formas/m07/deber-conditional-5.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "El año pasado…",
+   "zone": "antes",
+   "s": "El año pasado, nosotros ___ a Quito.",
+   "verb": "ir",
+   "tense": "preterite",
+   "p": 3,
+   "en": "Last year we went to Quito.",
+   "why": "El año pasado = last year: finished.",
+   "hint": "Pasado = last: the action is over.",
+   "audio": "formas/m09/ir-preterite-3.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Algún día…",
+   "zone": "despues",
+   "s": "Algún día, tú ___ la cumbre.",
+   "verb": "ver",
+   "tense": "future",
+   "p": 1,
+   "en": "Someday you will see the summit.",
+   "why": "Algún día = someday: later.",
+   "hint": "Someday: the future.",
+   "audio": "formas/m09/ver-future-1.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Anoche…",
+   "zone": "antes",
+   "s": "Anoche yo ___ muy bien.",
+   "verb": "dormir",
+   "tense": "preterite",
+   "p": 0,
+   "en": "Last night I slept very well.",
+   "why": "Anoche = last night: one finished action.",
+   "hint": "Anoche = last night: finished, in the past.",
+   "audio": "formas/m09/dormir-preterite-0.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "Antes…",
+   "zone": "antes",
+   "s": "Antes, la montaña me ___ miedo.",
+   "verb": "dar",
+   "tense": "imperfect",
+   "p": 2,
+   "en": "In the old days the mountain used to scare me.",
+   "why": "Antes = before, in the old days: how things used to be.",
+   "hint": "Antes = in the old days: what used to happen, again and again.",
+   "audio": "formas/m09/dar-imperfect-2.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  }
+ ],
+ "gloss": {
+  "subir": "to climb, to go up",
+  "ver": "to see",
+  "viajar": "to travel",
+  "llevar": "to take, to carry",
+  "caerse": "to fall (down)",
+  "leer": "to read",
+  "caminar": "to walk",
+  "vivir": "to live",
+  "trepar": "to climb",
+  "deber": "should, ought to",
+  "ir": "to go",
+  "dormir": "to sleep",
+  "dar": "to give"
+ }
+}

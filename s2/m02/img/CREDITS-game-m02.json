@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "antillas-mapa",
+    "word": "Map of the Greater Antilles (game and Lesson 2.01)",
+    "title": "West Indies (cropped to Cuba, Jamaica, Hispaniola and Puerto Rico)",
+    "author": "Samuel Augustus Mitchell, published by Thomas Cowperthwait & Co.",
+    "date": "1850",
+    "license": "Public domain (PD-old)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:1850_Cowperthwait_Map_of_Cuba_and_West_Indies_-_Geographicus_-_WestIndies-m-1850.jpg"
+  },
+  {
+    "slug": "puerto-rico-mapa",
+    "word": "Map of Puerto Rico (game)",
+    "title": "Mapa topográfico de la isla de Puerto Rico (cropped to the island)",
+    "author": "G.W. & C.B. Colton & Co., New York",
+    "date": "1886",
+    "license": "Public domain (PD-old; Library of Congress, no known restrictions)",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mapa_topogr%C3%A1fico_de_la_isla_de_Puerto_Rico._LOC_98687140_(retocada).jpg"
+  }
+]
