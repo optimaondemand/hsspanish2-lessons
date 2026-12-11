@@ -1,0 +1,621 @@
+{
+ "id": "cielo-m06",
+ "title": "El cielo de Atacama",
+ "where": "Spanish 2 · Módulo 6 · Lesson 6.03",
+ "bg": "m06/img/atacama-noche.jpg",
+ "credit": "Night sky over an Atacama observatory: ESO, CC BY 4.0",
+ "constellations": [
+  {
+   "name": "Escorpio (Scorpius)",
+   "note": "Regular verbs: the whole infinitive + é, ás, á, emos, án.",
+   "sentence": "Valentina estudiará en la universidad y será científica.",
+   "en": "Valentina will study at the university and will be a scientist.",
+   "clip": "audio/juego/m06-cielo-1.mp3",
+   "stars": [
+    [
+     0.6802,
+     0.1556
+    ],
+    [
+     0.691,
+     0.2226
+    ],
+    [
+     0.6032,
+     0.2973
+    ],
+    [
+     0.5452,
+     0.4652
+    ],
+    [
+     0.4374,
+     0.6667
+    ],
+    [
+     0.4388,
+     0.535
+    ]
+   ],
+   "items": [
+    {
+     "inf": "estudiar",
+     "q": "Mañana yo ___ en la biblioteca.",
+     "ok": "estudiaré",
+     "wrong": [
+      "estudiará",
+      "estudié"
+     ]
+    },
+    {
+     "inf": "vivir",
+     "q": "¿Tú ___ en Santiago?",
+     "ok": "vivirás",
+     "wrong": [
+      "vivirá",
+      "viviste"
+     ]
+    },
+    {
+     "inf": "trabajar",
+     "q": "Valentina ___ en un observatorio.",
+     "ok": "trabajará",
+     "wrong": [
+      "trabajaré",
+      "trabajó"
+     ]
+    },
+    {
+     "inf": "aprender",
+     "q": "Nosotros ___ mucho en la universidad.",
+     "ok": "aprenderemos",
+     "wrong": [
+      "aprenderémos",
+      "aprendemos"
+     ]
+    },
+    {
+     "inf": "descubrir",
+     "q": "Los científicos ___ una estrella nueva.",
+     "ok": "descubrirán",
+     "wrong": [
+      "descubrirá",
+      "descubrieron"
+     ]
+    },
+    {
+     "inf": "ser",
+     "q": "Algún día, Valentina ___ científica.",
+     "ok": "será",
+     "wrong": [
+      "seré",
+      "fue"
+     ]
+    }
+   ],
+   "theme": "La científica",
+   "figure": {
+    "pts": {
+     "Acrab": {
+      "x": 0.6802,
+      "y": 0.1556,
+      "mag": 2.62,
+      "col": "#cfdcff",
+      "title": "Acrab (β Scorpii)",
+      "ra": 241.3592,
+      "dec": -19.8053,
+      "click": 0,
+      "lab": [
+       30,
+       0,
+       "start"
+      ]
+     },
+     "Dschubba": {
+      "x": 0.691,
+      "y": 0.2226,
+      "mag": 2.29,
+      "col": "#cfdcff",
+      "title": "Dschubba (δ Scorpii)",
+      "ra": 240.0833,
+      "dec": -22.6217,
+      "click": 1,
+      "lab": [
+       30,
+       22,
+       "start"
+      ]
+     },
+     "Fang": {
+      "x": 0.6894,
+      "y": 0.3021,
+      "mag": 2.89,
+      "col": "#cfdcff",
+      "title": "Fang (π Scorpii)",
+      "ra": 239.7129,
+      "dec": -26.1142
+     },
+     "sigma": {
+      "x": 0.6268,
+      "y": 0.281,
+      "mag": 2.88,
+      "col": "#cfdcff",
+      "title": "Alniyat (σ Scorpii)",
+      "ra": 245.2971,
+      "dec": -25.5928
+     },
+     "Antares": {
+      "x": 0.6032,
+      "y": 0.2973,
+      "mag": 1.06,
+      "col": "#ffa060",
+      "title": "Antares (α Scorpii), the red heart",
+      "ra": 247.3517,
+      "dec": -26.4319,
+      "click": 2
+     },
+     "tau": {
+      "x": 0.5844,
+      "y": 0.335,
+      "mag": 2.82,
+      "col": "#cfdcff",
+      "title": "Paikauhale (τ Scorpii)",
+      "ra": 248.9708,
+      "dec": -28.2161
+     },
+     "Larawag": {
+      "x": 0.5452,
+      "y": 0.4652,
+      "mag": 2.29,
+      "col": "#ffc98a",
+      "title": "Larawag (ε Scorpii)",
+      "ra": 252.5408,
+      "dec": -34.2933,
+      "click": 3,
+      "lab": [
+       30,
+       10,
+       "start"
+      ]
+     },
+     "mu": {
+      "x": 0.5407,
+      "y": 0.5466,
+      "mag": 3.0,
+      "col": "#cfdcff",
+      "title": "Xamidimura (μ¹ Scorpii)",
+      "ra": 252.9675,
+      "dec": -38.0475
+     },
+     "zeta": {
+      "x": 0.5342,
+      "y": 0.6412,
+      "mag": 3.6,
+      "col": "#ffc98a",
+      "title": "ζ² Scorpii",
+      "ra": 253.6458,
+      "dec": -42.3614
+     },
+     "eta": {
+      "x": 0.4947,
+      "y": 0.6626,
+      "mag": 3.33,
+      "col": "#f4f6ff",
+      "title": "η Scorpii",
+      "ra": 258.0383,
+      "dec": -43.2392
+     },
+     "Sargas": {
+      "x": 0.4374,
+      "y": 0.6667,
+      "mag": 1.86,
+      "col": "#f4f6ff",
+      "title": "Sargas (θ Scorpii)",
+      "ra": 264.3296,
+      "dec": -42.9978,
+      "click": 4,
+      "lab": [
+       0,
+       58,
+       "middle"
+      ]
+     },
+     "iota": {
+      "x": 0.409,
+      "y": 0.609,
+      "mag": 2.99,
+      "col": "#f4f6ff",
+      "title": "ι¹ Scorpii",
+      "ra": 266.8963,
+      "dec": -40.1269
+     },
+     "kappa": {
+      "x": 0.4196,
+      "y": 0.5818,
+      "mag": 2.39,
+      "col": "#cfdcff",
+      "title": "Girtab (κ Scorpii)",
+      "ra": 265.6221,
+      "dec": -39.03
+     },
+     "Shaula": {
+      "x": 0.4388,
+      "y": 0.535,
+      "mag": 1.62,
+      "col": "#cfdcff",
+      "title": "Shaula (λ Scorpii), the sting",
+      "ra": 263.4021,
+      "dec": -37.1039,
+      "click": 5,
+      "lab": [
+       -34,
+       10,
+       "end"
+      ]
+     },
+     "Lesath": {
+      "x": 0.446,
+      "y": 0.538,
+      "mag": 2.7,
+      "col": "#cfdcff",
+      "title": "Lesath (υ Scorpii)",
+      "ra": 262.6908,
+      "dec": -37.2958
+     }
+    },
+    "path": [
+     "Acrab",
+     "Dschubba",
+     "sigma",
+     "Antares",
+     "tau",
+     "Larawag",
+     "mu",
+     "zeta",
+     "eta",
+     "Sargas",
+     "iota",
+     "kappa",
+     "Shaula"
+    ],
+    "extra": [
+     [
+      "Dschubba",
+      "Fang"
+     ],
+     [
+      "Shaula",
+      "Lesath"
+     ]
+    ],
+    "label": {
+     "text": "Escorpio",
+     "en": "Scorpius",
+     "at": "Antares",
+     "dx": -0.1,
+     "dy": 0.0
+    },
+    "fact": "You drew Escorpio (Scorpius). Its red heart is the star Antares, a giant hundreds of times wider than the Sun. From the Atacama desert, Escorpio passes almost straight overhead on winter nights.",
+    "inset": {
+     "title": "la Cruz del Sur",
+     "en": "the Southern Cross",
+     "pts": {
+      "Acrux": {
+       "x": 0.9036,
+       "y": 0.3667,
+       "mag": 0.76,
+       "col": "#cfdcff",
+       "title": "Acrux (α Crucis)",
+       "ra": 186.6496,
+       "dec": -63.0989
+      },
+      "Mimosa": {
+       "x": 0.8429,
+       "y": 0.2309,
+       "mag": 1.25,
+       "col": "#cfdcff",
+       "title": "Mimosa (β Crucis)",
+       "ra": 191.9304,
+       "dec": -59.6886
+      },
+      "Gacrux": {
+       "x": 0.8902,
+       "y": 0.1222,
+       "mag": 1.64,
+       "col": "#ffa060",
+       "title": "Gacrux (γ Crucis)",
+       "ra": 187.7915,
+       "dec": -57.1133
+      },
+      "Imai": {
+       "x": 0.9383,
+       "y": 0.1907,
+       "mag": 2.79,
+       "col": "#cfdcff",
+       "title": "Imai (δ Crucis)",
+       "ra": 183.7862,
+       "dec": -58.7489
+      },
+      "Ginan": {
+       "x": 0.9188,
+       "y": 0.2569,
+       "mag": 3.59,
+       "col": "#ffc98a",
+       "title": "Ginan (ε Crucis)",
+       "ra": 185.34,
+       "dec": -60.4011
+      }
+     },
+     "lines": [
+      [
+       "Gacrux",
+       "Acrux"
+      ],
+      [
+       "Imai",
+       "Mimosa"
+      ]
+     ],
+     "note": "Also in the southern sky: la Cruz del Sur (the Southern Cross), on the flag of Chile’s neighbours and a guide to the south."
+    }
+   }
+  },
+  {
+   "name": "Orión (Orion)",
+   "note": "Short stems: tendr-, sabr-, podr-, saldr-, querr-, har-, dir- + the same endings.",
+   "sentence": "Algún día, Valentina tendrá un telescopio y descubrirá una estrella nueva.",
+   "en": "Some day, Valentina will have a telescope and will discover a new star.",
+   "clip": "audio/juego/m06-cielo-2.mp3",
+   "stars": [
+    [
+     0.4495,
+     0.2118
+    ],
+    [
+     0.561,
+     0.2406
+    ],
+    [
+     0.5355,
+     0.4166
+    ],
+    [
+     0.5199,
+     0.4404
+    ],
+    [
+     0.503,
+     0.46
+    ],
+    [
+     0.477,
+     0.6667
+    ],
+    [
+     0.6005,
+     0.6276
+    ]
+   ],
+   "items": [
+    {
+     "inf": "tener",
+     "q": "Yo ___ un telescopio muy grande.",
+     "ok": "tendré",
+     "wrong": [
+      "teneré",
+      "tendrá"
+     ]
+    },
+    {
+     "inf": "saber",
+     "q": "¿Tú ___ el nombre de la estrella?",
+     "ok": "sabrás",
+     "wrong": [
+      "saberás",
+      "sabrá"
+     ]
+    },
+    {
+     "inf": "poder",
+     "q": "Valentina ___ ver el cielo del desierto.",
+     "ok": "podrá",
+     "wrong": [
+      "poderá",
+      "podré"
+     ]
+    },
+    {
+     "inf": "salir",
+     "q": "Esta noche nosotros ___ a mirar las estrellas.",
+     "ok": "saldremos",
+     "wrong": [
+      "saliremos",
+      "saldrán"
+     ]
+    },
+    {
+     "inf": "querer",
+     "q": "Sus padres ___ ver la estrella nueva.",
+     "ok": "querrán",
+     "wrong": [
+      "quererán",
+      "querrá"
+     ]
+    },
+    {
+     "inf": "hacer",
+     "q": "Yo ___ mi trabajo todos los días.",
+     "ok": "haré",
+     "wrong": [
+      "haceré",
+      "hará"
+     ]
+    },
+    {
+     "inf": "decir",
+     "q": "¿Qué ___ su abuelo?",
+     "ok": "dirá",
+     "wrong": [
+      "decirá",
+      "diré"
+     ]
+    }
+   ],
+   "theme": "El telescopio",
+   "figure": {
+    "pts": {
+     "Betelgeuse": {
+      "x": 0.4495,
+      "y": 0.2118,
+      "mag": 0.5,
+      "col": "#ffa060",
+      "title": "Betelgeuse (α Orionis), a red giant",
+      "ra": 88.7929,
+      "dec": 7.4069,
+      "click": 0,
+      "lab": [
+       -30,
+       8,
+       "end"
+      ]
+     },
+     "Meissa": {
+      "x": 0.5238,
+      "y": 0.1444,
+      "mag": 3.39,
+      "col": "#cfdcff",
+      "title": "Meissa (λ Orionis), the head",
+      "ra": 83.7846,
+      "dec": 9.9342
+     },
+     "Bellatrix": {
+      "x": 0.561,
+      "y": 0.2406,
+      "mag": 1.64,
+      "col": "#cfdcff",
+      "title": "Bellatrix (γ Orionis)",
+      "ra": 81.2829,
+      "dec": 6.3497,
+      "click": 1,
+      "lab": [
+       30,
+       8,
+       "start"
+      ]
+     },
+     "Mintaka": {
+      "x": 0.5355,
+      "y": 0.4166,
+      "mag": 2.23,
+      "col": "#cfdcff",
+      "title": "Mintaka (δ Orionis), the belt",
+      "ra": 83.0017,
+      "dec": -0.2992,
+      "click": 2,
+      "lab": [
+       34,
+       10,
+       "start"
+      ]
+     },
+     "Alnilam": {
+      "x": 0.5199,
+      "y": 0.4404,
+      "mag": 1.69,
+      "col": "#cfdcff",
+      "title": "Alnilam (ε Orionis), the belt",
+      "ra": 84.0533,
+      "dec": -1.2019,
+      "click": 3,
+      "lab": [
+       0,
+       62,
+       "middle"
+      ]
+     },
+     "Alnitak": {
+      "x": 0.503,
+      "y": 0.46,
+      "mag": 1.77,
+      "col": "#cfdcff",
+      "title": "Alnitak (ζ Orionis), the belt",
+      "ra": 85.1896,
+      "dec": -1.9428,
+      "click": 4,
+      "lab": [
+       -34,
+       10,
+       "end"
+      ]
+     },
+     "Saiph": {
+      "x": 0.477,
+      "y": 0.6667,
+      "mag": 2.09,
+      "col": "#cfdcff",
+      "title": "Saiph (κ Orionis)",
+      "ra": 86.9392,
+      "dec": -9.6697,
+      "click": 5,
+      "lab": [
+       -30,
+       10,
+       "end"
+      ]
+     },
+     "Rigel": {
+      "x": 0.6005,
+      "y": 0.6276,
+      "mag": 0.13,
+      "col": "#cfdcff",
+      "title": "Rigel (β Orionis), a blue supergiant",
+      "ra": 78.6346,
+      "dec": -8.2017,
+      "click": 6,
+      "lab": [
+       30,
+       10,
+       "start"
+      ]
+     }
+    },
+    "path": [
+     "Betelgeuse",
+     "Bellatrix",
+     "Mintaka",
+     "Alnilam",
+     "Alnitak",
+     "Saiph",
+     "Rigel"
+    ],
+    "extra": [
+     [
+      "Rigel",
+      "Mintaka"
+     ],
+     [
+      "Betelgeuse",
+      "Alnitak"
+     ],
+     [
+      "Betelgeuse",
+      "Meissa"
+     ],
+     [
+      "Meissa",
+      "Bellatrix"
+     ]
+    ],
+    "label": {
+     "text": "Orión",
+     "en": "Orion, the hunter",
+     "at": "Bellatrix",
+     "dx": 0.1,
+     "dy": -0.07
+    },
+    "fact": "You drew Orión, the hunter. From the Atacama desert he climbs high in the northern sky on summer nights, and seen from the south he is upside down: Rigel is at the top."
+   }
+  }
+ ],
+ "starSource": "J2000 positions and magnitudes: Yale Bright Star Catalogue (5th ed.), as listed on each star’s Wikipedia page; gnomonic projection, north up, east left (as on a star chart)."
+}

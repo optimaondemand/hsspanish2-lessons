@@ -1,0 +1,28 @@
+mpfb-bisabuelo.glb - TEST BUILD (2026-12-08): Tomás, the great-grandfather, built with MPFB
+=======================================================================================
+
+Tool: MPFB 2.0.18 (MakeHuman Plugin For Blender), from the official Blender Extensions site
+      https://extensions.blender.org/add-ons/mpfb/  (file add-on-mpfb-v2.0.18.zip)
+      Code licence: GPL-3.0-or-later. The GPL covers the add-on's code only; characters made with it
+      and the MakeHuman base mesh/targets are CC0 (MakeHuman's stated policy), so this GLB carries no
+      GPL obligations.
+Built in Blender 5.2.3 (headless scripts; copies in the 02_Design/guides/3d-people-test/source folder).
+
+Asset packs (all CC0, downloaded from the official MakeHuman servers):
+  makehuman_system_assets_cc0.zip   https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/
+      used: base mesh + targets, skin "old_asian_male" texture (as the base of the skin), eyes high-poly
+      + brown material, eyebrow001, eyelashes01, teeth_base, tongue01, hair short02, clothes
+      male_elegantsuit01, shoes03, the "default" rig and its weights
+  system_hair_materials01_cc0.zip   https://files.makehumancommunity.org/asset_packs/system_hair_materials01/
+      used: bogdan666_short_02_gray (grey hair texture)
+  skins02_cc0.zip and system_clothes_materials01_cc0.zip were downloaded and installed but not used
+  in the final character.
+
+Our changes (made by script, same CC0 status): skin re-graded to a weathered mestizo tone with grey
+scalp stubble and a wrinkle normal map; drawn grey moustache (two hair-card layers); greyed brows,
+lashes and hair; suit retextured as a black frock coat, charcoal trousers, dark waistcoat with four
+modelled brass buttons, white collar and black cravat; frock-coat skirts modelled to the knee;
+seated clips sit_idle (7 s) and sit_talk (4 s) generated procedurally.
+
+Key bones were renamed so lib/quienfue.js finds them unchanged ("MPFB Pelvis", "MPFB Head",
+"MPFB L Hand", "MPFB R Hand"; three.js loads them as MPFB_Pelvis etc., which the matcher accepts).

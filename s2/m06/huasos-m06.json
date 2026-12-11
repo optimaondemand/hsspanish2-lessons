@@ -1,0 +1,244 @@
+{
+ "id": "huasos-m06",
+ "title": "Los planes de los huasos",
+ "subtitle": "¿Quién lo dijo?",
+ "where": "Spanish 2 · Módulo 6 · Lesson 6.03",
+ "notes": "All paths relative to s2/. Positions [x, z] in metres on the plain (player starts at 0,4 looking toward -z). face = degrees of turn. Round 1: drag the card to the person; Round 2: choose from three (wrong 2 = forms panel opens).",
+ "audioBase": "audio/juego/",
+ "backdrop": "m06/img/rugendas-andes.jpg",
+ "painting": "m06/img/rugendas-huasos.jpg",
+ "cardImg": "m06/img/game/",
+ "cards": [
+  {
+   "id": "mercado",
+   "label": "el mercado"
+  },
+  {
+   "id": "escuela",
+   "label": "la escuela"
+  },
+  {
+   "id": "rio",
+   "label": "el río"
+  },
+  {
+   "id": "montana",
+   "label": "la montaña"
+  },
+  {
+   "id": "campo",
+   "label": "el campo"
+  },
+  {
+   "id": "fiesta",
+   "label": "la fiesta"
+  }
+ ],
+ "people": [
+  {
+   "id": "joaquin",
+   "name": "Joaquín",
+   "model": "m06-joaquin",
+   "voice": "Andrés",
+   "voice_id": "EeB79JF6GSvSLvGTzOw6",
+   "horse": "castano",
+   "pos": [
+    -5.2,
+    -3.2
+   ],
+   "face": 32,
+   "r1": {
+    "es": "Me llamo Joaquín. Mañana iré al mercado de Talca con mi caballo.",
+    "en": "Tomorrow I will go to the market in Talca with my horse.",
+    "card": "mercado",
+    "clip": "m06-r1-joaquin.mp3"
+   },
+   "r2": {
+    "before": "En el mercado, ",
+    "after": " mucho trabajo.",
+    "verb": "tener",
+    "ok": "tendré",
+    "wrong": [
+     "teneré",
+     "tendrá"
+    ],
+    "es": "En el mercado, tendré mucho trabajo.",
+    "en": "At the market, I will have a lot of work.",
+    "clip": "m06-r2-joaquin.mp3",
+    "who": "No subject is written, so Joaquín is talking about himself: <b>yo</b> (I). In the future, the yo ending is <b>-é</b>."
+   }
+  },
+  {
+   "id": "rosa",
+   "name": "Rosa",
+   "model": "m06-rosa",
+   "voice": "Katty",
+   "voice_id": "rydssQ600JSAmdsCmuQu",
+   "pos": [
+    -0.6,
+    -4.2
+   ],
+   "face": 4,
+   "r1": {
+    "es": "Me llamo Rosa. Mañana enseñaré en la escuela del pueblo.",
+    "en": "Tomorrow I will teach at the village school.",
+    "card": "escuela",
+    "clip": "m06-r1-rosa.mp3"
+   },
+   "r2": {
+    "before": "En la escuela, los niños ",
+    "after": " dibujos de caballos.",
+    "verb": "hacer",
+    "ok": "harán",
+    "wrong": [
+     "hacerán",
+     "hará"
+    ],
+    "es": "En la escuela, los niños harán dibujos de caballos.",
+    "en": "At school, the children will make drawings of horses.",
+    "clip": "m06-r2-rosa.mp3",
+    "who": "Who will do it? <b>los niños</b> (the children): more than one person, so <b>ellos</b> (they). The ellos ending is <b>-án</b>."
+   }
+  },
+  {
+   "id": "ramon",
+   "name": "Don Ramón",
+   "model": "m06-ramon",
+   "voice": "Martín Solís",
+   "voice_id": "0mAmJOs5QSoLsncK0QRu",
+   "pos": [
+    3.0,
+    -0.8
+   ],
+   "face": -27,
+   "r1": {
+    "es": "Me llamo Ramón. Mañana caminaré al río con mi perro.",
+    "en": "Tomorrow I will walk to the river with my dog.",
+    "card": "rio",
+    "clip": "m06-r1-ramon.mp3"
+   },
+   "r2": {
+    "before": "Mi perro y yo ",
+    "after": " muy temprano.",
+    "verb": "salir",
+    "ok": "saldremos",
+    "wrong": [
+     "saliremos",
+     "saldrán"
+    ],
+    "es": "Mi perro y yo saldremos muy temprano.",
+    "en": "My dog and I will leave very early.",
+    "clip": "m06-r2-ramon.mp3",
+    "who": "Who will do it? <b>Mi perro y yo</b> (my dog and I): that is <b>nosotros</b> (we). The nosotros ending is <b>-emos</b>."
+   }
+  },
+  {
+   "id": "pedro",
+   "name": "Pedro",
+   "model": "m06-pedro",
+   "voice": "Cristóbal",
+   "voice_id": "IhY4M972n9BRInNffBsN",
+   "horse": "tordillo",
+   "pos": [
+    1.8,
+    -7.0
+   ],
+   "face": -9,
+   "r1": {
+    "es": "Me llamo Pedro. Mañana viajaré a la montaña para ver el volcán.",
+    "en": "Tomorrow I will travel to the mountains to see the volcano.",
+    "card": "montana",
+    "clip": "m06-r1-pedro.mp3"
+   },
+   "r2": {
+    "before": "En la montaña, ",
+    "after": " ver el volcán y el cielo.",
+    "verb": "poder",
+    "ok": "podré",
+    "wrong": [
+     "poderé",
+     "podrá"
+    ],
+    "es": "En la montaña, podré ver el volcán y el cielo.",
+    "en": "In the mountains, I will be able to see the volcano and the sky.",
+    "clip": "m06-r2-pedro.mp3",
+    "who": "No subject is written, so Pedro is talking about himself: <b>yo</b> (I). In the future, the yo ending is <b>-é</b>."
+   }
+  },
+  {
+   "id": "manuel",
+   "name": "Manuel",
+   "model": "m06-manuel",
+   "voice": "Luis",
+   "voice_id": "ZuuXsIgssLuaZ8Slz3yX",
+   "pos": [
+    5.4,
+    -3.6
+   ],
+   "face": -32,
+   "r1": {
+    "es": "Me llamo Manuel. Mañana trabajaré en el campo todo el día.",
+    "en": "Tomorrow I will work in the fields all day.",
+    "card": "campo",
+    "clip": "m06-r1-manuel.mp3"
+   },
+   "r2": {
+    "before": "Mis hermanos ",
+    "after": " al campo también.",
+    "verb": "venir",
+    "ok": "vendrán",
+    "wrong": [
+     "venirán",
+     "vendrá"
+    ],
+    "es": "Mis hermanos vendrán al campo también.",
+    "en": "My brothers will come to the fields too.",
+    "clip": "m06-r2-manuel.mp3",
+    "who": "Who will do it? <b>Mis hermanos</b> (my brothers): more than one person, so <b>ellos</b> (they). The ellos ending is <b>-án</b>."
+   }
+  },
+  {
+   "id": "carmen",
+   "name": "Carmen",
+   "model": "m06-carmen",
+   "voice": "Marcela",
+   "voice_id": "PeRxbnxvwcESkQcDM8Fi",
+   "pos": [
+    -2.6,
+    -0.6
+   ],
+   "face": 25,
+   "r1": {
+    "es": "Me llamo Carmen. Mañana cocinaré para la fiesta del pueblo.",
+    "en": "Tomorrow I will cook for the village party.",
+    "card": "fiesta",
+    "clip": "m06-r1-carmen.mp3"
+   },
+   "r2": {
+    "before": "En la fiesta, ",
+    "after": " música y baile.",
+    "verb": "haber",
+    "ok": "habrá",
+    "wrong": [
+     "habrán",
+     "hay"
+    ],
+    "es": "En la fiesta, habrá música y baile.",
+    "en": "At the party, there will be music and dancing.",
+    "clip": "m06-r2-carmen.mp3",
+    "who": "No one is doing this: it means <b>there will be</b>. Like <i>hay</i> (there is), it has <b>one form only</b>, whether one thing or many."
+   }
+  }
+ ],
+ "cat": {
+  "model": "lib/martina/martina-blender.glb",
+  "purr": "audio/martina/ronroneo.mp3",
+  "pos": [
+   5.0,
+   -1.2
+  ],
+  "on": "a folded blanket on a low pirca (dry-stone wall), at eye level (2026-12-11)"
+ },
+ "music": null,
+ "flipModels": false
+}
