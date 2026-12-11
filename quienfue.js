@@ -1008,7 +1008,7 @@
       };
     });
     var V = this.cfg.verbs && this.cfg.verbs[o.cfg.verb];
-    if (V) { var ib = h('button', 'info', '&#128214; See all the forms of&nbsp;<b>' + esc(V.title || V.label) + '</b>', C); ib.type = 'button'; ib.onclick = function () { self.verbPanel(o); }; }
+    if (V) { var ib = h('button', 'info', '&#128214; See all the preterite forms of&nbsp;<b>' + esc(V.title || V.label) + '</b>', C); ib.type = 'button'; ib.onclick = function () { self.verbPanel(o); }; }
     var cancel = h('button', 'qf-say', 'Put it back', C); cancel.type = 'button'; cancel.style.marginTop = '12px'; cancel.onclick = function () { self.drop(); self.update(); self.stage.focus({ preventScroll: true }); };
   };
   // the reference card: every form of the verb in the past, changed letters in colour (marked [like this] in the config)
