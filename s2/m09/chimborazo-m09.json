@@ -1,0 +1,870 @@
+{
+ "id": "es2m09-chimborazo",
+ "title": "La subida al Chimborazo",
+ "image": "../m09/img/weitsch-subida.jpg",
+ "imageW": 1150,
+ "imageH": 1100,
+ "credit": "Friedrich Georg Weitsch, Humboldt y Bonpland al pie del Chimborazo, 1806, public domain.",
+ "path": [
+  [
+   33,
+   86
+  ],
+  [
+   39,
+   77
+  ],
+  [
+   46,
+   69
+  ],
+  [
+   43,
+   61
+  ],
+  [
+   49,
+   53
+  ],
+  [
+   44,
+   46
+  ],
+  [
+   50,
+   39
+  ],
+  [
+   46,
+   32
+  ],
+  [
+   50.5,
+   26
+  ],
+  [
+   51.3,
+   21
+  ]
+ ],
+ "bandY": [
+  80,
+  69,
+  59,
+  49,
+  39,
+  30
+ ],
+ "turnBack": {
+  "after": [
+   5,
+   0
+  ],
+  "label": "Humboldt, Bonpland y Montúfar, 1802",
+  "text": "Aquí llegaron Humboldt, Bonpland y Montúfar en 1802. ¡Tú subes más!",
+  "audio": "../audio/juego/m09-subida-humboldt.mp3",
+  "en": "Humboldt, Bonpland and Montúfar got this far in 1802. You are climbing higher!"
+ },
+ "summit": {
+  "text": "¡Llegamos a la cumbre! 6.263 metros.",
+  "audio": "../audio/juego/m09-subida-cumbre.mp3",
+  "en": "We made it to the summit! 6,263 metres."
+ },
+ "intro": {
+  "text": "Soy Sofía. ¿Subimos juntos al Chimborazo?",
+  "audio": "../audio/juego/m09-subida-hola.mp3",
+  "en": "I am Sofía. Shall we climb Chimborazo together?"
+ },
+ "bands": [
+  {
+   "key": "pres",
+   "name": "Presente",
+   "alt": "Base camp · Riobamba, 2.750 m",
+   "tip": "Now, every day: the present.",
+   "items": [
+    {
+     "s": "Me llamo Sofía y ___ en Riobamba.",
+     "options": [
+      "vivo",
+      "vivía",
+      "viviré"
+     ],
+     "answer": "vivo",
+     "full": "Me llamo Sofía y vivo en Riobamba.",
+     "audio": "../audio/juego/m09-subida-pres-1.mp3",
+     "tense": "present",
+     "forms": {
+      "verb": "vivir",
+      "tense": "present",
+      "title": "vivir · in the present (presente)",
+      "rows": [
+       [
+        "yo",
+        "vivo"
+       ],
+       [
+        "tú",
+        "vives"
+       ],
+       [
+        "él / ella / usted",
+        "vive"
+       ],
+       [
+        "nosotros / nosotras",
+        "vivimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "viven"
+       ]
+      ],
+      "note": "A regular -ir verb."
+     },
+     "en": "My name is Sofía and I live in Riobamba."
+    },
+    {
+     "s": "Desde mi ventana ___ el Chimborazo todos los días.",
+     "options": [
+      "vi",
+      "veo",
+      "veía"
+     ],
+     "answer": "veo",
+     "full": "Desde mi ventana veo el Chimborazo todos los días.",
+     "audio": "../audio/juego/m09-subida-pres-2.mp3",
+     "tense": "present",
+     "forms": {
+      "verb": "ver",
+      "tense": "present",
+      "title": "ver · in the present (presente)",
+      "rows": [
+       [
+        "yo",
+        "v<b>e</b>o"
+       ],
+       [
+        "tú",
+        "ves"
+       ],
+       [
+        "él / ella / usted",
+        "ve"
+       ],
+       [
+        "nosotros / nosotras",
+        "vemos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "ven"
+       ]
+      ],
+      "note": "Only the yo form is irregular: veo."
+     },
+     "en": "From my window I see Chimborazo every day."
+    },
+    {
+     "s": "El Chimborazo ___ un volcán muy alto.",
+     "options": [
+      "era",
+      "fue",
+      "es"
+     ],
+     "answer": "es",
+     "full": "El Chimborazo es un volcán muy alto.",
+     "audio": "../audio/juego/m09-subida-pres-3.mp3",
+     "tense": "present",
+     "forms": {
+      "verb": "ser",
+      "tense": "present",
+      "title": "ser · in the present (presente)",
+      "rows": [
+       [
+        "yo",
+        "soy"
+       ],
+       [
+        "tú",
+        "eres"
+       ],
+       [
+        "él / ella / usted",
+        "es"
+       ],
+       [
+        "nosotros / nosotras",
+        "somos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "son"
+       ]
+      ],
+      "note": "Ser is irregular in every form."
+     },
+     "en": "Chimborazo is a very high volcano."
+    }
+   ]
+  },
+  {
+   "key": "pret",
+   "name": "Pretérito",
+   "alt": "Events · 3.800 m",
+   "tip": "Events, once: the preterite. No accents on the irregular ones (dio).",
+   "items": [
+    {
+     "s": "El año pasado, ___ la montaña con mi tío.",
+     "options": [
+      "subí",
+      "subía",
+      "subiré"
+     ],
+     "answer": "subí",
+     "full": "El año pasado, subí la montaña con mi tío.",
+     "audio": "../audio/juego/m09-subida-pret-1.mp3",
+     "tense": "preterite",
+     "forms": {
+      "verb": "subir",
+      "tense": "preterite",
+      "title": "subir · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "subí"
+       ],
+       [
+        "tú",
+        "subiste"
+       ],
+       [
+        "él / ella / usted",
+        "subió"
+       ],
+       [
+        "nosotros / nosotras",
+        "subimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "subieron"
+       ]
+      ],
+      "note": "A regular -er / -ir verb: both share these endings."
+     },
+     "en": "Last year, I climbed the mountain with my uncle."
+    },
+    {
+     "s": "Mi tío y yo ___ muy temprano.",
+     "options": [
+      "salíamos",
+      "salimos",
+      "saldremos"
+     ],
+     "answer": "salimos",
+     "full": "Mi tío y yo salimos muy temprano.",
+     "audio": "../audio/juego/m09-subida-pret-2.mp3",
+     "tense": "preterite",
+     "forms": {
+      "verb": "salir",
+      "tense": "preterite",
+      "title": "salir · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "salí"
+       ],
+       [
+        "tú",
+        "saliste"
+       ],
+       [
+        "él / ella / usted",
+        "salió"
+       ],
+       [
+        "nosotros / nosotras",
+        "salimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "salieron"
+       ]
+      ],
+      "note": "A regular -er / -ir verb: both share these endings."
+     },
+     "en": "My uncle and I left very early."
+    },
+    {
+     "s": "Ese día, mi tío me ___ un cuaderno de viaje.",
+     "options": [
+      "daba",
+      "dará",
+      "dio"
+     ],
+     "answer": "dio",
+     "full": "Ese día, mi tío me dio un cuaderno de viaje.",
+     "audio": "../audio/juego/m09-subida-pret-3.mp3",
+     "tense": "preterite",
+     "forms": {
+      "verb": "dar",
+      "tense": "preterite",
+      "title": "dar · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "di"
+       ],
+       [
+        "tú",
+        "diste"
+       ],
+       [
+        "él / ella / usted",
+        "dio"
+       ],
+       [
+        "nosotros / nosotras",
+        "dimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "dieron"
+       ]
+      ],
+      "note": "Dar takes the -er / -ir endings, with no accents (Módulo 1)."
+     },
+     "en": "That day, my uncle gave me a travel notebook."
+    }
+   ]
+  },
+  {
+   "key": "imp",
+   "name": "Imperfecto",
+   "alt": "The scene · 4.400 m",
+   "tip": "The scene and “used to”: the imperfect, -aba and -ía, era.",
+   "items": [
+    {
+     "s": "Cuando ___ niña, miraba la montaña.",
+     "options": [
+      "era",
+      "fui",
+      "seré"
+     ],
+     "answer": "era",
+     "full": "Cuando era niña, miraba la montaña.",
+     "audio": "../audio/juego/m09-subida-imp-1.mp3",
+     "tense": "imperfect",
+     "forms": {
+      "verb": "ser",
+      "tense": "imperfect",
+      "title": "ser · in the past: the imperfect (imperfecto)",
+      "rows": [
+       [
+        "yo",
+        "era"
+       ],
+       [
+        "tú",
+        "eras"
+       ],
+       [
+        "él / ella / usted",
+        "era"
+       ],
+       [
+        "nosotros / nosotras",
+        "éramos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "eran"
+       ]
+      ],
+      "note": "One of the three irregular verbs of the imperfect: ser, ir, ver (Módulo 3)."
+     },
+     "en": "When I was a little girl, I used to look at the mountain."
+    },
+    {
+     "s": "Siempre, mi abuelo me ___ historias de exploradores.",
+     "options": [
+      "contará",
+      "contaba",
+      "contó"
+     ],
+     "answer": "contaba",
+     "full": "Siempre, mi abuelo me contaba historias de exploradores.",
+     "audio": "../audio/juego/m09-subida-imp-2.mp3",
+     "tense": "imperfect",
+     "forms": {
+      "verb": "contar",
+      "tense": "imperfect",
+      "title": "contar · in the past: the imperfect (imperfecto)",
+      "rows": [
+       [
+        "yo",
+        "cont<b>aba</b>"
+       ],
+       [
+        "tú",
+        "cont<b>abas</b>"
+       ],
+       [
+        "él / ella / usted",
+        "cont<b>aba</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "cont<b>ábamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "cont<b>aban</b>"
+       ]
+      ],
+      "note": "Regular -ar: -aba. Only nosotros has an accent: -ábamos (Módulo 3)."
+     },
+     "en": "My grandfather always used to tell me stories about explorers."
+    },
+    {
+     "s": "Hacía mucho frío y ___ niebla.",
+     "options": [
+      "hay",
+      "había",
+      "habrá"
+     ],
+     "answer": "había",
+     "full": "Hacía mucho frío y había niebla.",
+     "audio": "../audio/juego/m09-subida-imp-3.mp3",
+     "tense": "imperfect",
+     "forms": {
+      "verb": "haber (hay)",
+      "title": "hay · in every tense",
+      "rows": [
+       [
+        "present",
+        "hay"
+       ],
+       [
+        "imperfect",
+        "había"
+       ],
+       [
+        "future",
+        "habrá"
+       ],
+       [
+        "conditional",
+        "habría"
+       ]
+      ],
+      "note": "Hay has one form in each tense. For the scene of a story: había (Módulo 3)."
+     },
+     "en": "It was very cold and there was fog."
+    }
+   ]
+  },
+  {
+   "key": "mix",
+   "name": "Escena y evento",
+   "alt": "Scene and event · 5.000 m",
+   "tip": "The scene is imperfect; the event that happens is preterite.",
+   "items": [
+    {
+     "s": "Mientras ___, mi tío habló de las plantas.",
+     "options": [
+      "caminamos",
+      "caminábamos",
+      "caminaremos"
+     ],
+     "answer": "caminábamos",
+     "full": "Mientras caminábamos, mi tío habló de las plantas.",
+     "audio": "../audio/juego/m09-subida-mix-1.mp3",
+     "tense": "imperfect",
+     "forms": {
+      "verb": "caminar",
+      "tense": "imperfect",
+      "title": "caminar · in the past: the imperfect (imperfecto)",
+      "rows": [
+       [
+        "yo",
+        "camin<b>aba</b>"
+       ],
+       [
+        "tú",
+        "camin<b>abas</b>"
+       ],
+       [
+        "él / ella / usted",
+        "camin<b>aba</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "camin<b>ábamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "camin<b>aban</b>"
+       ]
+      ],
+      "note": "Regular -ar: -aba. Only nosotros has an accent: -ábamos (Módulo 3)."
+     },
+     "en": "While we were walking, my uncle talked about the plants."
+    },
+    {
+     "s": "Hacía frío cuando, de repente, ___ la cumbre.",
+     "options": [
+      "veíamos",
+      "veremos",
+      "vimos"
+     ],
+     "answer": "vimos",
+     "full": "Hacía frío cuando, de repente, vimos la cumbre.",
+     "audio": "../audio/juego/m09-subida-mix-2.mp3",
+     "tense": "preterite",
+     "forms": {
+      "verb": "ver",
+      "tense": "preterite",
+      "title": "ver · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "vi"
+       ],
+       [
+        "tú",
+        "viste"
+       ],
+       [
+        "él / ella / usted",
+        "vio"
+       ],
+       [
+        "nosotros / nosotras",
+        "vimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "vieron"
+       ]
+      ],
+      "note": "Regular endings, but no written accents: vi, vio (Módulo 4)."
+     },
+     "en": "It was cold when, suddenly, we saw the summit."
+    },
+    {
+     "s": "Humboldt y Bonpland no ___ a la cumbre: estaban enfermos.",
+     "options": [
+      "llegaron",
+      "llegaban",
+      "llegarán"
+     ],
+     "answer": "llegaron",
+     "full": "Humboldt y Bonpland no llegaron a la cumbre: estaban enfermos.",
+     "audio": "../audio/juego/m09-subida-mix-3.mp3",
+     "tense": "preterite",
+     "forms": {
+      "verb": "llegar",
+      "tense": "preterite",
+      "title": "llegar · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "lleg<b>u</b>é"
+       ],
+       [
+        "tú",
+        "llegaste"
+       ],
+       [
+        "él / ella / usted",
+        "llegó"
+       ],
+       [
+        "nosotros / nosotras",
+        "llegamos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "llegaron"
+       ]
+      ],
+      "note": "Only the yo form changes: g becomes gu."
+     },
+     "en": "Humboldt and Bonpland did not reach the summit: they were sick."
+    }
+   ]
+  },
+  {
+   "key": "fut",
+   "name": "Futuro",
+   "alt": "Plans · 5.500 m",
+   "tip": "Will: the whole infinitive + é, ás, á, emos, án.",
+   "items": [
+    {
+     "s": "El año que viene, ___ en la universidad.",
+     "options": [
+      "estudiaría",
+      "estudiaré",
+      "estudié"
+     ],
+     "answer": "estudiaré",
+     "full": "El año que viene, estudiaré en la universidad.",
+     "audio": "../audio/juego/m09-subida-fut-1.mp3",
+     "tense": "future",
+     "forms": {
+      "verb": "estudiar",
+      "tense": "future",
+      "title": "estudiar · in the future (futuro)",
+      "rows": [
+       [
+        "yo",
+        "estudiar<b>é</b>"
+       ],
+       [
+        "tú",
+        "estudiar<b>ás</b>"
+       ],
+       [
+        "él / ella / usted",
+        "estudiar<b>á</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "estudiar<b>emos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "estudiar<b>án</b>"
+       ]
+      ],
+      "note": "Regular: the whole infinitive + é, ás, á, emos, án. Every form but nosotros has an accent (Módulo 6)."
+     },
+     "en": "Next year, I will study at the university."
+    },
+    {
+     "s": "___ científica, como Humboldt.",
+     "options": [
+      "Seré",
+      "Sería",
+      "Fui"
+     ],
+     "answer": "Seré",
+     "full": "Seré científica, como Humboldt.",
+     "audio": "../audio/juego/m09-subida-fut-2.mp3",
+     "tense": "future",
+     "forms": {
+      "verb": "ser",
+      "tense": "future",
+      "title": "ser · in the future (futuro)",
+      "rows": [
+       [
+        "yo",
+        "ser<b>é</b>"
+       ],
+       [
+        "tú",
+        "ser<b>ás</b>"
+       ],
+       [
+        "él / ella / usted",
+        "ser<b>á</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "ser<b>emos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "ser<b>án</b>"
+       ]
+      ],
+      "note": "Regular: the whole infinitive + é, ás, á, emos, án. Every form but nosotros has an accent (Módulo 6)."
+     },
+     "en": "I will be a scientist, like Humboldt."
+    },
+    {
+     "s": "Algún día, ___ plantas nuevas.",
+     "options": [
+      "descubrí",
+      "descubriría",
+      "descubriré"
+     ],
+     "answer": "descubriré",
+     "full": "Algún día, descubriré plantas nuevas.",
+     "audio": "../audio/juego/m09-subida-fut-3.mp3",
+     "tense": "future",
+     "forms": {
+      "verb": "descubrir",
+      "tense": "future",
+      "title": "descubrir · in the future (futuro)",
+      "rows": [
+       [
+        "yo",
+        "descubrir<b>é</b>"
+       ],
+       [
+        "tú",
+        "descubrir<b>ás</b>"
+       ],
+       [
+        "él / ella / usted",
+        "descubrir<b>á</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "descubrir<b>emos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "descubrir<b>án</b>"
+       ]
+      ],
+      "note": "Regular: the whole infinitive + é, ás, á, emos, án. Every form but nosotros has an accent (Módulo 6)."
+     },
+     "en": "Some day, I will discover new plants."
+    }
+   ]
+  },
+  {
+   "key": "cond",
+   "name": "Condicional",
+   "alt": "Wishes · 6.000 m",
+   "tip": "Would: the infinitive (or the irregular stem) + ía.",
+   "items": [
+    {
+     "s": "Algún día, me ___ llegar a la cumbre.",
+     "options": [
+      "gustaría",
+      "gustará",
+      "gustó"
+     ],
+     "answer": "gustaría",
+     "full": "Algún día, me gustaría llegar a la cumbre.",
+     "audio": "../audio/juego/m09-subida-cond-1.mp3",
+     "tense": "conditional",
+     "forms": {
+      "verb": "gustar",
+      "title": "gustar · would (condicional)",
+      "rows": [
+       [
+        "me",
+        "me gustaría"
+       ],
+       [
+        "te",
+        "te gustaría"
+       ],
+       [
+        "le",
+        "le gustaría"
+       ],
+       [
+        "nos",
+        "nos gustaría"
+       ],
+       [
+        "les",
+        "les gustaría"
+       ]
+      ],
+      "note": "Me gustaría = I would like. Like me gusta, the person goes in front (Módulo 7)."
+     },
+     "en": "Some day, I would like to reach the summit."
+    },
+    {
+     "s": "¿Y tú? En tu lugar, yo ___ también.",
+     "options": [
+      "subiré",
+      "subiría",
+      "subí"
+     ],
+     "answer": "subiría",
+     "full": "¿Y tú? En tu lugar, yo subiría también.",
+     "audio": "../audio/juego/m09-subida-cond-2.mp3",
+     "tense": "conditional",
+     "forms": {
+      "verb": "subir",
+      "tense": "conditional",
+      "title": "subir · would (condicional)",
+      "rows": [
+       [
+        "yo",
+        "subir<b>ía</b>"
+       ],
+       [
+        "tú",
+        "subir<b>ías</b>"
+       ],
+       [
+        "él / ella / usted",
+        "subir<b>ía</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "subir<b>íamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "subir<b>ían</b>"
+       ]
+      ],
+      "note": "Regular: the whole infinitive + ía, ías, ía, íamos, ían, with an accent on every í (Módulo 7)."
+     },
+     "en": "And you? In your place, I would climb too."
+    },
+    {
+     "s": "¿Qué ___ tú en la cumbre?",
+     "options": [
+      "harás",
+      "hacerías",
+      "harías"
+     ],
+     "answer": "harías",
+     "full": "¿Qué harías tú en la cumbre?",
+     "audio": "../audio/juego/m09-subida-cond-3.mp3",
+     "tense": "conditional",
+     "forms": {
+      "verb": "hacer",
+      "tense": "conditional",
+      "title": "hacer · would (condicional)",
+      "rows": [
+       [
+        "yo",
+        "<b>har</b>ía"
+       ],
+       [
+        "tú",
+        "<b>har</b>ías"
+       ],
+       [
+        "él / ella / usted",
+        "<b>har</b>ía"
+       ],
+       [
+        "nosotros / nosotras",
+        "<b>har</b>íamos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "<b>har</b>ían"
+       ]
+      ],
+      "note": "Irregular stem har-, with the regular endings. The future and the conditional share it (Módulos 6 and 7)."
+     },
+     "en": "What would you do at the summit?"
+    }
+   ]
+  }
+ ],
+ "ui": {
+  "start": "Start the climb",
+  "again": "Climb again",
+  "forms": "📖 See all the {tense} forms of",
+  "right": "¡Muy bien!",
+  "wrong": "Not quite. Try again.",
+  "hint": "Martina's hint:",
+  "bandDone": "Band complete! On to the next one.",
+  "done": "You reached the summit of Chimborazo, through every tense of the year!"
+ }
+}

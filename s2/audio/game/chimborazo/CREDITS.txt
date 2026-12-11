@@ -1,0 +1,4 @@
+La subida al Chimborazo (Sp2 S2 9.03), 3D version, 2026-12-11
+- musica.mp3: original Andean instrumentals generated with ElevenLabs Music (eleven_music_v2_5) for this course: four takes (two quena/zampona/charango climbing pieces, a bright huayno, a slow yarav) crossfaded into one ~6.8 min track. AI-generated.
+- viento.mp3: high-mountain wind ambience generated with ElevenLabs Sound Effects for this course. AI-generated.
+Music (2026-12-11, later): 7 ElevenLabs takes crossfaded (~12.6 min): climb piece, huayno, climb piece 2, yaraví, sanjuanito (harp/bandolín), sikuris zampoña ambient, albazo/pasacalle. No vocals.

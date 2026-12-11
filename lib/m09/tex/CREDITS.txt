@@ -1,0 +1,6 @@
+Textures for chimborazo3d.js (Sp2 S2 9.03), all CC0 from Poly Haven (polyhaven.com):
+- snow_02 (diffuse + normal, 1k) - CC0
+- aerial_rocks_02 (diffuse + normal, 1k) - CC0
+- grass_diff_1k / grass_nor_gl_1k = Poly Haven 'Aerial Grass Rock' (CC0), copied from lib/m06/tex
+Terrain: ../chimborazo-dem.bin = elevation of Chimborazo from the Mapzen/AWS Terrain Tiles (terrarium, zoom 12), source SRTM (NASA/USGS, public domain). Cropped 401 x 401 cells (38.2 m) around the summit; little-endian uint16 metres.
+- flag-ecuador.png: flag of Ecuador, from Wikimedia Commons File:Flag_of_Ecuador.svg (public domain). Rasterized and set to the official 2:1 proportions (bands 2:1:1, coat of arms centred).
