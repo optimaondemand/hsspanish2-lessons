@@ -40,6 +40,10 @@
     '@keyframes mzz{0%{opacity:0;transform:translate(0,6px)}30%{opacity:1}100%{opacity:0;transform:translate(10px,-14px)}}' +
     '#martina.hop{animation:mhop .5s ease}@keyframes mhop{40%{margin-bottom:22px}}' +
     '#martina.party img{animation:mparty .45s ease-in-out infinite alternate}' +
+    '#martina .help{position:absolute;left:62%;top:-34px;white-space:nowrap;background:#fff8e1;border:2px solid #c9a227;border-radius:14px;padding:3px 10px;font:700 16px "Segoe UI",Arial,sans-serif;color:#7a5a00;box-shadow:0 2px 6px rgba(0,0,0,.15)}' +
+    '#martina.helping img{transform-origin:50% 100%;animation:mhelp .5s ease-in-out infinite alternate}@keyframes mhelp{from{transform:translateY(0)}to{transform:translateY(-12px)}}' +
+    '#martina.big img{transform-origin:50% 100%;animation:mpartybig .45s ease-in-out infinite alternate}' +
+    '@keyframes mpartybig{from{transform:scale(1.55) rotate(-7deg) translateY(0)}to{transform:scale(1.55) rotate(7deg) translateY(-10px)}}' +
     '@keyframes mparty{from{transform:rotate(-7deg) translateY(0)}to{transform:rotate(7deg) translateY(-10px)}}' +
     '.mheart{position:fixed;z-index:9002;pointer-events:none;color:#e0457b;animation:mheart 1.6s ease-out forwards}' +
     '@keyframes mheart{0%{opacity:0;transform:translate(0,0) scale(.6)}15%{opacity:1}100%{opacity:0;transform:translate(var(--dx),-90px) scale(1.15)}}' +
@@ -149,17 +153,39 @@
     later(idle, 1500);
   });
 
-  function celebrate() {                      // a success in a game or lesson: she dances in this module's outfit
+  function glide() { box.style.transition = 'transform .6s ease-out'; setTimeout(function () { box.style.transition = ''; }, 650); }
+  function celebrate(near) {                  // a success in a game or lesson: she dances in this module's outfit
     if (!on) return; clear();
     if (x < 20 || x > W() - 200) x = Math.max(20, Math.min(W() - 200, W() * 0.5));
-    y = 0; face = 1; show(cache[SP.party] && cache[SP.party].naturalWidth ? SP.party : SP.joy); place();
+    y = 0;
+    // near = the game that was just won (David 2026-12-10: Martina joins the piñata celebration): she comes up beside it,
+    // bigger, so the student sees her dance right there; afterwards she drops back to the bottom of the window.
+    var r = near && near.getBoundingClientRect ? near.getBoundingClientRect() : null;
+    if (r && r.bottom > 80 && r.top < window.innerHeight) {
+      x = Math.max(20, Math.min(W() - 200, r.right - 150));
+      y = Math.max(0, Math.min(window.innerHeight - 260, window.innerHeight - r.bottom - 6));
+      if (!still) { box.classList.add('big'); glide(); }
+    } face = 1; show(cache[SP.party] && cache[SP.party].naturalWidth ? SP.party : SP.joy); place();
     play(SP.party.replace('martina-', ''));
     if (!still) box.classList.add('party');
-    later(function () { box.classList.remove('party'); show(SP.joy); later(idle, 1500); }, 3600);
+    later(function () { if (box.classList.contains('big')) glide(); box.classList.remove('party', 'big'); y = 0; place(); show(SP.joy); later(idle, 1500); }, r ? 4600 : 3600);
   }
-  window.Martina = { celebrate: celebrate, setModule: function (m) { SP.party = 'martina-fiesta-' + m; pre(SP.party); } };
+  // David 2026-12-11: Martina as a helper — she jumps up beside a word the student is still missing and points at it.
+  function help(el, text) {
+    if (!on || !el || !el.getBoundingClientRect) return; var r = el.getBoundingClientRect();
+    if (r.bottom < 40 || r.top > window.innerHeight - 20) return;   // only when the word is on screen (never scroll the page)
+    clear(); face = 1;
+    x = Math.max(20, Math.min(W() - 200, r.left - 175));
+    y = Math.max(0, Math.min(window.innerHeight - 260, window.innerHeight - r.bottom - 4));
+    show(SP.joy); if (!still) glide(); place();
+    var b = box.querySelector('.help'); if (!b) { b = document.createElement('div'); b.className = 'help'; box.appendChild(b); }
+    b.textContent = text || '¡Aquí! \u2192'; b.style.display = '';
+    if (!still) box.classList.add('helping');
+    later(function () { glide(); box.classList.remove('helping'); b.style.display = 'none'; y = 0; place(); later(idle, 1500); }, 5200);
+  }
+  window.Martina = { help: help, celebrate: celebrate, setModule: function (m) { SP.party = 'martina-fiesta-' + m; pre(SP.party); } };
   document.addEventListener('martina:celebrate', celebrate);
-  window.addEventListener('mw-game', celebrate);      // games report their finish to All Your Work with this event
+  window.addEventListener('mw-game', function (e) { if (!(e && e.detail && e.detail.done === false)) celebrate(e && e.detail && e.detail.near); });   // a win only, never a time-out (2026-12-10)      // games report their finish to All Your Work with this event
 
   function label() { btn.textContent = on ? '🐾 Martina: on' : '🐾 Martina: off'; btn.title = on ? 'Hide Martina' : 'Bring Martina back'; }
   function slabel() { sbtn.textContent = sound ? '🔈 Sound: on' : '🔇 Sound: off'; sbtn.style.display = on ? '' : 'none'; }

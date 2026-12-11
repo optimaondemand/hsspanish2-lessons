@@ -21,8 +21,9 @@
 .mq-page{position:relative;background:#fffdf7;border:1px solid var(--rule);outline:1px solid var(--gold-lt);outline-offset:-7px;border-radius:2px;padding:30px 30px 26px;box-shadow:0 6px 16px rgba(60,40,10,.12)}\
 .mq-p{font-family:"Cormorant Garamond",Garamond,Georgia,serif;font-size:26px;line-height:2.6;margin:0 0 6px;position:relative;z-index:1}\
 .mq-w{cursor:pointer;border-radius:999px;padding:1px 4px;margin:0 -2px;border:2px solid transparent;position:relative;transition:background .15s,border-color .3s}\
-.mq-w.apos{margin-right:-7px}.mq-w:hover{background:#f7ecd2}.mq-w:focus-visible{outline:3px solid #2b4c8c;outline-offset:2px}\
+.mq-w.apos{margin-right:-7px}.mq-w.pun{padding:1px 0;margin:0;cursor:default}.mq-menu{position:absolute;z-index:8;min-width:190px;background:#fff;border:2px solid #2b4c8c;border-radius:10px;box-shadow:0 8px 22px rgba(0,0,0,.22);padding:8px;font-family:"Segoe UI",Arial,sans-serif}.mq-menu h5{margin:0 0 6px;font-size:13px;font-weight:700;color:#2b4c8c;letter-spacing:.02em}.mq-menu button{display:block;width:100%;text-align:left;font:600 16px "Segoe UI",Arial,sans-serif;background:#f4f7fc;border:1px solid #c9d5ea;border-radius:7px;padding:7px 12px;margin:4px 0;cursor:pointer;color:#1d2f52}.mq-menu.two{min-width:310px}.mq-menu.two .mq-opts{display:grid;grid-template-columns:1fr 1fr;column-gap:6px}.mq-menu button:hover,.mq-menu button:focus-visible{background:#dfe8f7;outline:none}.mq-menumode .mq-w[data-lab]::before{font-size:15px;bottom:-1.55em;background:#eef3fb;border-radius:6px;padding:0 6px;line-height:1.35}.mq-p.mq-bank{display:none}.mq-w.prepun{margin-right:-6px}.mq-w.postpun{margin-left:-6px}.mq-w:hover{background:#f7ecd2}.mq-w:focus-visible{outline:3px solid #2b4c8c;outline-offset:2px}\
 .mq-w.sel{border-color:var(--gold);background:#fff4d6;animation:mqpulse 1s ease-in-out infinite}@keyframes mqpulse{50%{box-shadow:0 0 0 4px rgba(184,137,46,.25)}}\
+.mq-w.mq-tolink:not(.lk){background:#ffe9a8;color:#7a3e00;font-weight:700;box-shadow:0 0 0 2px #e0b840}\
 .mq-w.c-m{border-color:#2b4c8c}.mq-w.c-f{border-color:#8c2f39}.mq-w.c-gold{border-color:#b8892e}\
 .mq-w.u-m,.mq-w.u-f,.mq-w.u-gold{border-radius:0;border-color:transparent}.mq-w.u-m{border-bottom:3px solid #2b4c8c}.mq-w.u-f{border-bottom:3px solid #8c2f39}.mq-w.u-gold{border-bottom:3px solid #b8892e}\
 .mq-w.lk{border-color:#2b4c8c}.mq-w.tgt{border-radius:0;border-bottom:3px solid #8c2f39}\
@@ -30,8 +31,10 @@
 .mq-wiping .mq-w{border-color:transparent!important}.mq-wiping .mq-w::before{opacity:0;transition:opacity .8s}\
 .mq-w.bad{animation:mqshake .4s}@keyframes mqshake{20%,60%{transform:translateX(-4px)}40%,80%{transform:translateX(4px)}}\
 .mq-svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:2;overflow:visible}.mq-arrow{fill:none;stroke-width:2.4;stroke-linecap:round}\
-.mq-bar{margin-top:12px;min-height:54px;background:var(--cream);border:1px solid var(--rule);border-left:4px solid var(--gold);border-radius:3px;padding:10px 14px;font-size:16px;line-height:1.5}\
-.mq-bar.no{border-left-color:#8c2f39}.mq-bar.ok{border-left-color:var(--ok)}\
+.mq-bar{margin-top:12px;min-height:54px;background:#fffaf0;border:2px solid var(--rule);border-left:6px solid var(--gold);border-radius:6px;padding:12px 16px;font-size:18px;line-height:1.5;position:sticky;bottom:10px;z-index:9600;box-shadow:0 6px 18px rgba(59,42,26,.22)}\
+.mq-w.okflash{animation:mqok .9s ease-out}@keyframes mqok{0%{background:#cdebd6;box-shadow:0 0 0 6px rgba(42,157,92,.35)}100%{background:transparent;box-shadow:none}}\
+.mq-w.bad{background:#f8d9d9}\
+.mq-bar.no{border-left-color:#8c2f39;background:#fdf1f1}.mq-bar.ok{border-left-color:var(--ok);background:#effaf2}\
 .mq-meter{display:flex;gap:4px;margin:10px 0 0}.mq-meter i{flex:1;height:6px;border-radius:3px;background:#e8e1d2}.mq-meter i.on{background:var(--gold)}\
 .mq-key{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13.5px;color:var(--muted);margin-top:8px}.mq-key i{display:inline-block;width:22px;height:3px;vertical-align:middle;margin-right:5px;border-radius:2px}\
 .mq-done{margin-top:12px;text-align:center}.mq-done h4{font-family:"Cormorant Garamond",Georgia,serif;font-size:28px;font-weight:600;margin:0}\
@@ -49,9 +52,12 @@
     this.words = []; this.ids = {};
     cfg.paras.forEach(function (para) {
       var p = el('p', 'mq-p'); p.lang = cfg.lang || 'fr';
-      para.forEach(function (tk) {
-        if (typeof tk === 'string') { p.appendChild(document.createTextNode(tk)); return; }
-        var w = el('span', 'mq-w' + (/[’']$/.test(tk.t) ? ' apos' : '')); w.textContent = tk.t; w.tabIndex = 0; w.setAttribute('role', 'button'); w._tk = tk; self.words.push(w);
+      var txt = function (t) { return t == null ? '' : (typeof t === 'string' ? t : t.t || ''); };
+      para.forEach(function (tk, i) {
+        if (typeof tk === 'string') {
+          if (/^\s+$/.test(tk) && (/^[.,;:!?\u00bb)\u2026]/.test(txt(para[i + 1])) || /[\u00bf\u00a1\u00ab(]$/.test(txt(para[i - 1])))) return;
+          p.appendChild(document.createTextNode(tk)); return; }
+        var w = el('span', 'mq-w' + (/[’']$/.test(tk.t) ? ' apos' : '') + (/^[.,;:!?\u00bf\u00a1\u00ab\u00bb()\u2026\u2014-]+$/.test(tk.t) ? ' pun' : '') + (typeof para[i + 1] === 'string' && /^[.,;:!?\u00bb)\u2026]/.test(para[i + 1]) ? ' prepun' : '') + (typeof para[i - 1] === 'string' && /[\u00bf\u00a1\u00ab(]$/.test(para[i - 1]) ? ' postpun' : '')); w.textContent = tk.t; w.tabIndex = 0; w.setAttribute('role', 'button'); w._tk = tk; self.words.push(w);
         if (tk.id) self.ids[tk.id] = w;
         w.addEventListener('click', function () { self.tap(w); });
         w.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); self.tap(w); } });
@@ -60,6 +66,12 @@
       self.page.appendChild(p);
     });
     this.svg = sv('svg', { 'class': 'mq-svg', 'aria-hidden': 'true' }, this.page);
+    if (cfg.steps.some(function (st) { return st.menu; })) {   // David 2026-12-09: choose the person from a menu at the words, no long arrows
+      this.page.classList.add('mq-menumode');
+      [].slice.call(this.page.querySelectorAll('.mq-p')).forEach(function (pp) { var ws = [].slice.call(pp.querySelectorAll('.mq-w')); if (ws.length && ws.every(function (w) { return w._tk.id && !w._tk.keys; })) pp.classList.add('mq-bank'); });
+      document.addEventListener('click', function (e) { if (self.menu && !self.menu.contains(e.target) && e.target !== self.sel) self.closeMenu(); });
+      document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && self.menu) { self.closeMenu(); if (self.sel) { self.sel.classList.remove('sel'); self.sel = null; } } });
+    }
     var mk = sv('marker', { id: 'mqHead' + cfg.id, viewBox: '0 0 10 10', refX: 8, refY: 5, markerWidth: 7, markerHeight: 7, orient: 'auto-start-reverse' }, sv('defs', {}, this.svg));
     sv('path', { d: 'M0,0 L10,5 L0,10 z', fill: COL.m }, mk);
     this.bar = el('div', 'mq-bar'); root.appendChild(this.bar);
@@ -76,7 +88,10 @@
   Marque.prototype.step = function () { return this.cfg.steps[this.k]; };
   Marque.prototype.targets = function () { var st = this.step(); return this.words.filter(function (w) { return has(w._tk, st.key); }); };
   Marque.prototype.say = function (h, c) { this.bar.className = 'mq-bar' + (c ? ' ' + c : ''); this.bar.innerHTML = h; };
-  Marque.prototype.start = function () { this.found = []; this.links = []; this.sel = null; this.say(this.step().intro); this.update(); };
+  Marque.prototype.start = function () {
+    // David 2026-12-11: in a link step the words to work with change colour, so they are easy to spot in a long text
+    var stp = this.step(), me = this; this.words.forEach(function (w) { w.classList.remove('mq-tolink'); });
+    if (stp && stp.kind === 'link') this.targets().forEach(function (w) { if (!w.linked) w.classList.add('mq-tolink'); }); this.found = []; this.links = []; this.sel = null; this.say(this.step().intro); this.update(); };
   Marque.prototype.update = function () {
     var self = this, k = this.k;
     this.stepsEl.innerHTML = this.cfg.steps.map(function (st, i) {
@@ -85,6 +100,16 @@
     }).join('');
     var n = this.k < this.cfg.steps.length ? this.targets().length : 0, d = this.step() && this.step().kind === 'link' ? this.links.length : this.found.length, h = '';
     for (var i = 0; i < n; i++) h += '<i class="' + (i < d ? 'on' : '') + '"></i>'; this.meter.innerHTML = h;
+  };
+  Marque.prototype.nudge = function () {   // David 2026-12-11: Martina helps when just one or two verbs are still missing
+    var self = this; clearTimeout(this.nudgeT);
+    var st = this.step(); if (!st || st.kind === 'link' || !window.Martina || !window.Martina.help) return;
+    var left = this.targets().filter(function (w) { return self.found.indexOf(w) < 0; });
+    if (!left.length || left.length > 2) return;
+    this.nudgeT = setTimeout(function () {
+      var l2 = self.targets().filter(function (w) { return self.found.indexOf(w) < 0; }); if (!l2.length || l2.length > 2 || self.step() !== st) return;
+      window.Martina.help(l2[0]); self.say('&#128049; Martina spotted ' + (l2.length === 1 ? 'the last one' : 'one of the last two') + '. Look where she is pointing!');
+    }, 25000);
   };
   Marque.prototype.giveHint = function () {
     // Spanish 2 S2 change (2026-12-08): hints work in "link" steps too (first press = the clue, second = the verb and
@@ -100,44 +125,66 @@
     if (this.hintLevel === 1 && c) { this.say('&#128161; ' + c + ' <em>Still stuck? Press the hint button again.</em>'); return; }
     var pulse = [w]; if (link) (w._tk.to || []).forEach(function (id) { if (self.ids[id]) pulse.push(self.ids[id]); });
     pulse.forEach(function (x) { x.classList.remove('peek'); void x.offsetWidth; x.classList.add('peek'); });
+    if (!link && left.length <= 2 && window.Martina && window.Martina.help) window.Martina.help(w);
     setTimeout(function () { pulse.forEach(function (x) { x.classList.remove('peek'); }); }, 4200);
     this.say(link ? '&#128161; Look at the two words that are pulsing: tap the first, then the second.' : '&#128161; Look at the word that is pulsing on the page, then tap it.');
   };
   Marque.prototype.hint = function (tk, st) { var h = tk.hint; return (h && typeof h === 'object' ? h[st.key] : h) || st.wrong || 'Not that one.'; };
-  Marque.prototype.bad = function (w, msg) { this.wrong++; w.classList.remove('bad'); void w.offsetWidth; w.classList.add('bad'); this.say(msg, 'no'); };
+  Marque.prototype.flash = function (w) { w.classList.remove('okflash'); void w.offsetWidth; w.classList.add('okflash'); setTimeout(function () { w.classList.remove('okflash'); }, 1000); };
+  Marque.prototype.bad = function (w, msg) { this.wrong++; w.classList.remove('bad'); void w.offsetWidth; w.classList.add('bad'); setTimeout(function () { w.classList.remove('bad'); }, 900); this.say(msg, 'no'); };
   Marque.prototype.tap = function (w) {
     var st = this.step(), tk = w._tk; if (!st) return;
     if (st.kind === 'find') {
       if (has(tk, st.key)) {
         if (this.found.indexOf(w) >= 0) { this.say('<em>' + tk.t + '</em> is already marked. Find the next one.'); return; }
         w.classList.remove('peek'); if (w === this.hintOn) { this.hintOn = null; this.hintLevel = 0; }
-        w.classList.add((st.mark === 'underline' ? 'u-' : 'c-') + (st.colour || 'm')); this.found.push(w);
+        w.classList.add((st.mark === 'underline' ? 'u-' : 'c-') + (st.colour || 'm')); this.flash(w); this.found.push(w);
         var left = this.targets().length - this.found.length;
         this.say((this.cfg.yes || '<strong>Oui&nbsp;!</strong>') + ' ' + (tk.why || '') + ' ' + (left ? left + ' to go.' : ''), 'ok'); this.update();
-        if (!left) this.next(); return;
+        if (!left) { clearTimeout(this.nudgeT); this.next(); } else this.nudge(); return;
       }
-      this.bad(w, this.hint(tk, st)); return;
+      this.nudge(); this.bad(w, this.hint(tk, st)); return;
     }
     // link step: a key token first, then one of its targets
     if (this.sel) {
       var a = this.sel;
-      if (w === a) { a.classList.remove('sel'); this.sel = null; this.say(st.intro); return; }
-      if (has(tk, st.key) && !w.linked) { a.classList.remove('sel'); this.sel = null; return this.tap(w); }
+      if (w === a) { a.classList.remove('sel'); this.sel = null; this.closeMenu(); this.say(st.intro); return; }
+      if (has(tk, st.key) && !w.linked) { a.classList.remove('sel'); this.sel = null; this.closeMenu(); return this.tap(w); }
       if (tk.id && (a._tk.to || []).indexOf(tk.id) >= 0) {
-        a.classList.remove('sel'); this.sel = null; a.classList.add('lk'); a.linked = true; if (a === this.hintOn) { this.hintOn = null; this.hintLevel = 0; } a.classList.remove('peek'); w.classList.remove('peek'); w.classList.add('tgt');
+        a.classList.remove('sel'); this.sel = null; a.classList.add('lk'); a.linked = true; if (a === this.hintOn) { this.hintOn = null; this.hintLevel = 0; } a.classList.remove('peek'); w.classList.remove('peek'); w.classList.add('tgt'); this.flash(a); this.flash(w);
         if (a._tk.label) a.setAttribute('data-lab', a._tk.label);
-        this.links.push({ a: a, n: w }); this.draw(); this.update();
+        this.closeMenu(); this.links.push({ a: a, n: w }); if (!st.menu) this.draw(); this.update();
         var left = this.targets().length - this.links.length;
         this.say((this.cfg.yes || '<strong>Oui&nbsp;!</strong>') + ' <em>' + a._tk.t + '</em> &rarr; <em>' + tk.t + '</em>' + (a._tk.label ? ' (' + a._tk.label + ')' : '') + '. ' + (left ? left + ' to go.' : ''), 'ok');
         if (!left) this.next(); return;
       }
+      if (st.menu) { var aa = a; this.bad(aa, st.wrong || 'Not that one.'); this.openMenu(aa, st); return; }
       this.bad(w, st.wrong || 'Not that one. Read the sentence again: which word goes with <em>' + a._tk.t + '</em>?'); return;
     }
     if (has(tk, st.key)) {
       if (w.linked) { this.say('<em>' + tk.t + '</em> is already linked. Pick another one.'); return; }
-      w.classList.add('sel'); this.sel = w; this.say('<em>' + tk.t + '</em> is circled. ' + (st.then || 'Now tap the word it goes with.')); return;
+      w.classList.add('sel'); this.sel = w; this.say('<em>' + tk.t + '</em> is circled. ' + (st.then || 'Now tap the word it goes with.'));
+      if (st.menu) this.openMenu(w, st); return;
     }
     this.bad(w, this.hint(tk, st));
+  };
+  Marque.prototype.closeMenu = function () { if (this.menu) { this.menu.remove(); this.menu = null; } };
+  Marque.prototype.openMenu = function (w, st) {
+    var self = this; this.closeMenu();
+    var m = el('div', 'mq-menu'); m.setAttribute('role', 'menu');
+    m.appendChild(el('h5', '', st.menuTitle || st.label || 'Choose'));
+    var seen = {}, opts = [];
+    this.words.forEach(function (t) { var id = t._tk.id; if (!id || seen[id]) return; seen[id] = 1; opts.push(t); });
+    if (opts.length > 6) { opts.sort(function (x, y) { return x.textContent.localeCompare(y.textContent, 'es'); }); m.classList.add('two'); }
+    var grid = el('div', 'mq-opts'); m.appendChild(grid);
+    opts.forEach(function (t) {
+      var b = el('button', ''); b.type = 'button'; b.textContent = t.textContent; b.setAttribute('role', 'menuitem');
+      b.addEventListener('click', function (e) { e.stopPropagation(); if (self.sel) self.tap(t); });
+      grid.appendChild(b);
+    });
+    var pb = this.page.getBoundingClientRect(), r = w.getBoundingClientRect();
+    m.style.left = Math.max(4, Math.min(r.left - pb.left, pb.width - (opts.length > 6 ? 330 : 210))) + 'px'; m.style.top = (r.bottom - pb.top + 8) + 'px';
+    this.page.appendChild(m); this.menu = m; var f = m.querySelector('button'); if (f) f.focus({ preventScroll: true });
   };
   Marque.prototype.next = function () {
     var self = this; this.k++; if (this.k < this.cfg.steps.length) this.found = []; this.update();
@@ -161,6 +208,7 @@
   Marque.prototype.draw = function () {
     var svg = this.svg, box = this.page.getBoundingClientRect(), id = this.cfg.id;
     [].slice.call(svg.querySelectorAll('.mq-arrow')).forEach(function (p) { p.remove(); });
+    if (this.page.classList.contains('mq-menumode')) return;   // menu hunts never draw arrows (fix 2026-12-11: a resize drew lines to the hidden word list)
     this.links.forEach(function (L) {
       var ra = L.a.getBoundingClientRect(), rn = L.n.getBoundingClientRect();
       var x1 = ra.left + ra.width / 2 - box.left, y1 = ra.top - box.top + 2, x2 = rn.left + rn.width / 2 - box.left, y2 = rn.top - box.top + 2;
