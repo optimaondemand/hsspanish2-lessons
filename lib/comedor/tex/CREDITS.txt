@@ -1,0 +1,2 @@
+2026-12-11 (9.07 museum, higher quality): Poly Haven (CC0) plank_flooring_02 and beige_wall_001, 2k diffuse + normal (GL) + roughness,
+https://polyhaven.com/a/plank_flooring_02 and https://polyhaven.com/a/beige_wall_001 (CC0, no attribution required). Re-saved as JPEG (quality 80 to 84).

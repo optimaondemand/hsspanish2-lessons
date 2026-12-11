@@ -1,0 +1,2284 @@
+{
+ "id": "es2m09-cuaderno",
+ "title": "El cuaderno completo",
+ "pages": [
+  {
+   "mod": 1,
+   "title": "Módulo 1 · Recuerdos",
+   "img": "../m09/img/cuaderno/m01.jpg",
+   "grammar": "fui, hice, di · leyó · pidió"
+  },
+  {
+   "mod": 2,
+   "title": "Módulo 2 · Cuentos y noticias",
+   "img": "../m09/img/cuaderno/m02.jpg",
+   "grammar": "dije, traje · quise, vine · tuve, pude, supe"
+  },
+  {
+   "mod": 3,
+   "title": "Módulo 3 · Cuando era niño",
+   "img": "../m09/img/cuaderno/m03.jpg",
+   "grammar": "the imperfect: jugaba, vivía, era, iba"
+  },
+  {
+   "mod": 4,
+   "title": "Módulo 4 · Aquel día",
+   "img": "../m09/img/cuaderno/m04.jpg",
+   "grammar": "scene and event: caminábamos cuando…"
+  },
+  {
+   "mod": 5,
+   "title": "Módulo 5 · Narrar una historia",
+   "img": "../m09/img/cuaderno/m05.jpg",
+   "grammar": "había una vez, de pronto, al final"
+  },
+  {
+   "mod": 6,
+   "title": "Módulo 6 · El futuro que viene",
+   "img": "../m09/img/cuaderno/m06.jpg",
+   "grammar": "the future: tendré, saldremos"
+  },
+  {
+   "mod": 7,
+   "title": "Módulo 7 · Lo que haría yo",
+   "img": "../m09/img/cuaderno/m07.jpg",
+   "grammar": "the conditional: me gustaría, en tu lugar"
+  },
+  {
+   "mod": 8,
+   "title": "Módulo 8 · Consejos y favores",
+   "img": "../m09/img/cuaderno/m08.jpg",
+   "grammar": "te lo presto, se las doy · ven, dime"
+  }
+ ],
+ "cards": [
+  {
+   "id": "c1",
+   "mod": 1,
+   "text": "Mi abuela [leyó] la carta de su hermano.",
+   "ok": true,
+   "hint": "leyó: an i → y verb.",
+   "forms": {
+    "verb": "leer",
+    "tense": "preterite",
+    "title": "leer · in the past (pretérito)",
+    "rows": [
+     [
+      "yo",
+      "leí"
+     ],
+     [
+      "tú",
+      "leíste"
+     ],
+     [
+      "él / ella / usted",
+      "le<b>y</b>ó"
+     ],
+     [
+      "nosotros / nosotras",
+      "leímos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "le<b>y</b>eron"
+     ]
+    ],
+    "note": "Only él and ellos change (Módulo 1)."
+   }
+  },
+  {
+   "id": "c2",
+   "mod": 1,
+   "text": "Ayer yo [hací] un dibujo del paisaje.",
+   "ok": false,
+   "hint": "Hacer in the past: hice, with a new stem.",
+   "fix": [
+    "hice",
+    "hizo",
+    "hacía"
+   ],
+   "right": "hice",
+   "forms": {
+    "verb": "hacer",
+    "tense": "preterite",
+    "title": "hacer · in the past (pretérito)",
+    "rows": [
+     [
+      "yo",
+      "hice"
+     ],
+     [
+      "tú",
+      "hiciste"
+     ],
+     [
+      "él / ella / usted",
+      "hi<b>z</b>o"
+     ],
+     [
+      "nosotros / nosotras",
+      "hicimos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "hicieron"
+     ]
+    ],
+    "note": "New stem hic- and no accents; in hizo, c becomes z (Módulo 1)."
+   }
+  },
+  {
+   "id": "c3",
+   "mod": 2,
+   "text": "El periodista [dijo] la verdad.",
+   "ok": true,
+   "hint": "dijo: the j-group.",
+   "forms": {
+    "verb": "decir",
+    "tense": "preterite",
+    "title": "decir · in the past (pretérito)",
+    "rows": [
+     [
+      "yo",
+      "di<b>j</b>e"
+     ],
+     [
+      "tú",
+      "di<b>j</b>iste"
+     ],
+     [
+      "él / ella / usted",
+      "di<b>j</b>o"
+     ],
+     [
+      "nosotros / nosotras",
+      "di<b>j</b>imos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "di<b>j</b>eron"
+     ]
+    ],
+    "note": "The j-group: stem dij-, no accents, and -eron (not -ieron) for ellos (Módulo 2)."
+   }
+  },
+  {
+   "id": "c4",
+   "mod": 2,
+   "text": "Los vecinos [trajieron] el barco al puerto.",
+   "ok": false,
+   "hint": "After j, the ellos ending is -eron.",
+   "fix": [
+    "trajeron",
+    "traían",
+    "traen"
+   ],
+   "right": "trajeron",
+   "forms": {
+    "verb": "traer",
+    "tense": "preterite",
+    "title": "traer · in the past (pretérito)",
+    "rows": [
+     [
+      "yo",
+      "tra<b>j</b>e"
+     ],
+     [
+      "tú",
+      "tra<b>j</b>iste"
+     ],
+     [
+      "él / ella / usted",
+      "tra<b>j</b>o"
+     ],
+     [
+      "nosotros / nosotras",
+      "tra<b>j</b>imos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "tra<b>j</b>eron"
+     ]
+    ],
+    "note": "The j-group: stem traj-, no accents, and -eron for ellos (Módulo 2)."
+   }
+  },
+  {
+   "id": "c5",
+   "mod": 3,
+   "text": "De niña, yo [jugaba] en el patio todos los días.",
+   "ok": true,
+   "hint": "jugaba: the imperfect, a habit.",
+   "forms": {
+    "verb": "jugar",
+    "tense": "imperfect",
+    "title": "jugar · in the past: the imperfect (imperfecto)",
+    "rows": [
+     [
+      "yo",
+      "jug<b>aba</b>"
+     ],
+     [
+      "tú",
+      "jug<b>abas</b>"
+     ],
+     [
+      "él / ella / usted",
+      "jug<b>aba</b>"
+     ],
+     [
+      "nosotros / nosotras",
+      "jug<b>ábamos</b>"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "jug<b>aban</b>"
+     ]
+    ],
+    "note": "Regular -ar: -aba. Only nosotros has an accent: -ábamos (Módulo 3)."
+   }
+  },
+  {
+   "id": "c6",
+   "mod": 3,
+   "text": "Antes, mi abuelo [iba] al campo en caballo.",
+   "ok": true,
+   "hint": "iba: ir in the imperfect.",
+   "forms": {
+    "verb": "ir",
+    "tense": "imperfect",
+    "title": "ir · in the past: the imperfect (imperfecto)",
+    "rows": [
+     [
+      "yo",
+      "iba"
+     ],
+     [
+      "tú",
+      "ibas"
+     ],
+     [
+      "él / ella / usted",
+      "iba"
+     ],
+     [
+      "nosotros / nosotras",
+      "íbamos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "iban"
+     ]
+    ],
+    "note": "One of the three irregular verbs of the imperfect: ser, ir, ver (Módulo 3)."
+   }
+  },
+  {
+   "id": "c7",
+   "mod": 4,
+   "text": "Caminábamos cuando [sonaba] el teléfono.",
+   "ok": false,
+   "hint": "The event that interrupts is in the preterite.",
+   "fix": [
+    "sonó",
+    "suena",
+    "sonará"
+   ],
+   "right": "sonó",
+   "forms": {
+    "verb": "sonar",
+    "tense": "preterite",
+    "title": "sonar · in the past (pretérito)",
+    "rows": [
+     [
+      "yo",
+      "soné"
+     ],
+     [
+      "tú",
+      "sonaste"
+     ],
+     [
+      "él / ella / usted",
+      "sonó"
+     ],
+     [
+      "nosotros / nosotras",
+      "sonamos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "sonaron"
+     ]
+    ],
+    "note": "A regular -ar verb."
+   }
+  },
+  {
+   "id": "c8",
+   "mod": 4,
+   "text": "Llovía cuando me [resbalé] en el puente.",
+   "ok": true,
+   "hint": "resbalé: the event, the preterite.",
+   "forms": {
+    "verb": "resbalarse",
+    "tense": "preterite",
+    "title": "resbalarse · in the past (pretérito)",
+    "rows": [
+     [
+      "yo",
+      "me resbalé"
+     ],
+     [
+      "tú",
+      "te resbalaste"
+     ],
+     [
+      "él / ella / usted",
+      "se resbaló"
+     ],
+     [
+      "nosotros / nosotras",
+      "nos resbalamos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "se resbalaron"
+     ]
+    ],
+    "note": "A regular -ar verb."
+   }
+  },
+  {
+   "id": "c9",
+   "mod": 5,
+   "text": "Había una vez un rey que [vivía] cerca de un volcán.",
+   "ok": true,
+   "hint": "vivía: the scene of a story.",
+   "forms": {
+    "verb": "vivir",
+    "tense": "imperfect",
+    "title": "vivir · in the past: the imperfect (imperfecto)",
+    "rows": [
+     [
+      "yo",
+      "viv<b>ía</b>"
+     ],
+     [
+      "tú",
+      "viv<b>ías</b>"
+     ],
+     [
+      "él / ella / usted",
+      "viv<b>ía</b>"
+     ],
+     [
+      "nosotros / nosotras",
+      "viv<b>íamos</b>"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "viv<b>ían</b>"
+     ]
+    ],
+    "note": "Regular -er / -ir: -ía, with an accent on every í (Módulo 3)."
+   }
+  },
+  {
+   "id": "c10",
+   "mod": 5,
+   "text": "Al final, el quetzal [volaba] a la selva y no volvió.",
+   "ok": false,
+   "hint": "Al final + an event: the preterite.",
+   "fix": [
+    "voló",
+    "vuela",
+    "volará"
+   ],
+   "right": "voló",
+   "forms": {
+    "verb": "volar",
+    "tense": "preterite",
+    "title": "volar · in the past (pretérito)",
+    "rows": [
+     [
+      "yo",
+      "volé"
+     ],
+     [
+      "tú",
+      "volaste"
+     ],
+     [
+      "él / ella / usted",
+      "voló"
+     ],
+     [
+      "nosotros / nosotras",
+      "volamos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "volaron"
+     ]
+    ],
+    "note": "A regular -ar verb."
+   }
+  },
+  {
+   "id": "c11",
+   "mod": 6,
+   "text": "Algún día [tenderé] un barco.",
+   "ok": false,
+   "hint": "The future stem of tener is tendr-.",
+   "fix": [
+    "tendré",
+    "tendría",
+    "tengo"
+   ],
+   "right": "tendré",
+   "forms": {
+    "verb": "tener",
+    "tense": "future",
+    "title": "tener · in the future (futuro)",
+    "rows": [
+     [
+      "yo",
+      "<b>tendr</b>é"
+     ],
+     [
+      "tú",
+      "<b>tendr</b>ás"
+     ],
+     [
+      "él / ella / usted",
+      "<b>tendr</b>á"
+     ],
+     [
+      "nosotros / nosotras",
+      "<b>tendr</b>emos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "<b>tendr</b>án"
+     ]
+    ],
+    "note": "Irregular stem tendr-, with the regular endings. The future and the conditional share it (Módulos 6 and 7)."
+   }
+  },
+  {
+   "id": "c12",
+   "mod": 6,
+   "text": "Mañana nosotros [saldremos] muy temprano.",
+   "ok": true,
+   "hint": "saldremos: the future of salir.",
+   "forms": {
+    "verb": "salir",
+    "tense": "future",
+    "title": "salir · in the future (futuro)",
+    "rows": [
+     [
+      "yo",
+      "<b>saldr</b>é"
+     ],
+     [
+      "tú",
+      "<b>saldr</b>ás"
+     ],
+     [
+      "él / ella / usted",
+      "<b>saldr</b>á"
+     ],
+     [
+      "nosotros / nosotras",
+      "<b>saldr</b>emos"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "<b>saldr</b>án"
+     ]
+    ],
+    "note": "Irregular stem saldr-, with the regular endings. The future and the conditional share it (Módulos 6 and 7)."
+   }
+  },
+  {
+   "id": "c13",
+   "mod": 7,
+   "text": "En tu lugar, yo [tomaría] el tren.",
+   "ok": true,
+   "hint": "tomaría: advice with the conditional.",
+   "forms": {
+    "verb": "tomar",
+    "tense": "conditional",
+    "title": "tomar · would (condicional)",
+    "rows": [
+     [
+      "yo",
+      "tomar<b>ía</b>"
+     ],
+     [
+      "tú",
+      "tomar<b>ías</b>"
+     ],
+     [
+      "él / ella / usted",
+      "tomar<b>ía</b>"
+     ],
+     [
+      "nosotros / nosotras",
+      "tomar<b>íamos</b>"
+     ],
+     [
+      "ellos / ellas / ustedes",
+      "tomar<b>ían</b>"
+     ]
+    ],
+    "note": "Regular: the whole infinitive + ía, ías, ía, íamos, ían, with an accent on every í (Módulo 7)."
+   }
+  },
+  {
+   "id": "c14",
+   "mod": 7,
+   "text": "Me [gustaré] ir a Valencia.",
+   "ok": false,
+   "hint": "I would like = me gustaría.",
+   "fix": [
+    "gustaría",
+    "gusta",
+    "gustó"
+   ],
+   "right": "gustaría",
+   "forms": {
+    "verb": "gustar",
+    "title": "gustar · would (condicional)",
+    "rows": [
+     [
+      "me",
+      "me gustaría"
+     ],
+     [
+      "te",
+      "te gustaría"
+     ],
+     [
+      "le",
+      "le gustaría"
+     ],
+     [
+      "nos",
+      "nos gustaría"
+     ],
+     [
+      "les",
+      "les gustaría"
+     ]
+    ],
+    "note": "Me gustaría = I would like (Módulo 7)."
+   }
+  },
+  {
+   "id": "c15",
+   "mod": 8,
+   "text": "¿Me prestas la guitarra? Sí, [te la] presto.",
+   "ok": true,
+   "hint": "te la: to you, the guitar.",
+   "forms": {
+    "verb": "two pronouns",
+    "title": "two pronouns · who first, then what",
+    "rows": [
+     [
+      "to me",
+      "me lo, me la, me los, me las"
+     ],
+     [
+      "to you",
+      "te lo, te la, te los, te las"
+     ],
+     [
+      "to him, her, you (usted)",
+      "se lo, se la, se los, se las"
+     ],
+     [
+      "to us",
+      "nos lo, nos la, nos los, nos las"
+     ],
+     [
+      "to them",
+      "se lo, se la, se los, se las"
+     ]
+    ],
+    "note": "Le and les become se before lo, la, los, las (Módulo 8)."
+   }
+  },
+  {
+   "id": "c16",
+   "mod": 8,
+   "text": "Las flores: [le las] doy a mi abuela.",
+   "ok": false,
+   "hint": "Le becomes se before lo, la, los, las.",
+   "fix": [
+    "se las",
+    "se los",
+    "las le"
+   ],
+   "right": "se las",
+   "forms": {
+    "verb": "two pronouns",
+    "title": "two pronouns · who first, then what",
+    "rows": [
+     [
+      "to me",
+      "me lo, me la, me los, me las"
+     ],
+     [
+      "to you",
+      "te lo, te la, te los, te las"
+     ],
+     [
+      "to him, her, you (usted)",
+      "se lo, se la, se los, se las"
+     ],
+     [
+      "to us",
+      "nos lo, nos la, nos los, nos las"
+     ],
+     [
+      "to them",
+      "se lo, se la, se los, se las"
+     ]
+    ],
+    "note": "Le and les become se before lo, la, los, las (Módulo 8)."
+   }
+  }
+ ],
+ "last": {
+  "title": "Módulo 9 · Mi historia",
+  "img": "../m09/img/cuaderno/m09.jpg",
+  "text": "Your own story is the last painting in this museum. It is your Tarea oral for Módulo 9.",
+  "savedFrom": [
+   "l9-04-ahora",
+   "l9-04-recuerdo",
+   "l9-04-futuro",
+   "l9-04-deseo"
+  ]
+ },
+ "credit": "The paintings of the eight modules: public domain, credited on each module's start page.",
+ "ui": {
+  "drag": "Drag the card to the module that taught it (or click the card, then a page).",
+  "wrongPage": "Not this page. Look at the verb:",
+  "askVerb": "Right page! Is the verb in [brackets] right?",
+  "yes": "Yes, it is right",
+  "no": "No, fix it",
+  "notWrong": "Look again: that verb is right.",
+  "isWrong": "Look again: that verb has a mistake.",
+  "choose": "Choose the right form:",
+  "forms": "📖 See all the {tense} forms of",
+  "pageDone": "Page complete!",
+  "done": "The sketchbook is complete! Now the last page is yours."
+ },
+ "mode": "guide",
+ "guideTitle": "Sé el guía del museo",
+ "stations": [
+  {
+   "mod": 1,
+   "title": "Módulo 1 · Recuerdos",
+   "painting": "José María Velasco, El valle de México (1875)",
+   "grammar": "Preterite · special verbs: fui, fue, hizo, dio, leyó, pidió",
+   "visitor": {
+    "name": "Doña Rosario",
+    "model": "m06-carmen",
+    "voice": "PlpkKuebOJKpERQ03iaR",
+    "skirt": 3814736,
+    "shawl": 8007482,
+    "hair": 10130572
+   },
+   "teach": {
+    "en": "Some verbs are special in the preterite. Ir and ser share the same forms: fui, fue, fueron. Hacer changes its stem: hice, hizo.",
+    "es": "El pintor fue al valle e hizo este cuadro.",
+    "esEn": "The painter went to the valley and made this painting.",
+    "say": "Special verbs in the past. The verb ir becomes fue, and the verb hacer becomes hizo. El pintor fue al valle e hizo este cuadro.",
+    "audio": "juego/m09-guia-m1-regla.mp3",
+    "video": "m09/video/lucas/lucas-m1.mp4"
+   },
+   "img": "../m09/img/cuaderno/m01.jpg",
+   "ptitle": "El valle de México",
+   "partist": "José María Velasco",
+   "pyear": "1875",
+   "repaso": {
+    "title": "Repaso · Módulo 1 · Special verbs in the preterite",
+    "points": [
+     "The preterite tells what happened and finished.",
+     "<i>Ir</i> and <i>ser</i> share one set of forms: <i>fui, fue, fueron</i>.",
+     "<i>Hacer</i> and <i>dar</i> have special forms with no accents: <i>hizo, dio</i>.",
+     "With <i>leer, oír, creer, caerse, construir</i>, the i becomes y in él and ellos: <i>leyó, leyeron</i>."
+    ],
+    "table": {
+     "head": [
+      "",
+      "ir, ser",
+      "hacer",
+      "dar",
+      "leer"
+     ],
+     "rows": [
+      [
+       "yo",
+       "fui",
+       "hice",
+       "di",
+       "leí"
+      ],
+      [
+       "tú",
+       "fuiste",
+       "hiciste",
+       "diste",
+       "leíste"
+      ],
+      [
+       "él, ella",
+       "fue",
+       "hizo",
+       "dio",
+       "leyó"
+      ],
+      [
+       "nosotros",
+       "fuimos",
+       "hicimos",
+       "dimos",
+       "leímos"
+      ],
+      [
+       "ellos, ellas",
+       "fueron",
+       "hicieron",
+       "dieron",
+       "leyeron"
+      ]
+     ]
+    }
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. El pintor, José María Velasco, hace un cuadro del gran valle de México. En el camino, una mujer y un niño van a las montañas.",
+    "en": "Look at the painting. The painter, José María Velasco, makes a painting of the great valley of Mexico. On the road, a woman and a boy are going to the mountains.",
+    "video": "m09/video/lucas/lucas-m1-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Doña Rosario has two questions for you. Answer her in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m1-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¿Qué hizo el pintor aquí?",
+     "qEn": "What did the painter do here?",
+     "answer": "El pintor hizo un cuadro del valle.",
+     "tiles": [
+      "El",
+      "pintor",
+      "hizo",
+      "un",
+      "cuadro",
+      "del",
+      "valle"
+     ],
+     "extras": [
+      "hacía",
+      "hice"
+     ],
+     "why": "hizo = hacer in the past, for él: the special stem hic, and c becomes z before o.",
+     "whyExtras": {
+      "hacía": "hacía is the imperfect (was making); the painter finished one painting: hizo.",
+      "hice": "hice is yo (I made); the painter is él: hizo."
+     },
+     "verb": "hacer",
+     "tense": "pret",
+     "qAudio": "juego/m09-guia-m1-q1.mp3",
+     "aAudio": "juego/m09-guia-m1-a1.mp3",
+     "forms": {
+      "verb": "hacer",
+      "tense": "preterite",
+      "title": "hacer · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "hice"
+       ],
+       [
+        "tú",
+        "hiciste"
+       ],
+       [
+        "él / ella / usted",
+        "hi<b>z</b>o"
+       ],
+       [
+        "nosotros / nosotras",
+        "hicimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "hicieron"
+       ]
+      ],
+      "note": "New stem hic- and no accents; in hizo, c becomes z (Módulo 1)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Adónde fueron la mujer y el niño?",
+     "qEn": "Where did the woman and the boy go?",
+     "frame": "La mujer y el niño [___] a las montañas.",
+     "answer": "La mujer y el niño fueron a las montañas.",
+     "options": [
+      "fueron",
+      "fue",
+      "iban"
+     ],
+     "right": "fueron",
+     "whyOpt": {
+      "fueron": "fueron = ir, for ellos: they went. The same form as ser.",
+      "fue": "fue is for one person; la mujer y el niño are two: fueron.",
+      "iban": "iban is the imperfect (they used to go); here they went once: fueron."
+     },
+     "verb": "ir",
+     "tense": "pret",
+     "qAudio": "juego/m09-guia-m1-q2.mp3",
+     "aAudio": "juego/m09-guia-m1-a2.mp3",
+     "forms": {
+      "verb": "ir",
+      "tense": "preterite",
+      "title": "ir · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "fui"
+       ],
+       [
+        "tú",
+        "fuiste"
+       ],
+       [
+        "él / ella / usted",
+        "fue"
+       ],
+       [
+        "nosotros / nosotras",
+        "fuimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "fueron"
+       ]
+      ],
+      "note": "Ser and ir share these forms: fue = he went or he was. No written accents (Módulo 1)."
+     }
+    }
+   ]
+  },
+  {
+   "mod": 2,
+   "title": "Módulo 2 · Cuentos y noticias",
+   "painting": "Francisco Oller, Hacienda Aurora (c. 1898)",
+   "grammar": "Preterite · new stems: vine, tuve, dije, traje, pude",
+   "visitor": {
+    "name": "Marisol",
+    "model": "m06-rosa",
+    "voice": "Y6B7kfk4Eyet3NowpN3g",
+    "skirt": 2907514,
+    "shawl": 14263361
+   },
+   "teach": {
+    "en": "Some verbs take a new stem in the preterite, with no accents: venir becomes vin, tener becomes tuv, decir becomes dij.",
+    "es": "Un hombre vino por el camino de la hacienda.",
+    "esEn": "A man came along the road of the hacienda.",
+    "say": "Some verbs take a new stem in the past: venir becomes vin, tener becomes tuv. Un hombre vino por el camino de la hacienda.",
+    "audio": "juego/m09-guia-m2-regla.mp3",
+    "video": "m09/video/lucas/lucas-m2.mp4"
+   },
+   "img": "../m09/img/cuaderno/m02.jpg",
+   "ptitle": "Hacienda Aurora",
+   "partist": "Francisco Oller",
+   "pyear": "c. 1898",
+   "repaso": {
+    "title": "Repaso · Módulo 2 · New stems in the preterite",
+    "points": [
+     "Some verbs take a new stem in the preterite.",
+     "j stems: <i>decir → dij, traer → traj, conducir → conduj</i>. Ellos ends in <i>eron</i>: <i>dijeron</i>.",
+     "i stems: <i>venir → vin, querer → quis, hacer → hic</i>.",
+     "u stems: <i>tener → tuv, poder → pud, estar → estuv</i>.",
+     "The endings have no accents: <i>e, iste, o, imos, ieron</i>."
+    ],
+    "table": {
+     "head": [
+      "",
+      "decir",
+      "venir",
+      "tener"
+     ],
+     "rows": [
+      [
+       "yo",
+       "dije",
+       "vine",
+       "tuve"
+      ],
+      [
+       "tú",
+       "dijiste",
+       "viniste",
+       "tuviste"
+      ],
+      [
+       "él, ella",
+       "dijo",
+       "vino",
+       "tuvo"
+      ],
+      [
+       "nosotros",
+       "dijimos",
+       "vinimos",
+       "tuvimos"
+      ],
+      [
+       "ellos, ellas",
+       "dijeron",
+       "vinieron",
+       "tuvieron"
+      ]
+     ]
+    }
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. Es la hacienda Aurora, en Puerto Rico. Un hombre viene por el camino. Los trabajadores de la hacienda tienen mucho trabajo.",
+    "en": "Look at the painting. It is the Aurora estate, in Puerto Rico. A man is coming along the road. The workers on the estate have a lot of work.",
+    "video": "m09/video/lucas/lucas-m2-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Marisol has two questions for you. Answer her in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m2-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¿Quién vino por el camino?",
+     "qEn": "Who came along the road?",
+     "answer": "Un hombre vino por el camino.",
+     "tiles": [
+      "Un",
+      "hombre",
+      "vino",
+      "por",
+      "el",
+      "camino"
+     ],
+     "extras": [
+      "venió",
+      "viene"
+     ],
+     "why": "vino = venir in the past, for él: the new stem vin, and no accent.",
+     "whyExtras": {
+      "venió": "venió does not exist: venir takes the new stem vin: vino.",
+      "viene": "viene is the present (comes); the man came: vino."
+     },
+     "verb": "venir",
+     "tense": "pret",
+     "qAudio": "juego/m09-guia-m2-q1.mp3",
+     "aAudio": "juego/m09-guia-m2-a1.mp3",
+     "forms": {
+      "verb": "venir",
+      "tense": "preterite",
+      "title": "venir · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "v<b>i</b>ne"
+       ],
+       [
+        "tú",
+        "v<b>i</b>niste"
+       ],
+       [
+        "él / ella / usted",
+        "v<b>i</b>no"
+       ],
+       [
+        "nosotros / nosotras",
+        "v<b>i</b>nimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "v<b>i</b>nieron"
+       ]
+      ],
+      "note": "The i-group: stem vin-, no accents (Módulo 2)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Y los trabajadores de la hacienda?",
+     "qEn": "And the workers of the hacienda?",
+     "frame": "Ayer, los trabajadores [___] mucho trabajo.",
+     "answer": "Ayer, los trabajadores tuvieron mucho trabajo.",
+     "options": [
+      "tuvieron",
+      "tenieron",
+      "tuvo"
+     ],
+     "right": "tuvieron",
+     "whyOpt": {
+      "tuvieron": "tuvieron = tener, for ellos: the new stem tuv and the ending ieron.",
+      "tenieron": "tenieron does not exist: tener takes the new stem tuv: tuvieron.",
+      "tuvo": "tuvo is for one person; los trabajadores are many: tuvieron."
+     },
+     "verb": "tener",
+     "tense": "pret",
+     "qAudio": "juego/m09-guia-m2-q2.mp3",
+     "aAudio": "juego/m09-guia-m2-a2.mp3",
+     "forms": {
+      "verb": "tener",
+      "tense": "preterite",
+      "title": "tener · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "t<b>uv</b>e"
+       ],
+       [
+        "tú",
+        "t<b>uv</b>iste"
+       ],
+       [
+        "él / ella / usted",
+        "t<b>uv</b>o"
+       ],
+       [
+        "nosotros / nosotras",
+        "t<b>uv</b>imos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "t<b>uv</b>ieron"
+       ]
+      ],
+      "note": "The u-group: stem tuv-, no accents (Módulo 2)."
+     }
+    }
+   ]
+  },
+  {
+   "mod": 3,
+   "title": "Módulo 3 · Cuando era niño",
+   "painting": "Prilidiano Pueyrredón, Un alto en el campo (1861)",
+   "grammar": "Imperfect · how things were: estaba, hacía, montaban, descansaba",
+   "visitor": {
+    "name": "Señora Paz",
+    "model": "m06-carmen",
+    "voice": "TZvhlMgMw2P4gPSuD8v7",
+    "skirt": 5910062,
+    "shawl": 3103562
+   },
+   "teach": {
+    "en": "To describe how things WERE in a painting, use the imperfect: aba for ar verbs, ía for er and ir verbs.",
+    "es": "Hacía buen tiempo y los hombres montaban a caballo.",
+    "esEn": "The weather was nice and the men were riding horses.",
+    "say": "To describe how things were, use the imperfect. Hacía buen tiempo y los hombres montaban a caballo.",
+    "audio": "juego/m09-guia-m3-regla.mp3",
+    "video": "m09/video/lucas/lucas-m3.mp4"
+   },
+   "img": "../m09/img/cuaderno/m03.jpg",
+   "ptitle": "Un alto en el campo",
+   "partist": "Prilidiano Pueyrredón",
+   "pyear": "1861",
+   "repaso": {
+    "title": "Repaso · Módulo 3 · The imperfect: how things were",
+    "points": [
+     "Use the imperfect for habits (<i>used to</i>), descriptions, and things that were going on.",
+     "ar verbs take <i>aba</i>; er and ir verbs take <i>ía</i>.",
+     "Only three irregular verbs: <i>ser → era, ir → iba, ver → veía</i>.",
+     "<i>Había</i> means there was, there were."
+    ],
+    "table": {
+     "head": [
+      "",
+      "jugar",
+      "comer",
+      "ser",
+      "ir",
+      "ver"
+     ],
+     "rows": [
+      [
+       "yo",
+       "jugaba",
+       "comía",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "tú",
+       "jugabas",
+       "comías",
+       "eras",
+       "ibas",
+       "veías"
+      ],
+      [
+       "él, ella",
+       "jugaba",
+       "comía",
+       "era",
+       "iba",
+       "veía"
+      ],
+      [
+       "nosotros",
+       "jugábamos",
+       "comíamos",
+       "éramos",
+       "íbamos",
+       "veíamos"
+      ],
+      [
+       "ellos, ellas",
+       "jugaban",
+       "comían",
+       "eran",
+       "iban",
+       "veían"
+      ]
+     ]
+    }
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. Es un día en el campo, en Argentina. Hace buen tiempo. Una mujer con un vestido amarillo descansa cerca del árbol, y un perro pequeño está con ella.",
+    "en": "Look at the painting. It is a day in the countryside, in Argentina. The weather is nice. A woman in a yellow dress rests near the tree, and a small dog is with her.",
+    "video": "m09/video/lucas/lucas-m3-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Señora Paz has three questions for you. Answer her in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m3-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¿Qué hacía la mujer del vestido amarillo?",
+     "qEn": "What was the woman in the yellow dress doing?",
+     "answer": "La mujer descansaba cerca del árbol.",
+     "tiles": [
+      "La",
+      "mujer",
+      "descansaba",
+      "cerca",
+      "del",
+      "árbol"
+     ],
+     "extras": [
+      "descansó",
+      "descansa"
+     ],
+     "why": "descansaba = imperfect: it describes what was going on in the scene.",
+     "whyExtras": {
+      "descansó": "descansó is the preterite (an event); here you describe the scene: descansaba.",
+      "descansa": "descansa is the present; the painting shows the past: descansaba."
+     },
+     "verb": "descansar",
+     "tense": "imp",
+     "qAudio": "juego/m09-guia-m3-q1.mp3",
+     "aAudio": "juego/m09-guia-m3-a1.mp3",
+     "forms": {
+      "verb": "descansar",
+      "tense": "imperfect",
+      "title": "descansar · in the past: the imperfect (imperfecto)",
+      "rows": [
+       [
+        "yo",
+        "descans<b>aba</b>"
+       ],
+       [
+        "tú",
+        "descans<b>abas</b>"
+       ],
+       [
+        "él / ella / usted",
+        "descans<b>aba</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "descans<b>ábamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "descans<b>aban</b>"
+       ]
+      ],
+      "note": "Regular -ar: -aba. Only nosotros has an accent: -ábamos (Módulo 3)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Y el perro pequeño?",
+     "qEn": "And the little dog?",
+     "frame": "Un perro pequeño [___] con ella.",
+     "answer": "Un perro pequeño estaba con ella.",
+     "options": [
+      "estaba",
+      "estuvo",
+      "está"
+     ],
+     "right": "estaba",
+     "whyOpt": {
+      "estaba": "estaba = imperfect of estar: where something was, in the scene.",
+      "estuvo": "estuvo is the preterite (a finished event); for a description: estaba.",
+      "está": "está is the present; you are describing the past: estaba."
+     },
+     "verb": "estar",
+     "tense": "imp",
+     "qAudio": "juego/m09-guia-m3-q2.mp3",
+     "aAudio": "juego/m09-guia-m3-a2.mp3",
+     "forms": {
+      "verb": "estar",
+      "tense": "imperfect",
+      "title": "estar · in the past: the imperfect (imperfecto)",
+      "rows": [
+       [
+        "yo",
+        "est<b>aba</b>"
+       ],
+       [
+        "tú",
+        "est<b>abas</b>"
+       ],
+       [
+        "él / ella / usted",
+        "est<b>aba</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "est<b>ábamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "est<b>aban</b>"
+       ]
+      ],
+      "note": "Regular -ar: -aba. Only nosotros has an accent: -ábamos (Módulo 3)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Cómo era el día?",
+     "qEn": "What was the day like?",
+     "frame": "[___] buen tiempo.",
+     "answer": "Hacía buen tiempo.",
+     "options": [
+      "Hacía",
+      "Hizo",
+      "Hace"
+     ],
+     "right": "Hacía",
+     "whyOpt": {
+      "Hacía": "hacía = imperfect: the weather is part of the scene.",
+      "Hizo": "hizo is the preterite; weather in a description is in the imperfect: hacía.",
+      "Hace": "hace is the present; the painting shows the past: hacía."
+     },
+     "verb": "hacer",
+     "tense": "imp",
+     "qAudio": "juego/m09-guia-m3-q3.mp3",
+     "aAudio": "juego/m09-guia-m3-a3.mp3",
+     "forms": {
+      "verb": "hacer",
+      "tense": "imperfect",
+      "title": "hacer · in the past: the imperfect (imperfecto)",
+      "rows": [
+       [
+        "yo",
+        "hac<b>ía</b>"
+       ],
+       [
+        "tú",
+        "hac<b>ías</b>"
+       ],
+       [
+        "él / ella / usted",
+        "hac<b>ía</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "hac<b>íamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "hac<b>ían</b>"
+       ]
+      ],
+      "note": "Regular -er / -ir: -ía, with an accent on every í (Módulo 3)."
+     }
+    }
+   ]
+  },
+  {
+   "mod": 4,
+   "title": "Módulo 4 · Aquel día",
+   "painting": "Frederic Edwin Church, El Salto del Tequendama (1854)",
+   "grammar": "Scene + event · había niebla cuando llegué",
+   "visitor": {
+    "name": "Andrés",
+    "model": "m06-joaquin",
+    "voice": "a1oHeIFWIsDjeIXLu83K",
+    "coat": 3426654,
+    "trousers": 2829099
+   },
+   "teach": {
+    "en": "Scene plus event: the imperfect paints what was going on; cuando plus the preterite tells what happened.",
+    "es": "Había mucha niebla cuando llegamos a la cascada.",
+    "esEn": "There was a lot of fog when we arrived at the waterfall.",
+    "say": "The imperfect paints the scene; cuando and the preterite tell what happened. Había mucha niebla cuando llegamos a la cascada.",
+    "audio": "juego/m09-guia-m4-regla.mp3",
+    "video": "m09/video/lucas/lucas-m4.mp4"
+   },
+   "img": "../m09/img/cuaderno/m04.jpg",
+   "ptitle": "El Salto del Tequendama",
+   "partist": "Frederic Edwin Church",
+   "pyear": "1854",
+   "repaso": {
+    "title": "Repaso · Módulo 4 · Scene or event?",
+    "points": [
+     "Imperfect = the scene: what was going on, the weather, the time, feelings (<i>llovía, había niebla, eran las tres</i>).",
+     "Preterite = the event: what happened (<i>sonó, me resbalé, empezó</i>).",
+     "<i>Mientras</i> goes with the imperfect; <i>de repente</i> brings the preterite.",
+     "<i>Estaba</i> + ing form: <i>estaba sacando una foto</i> = I was taking a photo."
+    ],
+    "examples": [
+     [
+      "<b>Caminábamos</b> cuando <b>sonó</b> el teléfono.",
+      "We were walking when the phone rang."
+     ],
+     [
+      "<b>Había</b> niebla cuando <b>llegué</b>.",
+      "There was fog when I arrived."
+     ],
+     [
+      "Mientras <b>miraba</b> el agua, <b>empezó</b> a llover.",
+      "While I was looking at the water, it started to rain."
+     ]
+    ]
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. Es la cascada del Tequendama, en Colombia. Imagina: tú llegas a la cascada y hay niebla. Mientras tú miras el agua, empieza a llover.",
+    "en": "Look at the painting. It is the Tequendama waterfall, in Colombia. Imagine: you arrive at the waterfall and there is fog. While you are looking at the water, it starts to rain.",
+    "video": "m09/video/lucas/lucas-m4-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Andrés has two questions for you. Answer him in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m4-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¿Cómo era todo cuando llegaste a la cascada?",
+     "qEn": "What was everything like when you got to the waterfall?",
+     "answer": "Había niebla cuando llegué a la cascada.",
+     "tiles": [
+      "Había",
+      "niebla",
+      "cuando",
+      "llegué",
+      "a",
+      "la",
+      "cascada"
+     ],
+     "extras": [
+      "Hubo",
+      "llegaba"
+     ],
+     "why": "había = the scene (imperfect); llegué = the event that happened (preterite).",
+     "whyExtras": {
+      "Hubo": "hubo is the preterite; the fog is the scene, so: había.",
+      "llegaba": "llegaba is the imperfect; your arrival is the event: llegué."
+     },
+     "verb": "llegar",
+     "tense": "pret",
+     "qAudio": "juego/m09-guia-m4-q1.mp3",
+     "aAudio": "juego/m09-guia-m4-a1.mp3",
+     "forms": {
+      "verb": "llegar",
+      "tense": "preterite",
+      "title": "llegar · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "lleg<b>u</b>é"
+       ],
+       [
+        "tú",
+        "llegaste"
+       ],
+       [
+        "él / ella / usted",
+        "llegó"
+       ],
+       [
+        "nosotros / nosotras",
+        "llegamos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "llegaron"
+       ]
+      ],
+      "note": "Only the yo form changes: g becomes gu."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Qué pasó mientras mirabas el agua?",
+     "qEn": "What happened while you were watching the water?",
+     "frame": "Mientras yo [___] el agua, empezó a llover.",
+     "answer": "Mientras yo miraba el agua, empezó a llover.",
+     "options": [
+      "miraba",
+      "miré",
+      "miro"
+     ],
+     "right": "miraba",
+     "whyOpt": {
+      "miraba": "miraba = imperfect: mientras tells what was going on when the rain began.",
+      "miré": "miré is the preterite; after mientras, the scene goes in the imperfect: miraba.",
+      "miro": "miro is the present; the story is in the past: miraba."
+     },
+     "verb": "mirar",
+     "tense": "imp",
+     "qAudio": "juego/m09-guia-m4-q2.mp3",
+     "aAudio": "juego/m09-guia-m4-a2.mp3",
+     "forms": {
+      "verb": "mirar",
+      "tense": "imperfect",
+      "title": "mirar · in the past: the imperfect (imperfecto)",
+      "rows": [
+       [
+        "yo",
+        "mir<b>aba</b>"
+       ],
+       [
+        "tú",
+        "mir<b>abas</b>"
+       ],
+       [
+        "él / ella / usted",
+        "mir<b>aba</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "mir<b>ábamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "mir<b>aban</b>"
+       ]
+      ],
+      "note": "Regular -ar: -aba. Only nosotros has an accent: -ábamos (Módulo 3)."
+     }
+    }
+   ]
+  },
+  {
+   "mod": 5,
+   "title": "Módulo 5 · Narrar una historia",
+   "painting": "Frederick Catherwood, Tulum (1844)",
+   "grammar": "Telling a story · había una vez, de pronto, al final",
+   "visitor": {
+    "name": "Mateo",
+    "model": "m06-pedro",
+    "voice": "s0IaPJLzx1mLn6aEq5fu",
+    "coat": 7031342,
+    "trousers": 2042422
+   },
+   "teach": {
+    "en": "A story opens with había una vez and the scene in the imperfect. De pronto brings an event, in the preterite. Al final closes it.",
+    "es": "Había una vez un templo en la selva.",
+    "esEn": "Once upon a time there was a temple in the jungle.",
+    "say": "A story opens with había una vez, and de pronto brings an event. Había una vez un templo en la selva.",
+    "audio": "juego/m09-guia-m5-regla.mp3",
+    "video": "m09/video/lucas/lucas-m5.mp4"
+   },
+   "img": "../m09/img/cuaderno/m05.jpg",
+   "ptitle": "Tulum",
+   "partist": "Frederick Catherwood",
+   "pyear": "1844",
+   "repaso": {
+    "title": "Repaso · Módulo 5 · Telling a story",
+    "points": [
+     "Open with the scene in the imperfect: <i>Había una vez…</i>",
+     "Story words move the events along: <i>un día, de pronto, luego, entonces</i>.",
+     "The events go in the preterite: <i>corrió, llegó, salvó</i>.",
+     "Close with <i>al final</i> or <i>por fin</i>."
+    ],
+    "examples": [
+     [
+      "<b>Había</b> una vez un templo en la selva.",
+      "Once upon a time there was a temple in the jungle."
+     ],
+     [
+      "De pronto, un hombre <b>corrió</b> al templo.",
+      "Suddenly, a man ran to the temple."
+     ],
+     [
+      "Al final, los hombres <b>llegaron</b> al templo.",
+      "In the end, the men arrived at the temple."
+     ]
+    ]
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. Es Tulum, en México. Hay un templo maya en la selva. De pronto, un hombre corre al templo. Al final, los hombres llegan al templo.",
+    "en": "Look at the painting. It is Tulum, in Mexico. There is a Mayan temple in the jungle. Suddenly, a man runs to the temple. In the end, the men arrive at the temple.",
+    "video": "m09/video/lucas/lucas-m5-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Mateo has three questions for you. Answer him in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m5-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¿Cómo empieza la historia de este cuadro?",
+     "qEn": "How does the story of this painting begin?",
+     "answer": "Había una vez un templo en la selva.",
+     "tiles": [
+      "Había",
+      "una",
+      "vez",
+      "un",
+      "templo",
+      "en",
+      "la",
+      "selva"
+     ],
+     "extras": [
+      "Hubo",
+      "Al final"
+     ],
+     "why": "Había una vez opens a story: the scene, in the imperfect.",
+     "whyExtras": {
+      "Hubo": "hubo is the preterite; a story opens with the scene: había una vez.",
+      "Al final": "al final closes a story; it does not open it."
+     },
+     "verb": "haber",
+     "tense": "imp",
+     "qAudio": "juego/m09-guia-m5-q1.mp3",
+     "aAudio": "juego/m09-guia-m5-a1.mp3",
+     "forms": null
+    },
+    {
+     "type": "choose",
+     "q": "¿Y qué pasó de pronto?",
+     "qEn": "And what happened suddenly?",
+     "frame": "De pronto, un hombre [___] al templo.",
+     "answer": "De pronto, un hombre corrió al templo.",
+     "options": [
+      "corrió",
+      "corría",
+      "corre"
+     ],
+     "right": "corrió",
+     "whyOpt": {
+      "corrió": "corrió = preterite: de pronto brings an event that happened once.",
+      "corría": "corría is the imperfect (the scene); after de pronto: an event, corrió.",
+      "corre": "corre is the present; the story is in the past: corrió."
+     },
+     "verb": "correr",
+     "tense": "pret",
+     "qAudio": "juego/m09-guia-m5-q2.mp3",
+     "aAudio": "juego/m09-guia-m5-a2.mp3",
+     "forms": {
+      "verb": "correr",
+      "tense": "preterite",
+      "title": "correr · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "corrí"
+       ],
+       [
+        "tú",
+        "corriste"
+       ],
+       [
+        "él / ella / usted",
+        "corrió"
+       ],
+       [
+        "nosotros / nosotras",
+        "corrimos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "corrieron"
+       ]
+      ],
+      "note": "A regular -er / -ir verb: both share these endings."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Y cómo termina?",
+     "qEn": "And how does it end?",
+     "frame": "Al final, los hombres [___] al templo.",
+     "answer": "Al final, los hombres llegaron al templo.",
+     "options": [
+      "llegaron",
+      "llegaban",
+      "llegan"
+     ],
+     "right": "llegaron",
+     "whyOpt": {
+      "llegaron": "llegaron = preterite: al final closes the story with an event.",
+      "llegaban": "llegaban is the imperfect; the ending is an event: llegaron.",
+      "llegan": "llegan is the present; the story is in the past: llegaron."
+     },
+     "verb": "llegar",
+     "tense": "pret",
+     "qAudio": "juego/m09-guia-m5-q3.mp3",
+     "aAudio": "juego/m09-guia-m5-a3.mp3",
+     "forms": {
+      "verb": "llegar",
+      "tense": "preterite",
+      "title": "llegar · in the past (pretérito)",
+      "rows": [
+       [
+        "yo",
+        "lleg<b>u</b>é"
+       ],
+       [
+        "tú",
+        "llegaste"
+       ],
+       [
+        "él / ella / usted",
+        "llegó"
+       ],
+       [
+        "nosotros / nosotras",
+        "llegamos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "llegaron"
+       ]
+      ],
+      "note": "Only the yo form changes: g becomes gu."
+     }
+    }
+   ]
+  },
+  {
+   "mod": 6,
+   "title": "Módulo 6 · El futuro que viene",
+   "painting": "Johann Moritz Rugendas, Huasos (c. 1835)",
+   "grammar": "Future · saldrán, tendrán, comerán",
+   "visitor": {
+    "name": "Don Rodrigo",
+    "model": "m06-manuel",
+    "voice": "EeB79JF6GSvSLvGTzOw6",
+    "coat": 4864554,
+    "trousers": 2829099
+   },
+   "teach": {
+    "en": "To say what WILL happen, add é, ás, á, emos, án to the infinitive. Some verbs change their root: the root of salir becomes saldr (saldré, saldrás, saldrá).",
+    "es": "Mañana los huasos saldrán a caballo.",
+    "esEn": "Tomorrow the huasos will leave on horseback.",
+    "say": "For the future, add the endings to the infinitive: estudiaré, viviré. But some verbs change their root. The root of salir becomes saldr: saldré, saldrás, saldrá. Mañana los huasos saldrán a caballo.",
+    "audio": "juego/m09-guia-m6-regla.mp3",
+    "video": "m09/video/lucas/lucas-m6.mp4"
+   },
+   "img": "../m09/img/cuaderno/m06.jpg",
+   "ptitle": "Huasos",
+   "partist": "Johann Moritz Rugendas",
+   "pyear": "c. 1835",
+   "repaso": {
+    "title": "Repaso · Módulo 6 · The future: what will happen",
+    "points": [
+     "Add the endings to the whole infinitive: <i>é, ás, á, emos, án</i>.",
+     "Some verbs change their root, with the same endings: <i>tener → tendr, poder → podr, hacer → har, decir → dir, salir → saldr, venir → vendr, saber → sabr, querer → querr, poner → pondr</i>.",
+     "<i>Ir a</i> + infinitive also talks about the future: <i>voy a estudiar</i>."
+    ],
+    "table": {
+     "head": [
+      "",
+      "estudiar",
+      "vivir",
+      "salir",
+      "tener"
+     ],
+     "rows": [
+      [
+       "yo",
+       "estudiaré",
+       "viviré",
+       "saldré",
+       "tendré"
+      ],
+      [
+       "tú",
+       "estudiarás",
+       "vivirás",
+       "saldrás",
+       "tendrás"
+      ],
+      [
+       "él, ella",
+       "estudiará",
+       "vivirá",
+       "saldrá",
+       "tendrá"
+      ],
+      [
+       "nosotros",
+       "estudiaremos",
+       "viviremos",
+       "saldremos",
+       "tendremos"
+      ],
+      [
+       "ellos, ellas",
+       "estudiarán",
+       "vivirán",
+       "saldrán",
+       "tendrán"
+      ]
+     ]
+    }
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. Son huasos de Chile. Mañana salen a caballo. Después, todos comen juntos.",
+    "en": "Look at the painting. They are huasos from Chile. Tomorrow they go out on horseback. Afterwards, they all eat together.",
+    "video": "m09/video/lucas/lucas-m6-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Don Rodrigo has two questions for you. Answer him in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m6-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¿Qué harán los huasos mañana?",
+     "qEn": "What will the huasos do tomorrow?",
+     "answer": "Los huasos saldrán a caballo.",
+     "tiles": [
+      "Los",
+      "huasos",
+      "saldrán",
+      "a",
+      "caballo"
+     ],
+     "extras": [
+      "salirán",
+      "salieron"
+     ],
+     "why": "saldrán = salir in the future: the short stem saldr plus án.",
+     "whyExtras": {
+      "salirán": "salirán does not exist: salir uses the short stem saldr: saldrán.",
+      "salieron": "salieron is the preterite (they left); the visitor asks about tomorrow: saldrán."
+     },
+     "verb": "salir",
+     "tense": "fut",
+     "qAudio": "juego/m09-guia-m6-q1.mp3",
+     "aAudio": "juego/m09-guia-m6-a1.mp3",
+     "forms": {
+      "verb": "salir",
+      "tense": "future",
+      "title": "salir · in the future (futuro)",
+      "rows": [
+       [
+        "yo",
+        "<b>saldr</b>é"
+       ],
+       [
+        "tú",
+        "<b>saldr</b>ás"
+       ],
+       [
+        "él / ella / usted",
+        "<b>saldr</b>á"
+       ],
+       [
+        "nosotros / nosotras",
+        "<b>saldr</b>emos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "<b>saldr</b>án"
+       ]
+      ],
+      "note": "Irregular stem saldr-, with the regular endings. The future and the conditional share it (Módulos 6 and 7)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Y después?",
+     "qEn": "And afterwards?",
+     "frame": "Después, todos [___] juntos.",
+     "answer": "Después, todos comerán juntos.",
+     "options": [
+      "comerán",
+      "comieron",
+      "comían"
+     ],
+     "right": "comerán",
+     "whyOpt": {
+      "comerán": "comerán = future: the whole infinitive comer plus án.",
+      "comieron": "comieron is the preterite (they ate); después here means later: comerán.",
+      "comían": "comían is the imperfect; for what will happen: comerán."
+     },
+     "verb": "comer",
+     "tense": "fut",
+     "qAudio": "juego/m09-guia-m6-q2.mp3",
+     "aAudio": "juego/m09-guia-m6-a2.mp3",
+     "forms": {
+      "verb": "comer",
+      "tense": "future",
+      "title": "comer · in the future (futuro)",
+      "rows": [
+       [
+        "yo",
+        "comer<b>é</b>"
+       ],
+       [
+        "tú",
+        "comer<b>ás</b>"
+       ],
+       [
+        "él / ella / usted",
+        "comer<b>á</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "comer<b>emos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "comer<b>án</b>"
+       ]
+      ],
+      "note": "Regular: the whole infinitive + é, ás, á, emos, án. Every form but nosotros has an accent (Módulo 6)."
+     }
+    }
+   ]
+  },
+  {
+   "mod": 7,
+   "title": "Módulo 7 · Lo que haría yo",
+   "painting": "Joaquín Sorolla, Paseo a orillas del mar (1909)",
+   "grammar": "Conditional · caminaría, tendría, me gustaría",
+   "visitor": {
+    "name": "Lucía",
+    "model": "m06-rosa",
+    "voice": "UjwcGCYHAeOsCBClIQuE",
+    "skirt": 15262420,
+    "shawl": 7311280
+   },
+   "teach": {
+    "en": "To say what you WOULD do, add ía, ías, ía, íamos, ían to the infinitive. Tener uses the short stem tendr.",
+    "es": "Yo caminaría por la playa con ellas.",
+    "esEn": "I would walk along the beach with them.",
+    "say": "For would, add the ending ía to the infinitive: caminaría. And the verb tener becomes tendría. Yo caminaría por la playa con ellas.",
+    "audio": "juego/m09-guia-m7-regla.mp3",
+    "video": "m09/video/lucas/lucas-m7.mp4"
+   },
+   "img": "../m09/img/cuaderno/m07.jpg",
+   "ptitle": "Paseo a orillas del mar",
+   "partist": "Joaquín Sorolla",
+   "pyear": "1909",
+   "repaso": {
+    "title": "Repaso · Módulo 7 · The conditional: what would happen",
+    "points": [
+     "Add <i>ía, ías, ía, íamos, ían</i> to the infinitive: <i>viajaría, comería</i>.",
+     "The same short roots as the future: <i>tendría, saldría, haría, podría, diría</i>.",
+     "Polite requests and advice: <i>Me gustaría…, ¿Podría…?, Deberías…</i>"
+    ],
+    "table": {
+     "head": [
+      "",
+      "viajar",
+      "comer",
+      "tener",
+      "hacer"
+     ],
+     "rows": [
+      [
+       "yo",
+       "viajaría",
+       "comería",
+       "tendría",
+       "haría"
+      ],
+      [
+       "tú",
+       "viajarías",
+       "comerías",
+       "tendrías",
+       "harías"
+      ],
+      [
+       "él, ella",
+       "viajaría",
+       "comería",
+       "tendría",
+       "haría"
+      ],
+      [
+       "nosotros",
+       "viajaríamos",
+       "comeríamos",
+       "tendríamos",
+       "haríamos"
+      ],
+      [
+       "ellos, ellas",
+       "viajarían",
+       "comerían",
+       "tendrían",
+       "harían"
+      ]
+     ]
+    }
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. Es una playa de Valencia, en España. Dos mujeres caminan por la playa. Hace mucho viento, y una mujer tiene el sombrero en la mano.",
+    "en": "Look at the painting. It is a beach in Valencia, in Spain. Two women are walking along the beach. It is very windy, and one woman has her hat in her hand.",
+    "video": "m09/video/lucas/lucas-m7-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Lucía has three questions for you. Answer her in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m7-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¿Qué harías tú en esta playa?",
+     "qEn": "What would you do on this beach?",
+     "answer": "Yo caminaría por la playa.",
+     "tiles": [
+      "Yo",
+      "caminaría",
+      "por",
+      "la",
+      "playa"
+     ],
+     "extras": [
+      "caminaré",
+      "caminé"
+     ],
+     "why": "caminaría = would walk: the conditional, the infinitive caminar plus ía.",
+     "whyExtras": {
+      "caminaré": "caminaré is the future (I will walk); the visitor asks what you WOULD do: caminaría.",
+      "caminé": "caminé is the preterite (I walked); for would: caminaría."
+     },
+     "verb": "caminar",
+     "tense": "cond",
+     "qAudio": "juego/m09-guia-m7-q1.mp3",
+     "aAudio": "juego/m09-guia-m7-a1.mp3",
+     "forms": {
+      "verb": "caminar",
+      "tense": "conditional",
+      "title": "caminar · would (condicional)",
+      "rows": [
+       [
+        "yo",
+        "caminar<b>ía</b>"
+       ],
+       [
+        "tú",
+        "caminar<b>ías</b>"
+       ],
+       [
+        "él / ella / usted",
+        "caminar<b>ía</b>"
+       ],
+       [
+        "nosotros / nosotras",
+        "caminar<b>íamos</b>"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "caminar<b>ían</b>"
+       ]
+      ],
+      "note": "Regular: the whole infinitive + ía, ías, ía, íamos, ían, with an accent on every í (Módulo 7)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "Hace mucho viento. ¿Qué harías con el sombrero?",
+     "qEn": "It is very windy. What would you do with the hat?",
+     "frame": "Lo [___] en la mano, como ella.",
+     "answer": "Lo tendría en la mano, como ella.",
+     "options": [
+      "tendría",
+      "tendré",
+      "tenería"
+     ],
+     "right": "tendría",
+     "whyOpt": {
+      "tendría": "tendría = would have, would hold: the short stem tendr plus ía. Look: she holds her hat in her hand.",
+      "tendré": "tendré is the future (I will hold); for would: tendría.",
+      "tenería": "tenería does not exist: tener uses the short stem tendr: tendría."
+     },
+     "verb": "tener",
+     "tense": "cond",
+     "qAudio": "juego/m09-guia-m7-q2.mp3",
+     "aAudio": "juego/m09-guia-m7-a2.mp3",
+     "forms": {
+      "verb": "tener",
+      "tense": "conditional",
+      "title": "tener · would (condicional)",
+      "rows": [
+       [
+        "yo",
+        "<b>tendr</b>ía"
+       ],
+       [
+        "tú",
+        "<b>tendr</b>ías"
+       ],
+       [
+        "él / ella / usted",
+        "<b>tendr</b>ía"
+       ],
+       [
+        "nosotros / nosotras",
+        "<b>tendr</b>íamos"
+       ],
+       [
+        "ellos / ellas / ustedes",
+        "<b>tendr</b>ían"
+       ]
+      ],
+      "note": "Irregular stem tendr-, with the regular endings. The future and the conditional share it (Módulos 6 and 7)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Te gustaría ir a Valencia?",
+     "qEn": "Would you like to go to Valencia?",
+     "frame": "Sí, me [___] ir a Valencia.",
+     "answer": "Sí, me gustaría ir a Valencia.",
+     "options": [
+      "gustaría",
+      "gusta",
+      "gustó"
+     ],
+     "right": "gustaría",
+     "whyOpt": {
+      "gustaría": "me gustaría = I would like: the polite way to say what you want.",
+      "gusta": "me gusta is the present (I like); to answer would you like: me gustaría.",
+      "gustó": "me gustó is the preterite (I liked); to answer would you like: me gustaría."
+     },
+     "verb": "gustar",
+     "tense": "cond",
+     "qAudio": "juego/m09-guia-m7-q3.mp3",
+     "aAudio": "juego/m09-guia-m7-a3.mp3",
+     "forms": {
+      "verb": "gustar",
+      "tense": "conditional",
+      "title": "gustar · would (condicional)",
+      "rows": [
+       [
+        "me",
+        "me gust<b>aría</b>"
+       ],
+       [
+        "te",
+        "te gust<b>aría</b>"
+       ],
+       [
+        "le",
+        "le gust<b>aría</b>"
+       ],
+       [
+        "nos",
+        "nos gust<b>aría</b>"
+       ],
+       [
+        "les",
+        "les gust<b>aría</b>"
+       ]
+      ],
+      "note": "Me gustaría = I would like (Módulo 7)."
+     }
+    }
+   ]
+  },
+  {
+   "mod": 8,
+   "title": "Módulo 8 · Consejos y favores",
+   "painting": "Víctor Patricio de Landaluze, El zapateo (1800s)",
+   "grammar": "Two pronouns · te la doy, se lo doy",
+   "visitor": {
+    "name": "Chucho",
+    "model": "m06-pedro",
+    "voice": "iLBKOC6fii4qTYKJeaHK",
+    "bodyTex": "lib/people/tex/chucho-body.jpg"
+   },
+   "teach": {
+    "en": "To answer can you give me, put both pronouns before the verb: to whom first, then what. Le becomes se before lo or la.",
+    "es": "¿Me das la guitarra? Sí, te la doy.",
+    "esEn": "Will you give me the guitar? Yes, I give it to you.",
+    "say": "Two pronouns go before the verb: first to whom, then what. ¿Me das la guitarra? Sí, te la doy.",
+    "audio": "juego/m09-guia-m8-regla.mp3",
+    "video": "m09/video/lucas/lucas-m8.mp4"
+   },
+   "img": "../m09/img/cuaderno/m08.jpg",
+   "ptitle": "El zapateo",
+   "partist": "Víctor Patricio de Landaluze",
+   "pyear": "1800s",
+   "repaso": {
+    "title": "Repaso · Módulo 8 · Two pronouns together",
+    "points": [
+     "Order: the person first (<i>me, te, nos, se</i>), then the thing (<i>lo, la, los, las</i>), then the verb: <i>te lo paso</i>.",
+     "The thing pronoun matches the noun: el güiro → <i>lo</i>, la flor → <i>la</i>, los vasos → <i>los</i>, las maracas → <i>las</i>.",
+     "<i>Le</i> and <i>les</i> become <i>se</i> before lo, la, los, las: <i>se lo doy</i>.",
+     "Tú → <i>te</i>; usted, or two people → <i>se</i>."
+    ],
+    "examples": [
+     [
+      "¿Me pasas la flor? Sí, <b>te la</b> paso.",
+      "Can you pass me the flower? Yes, I pass it to you."
+     ],
+     [
+      "¿Le das el sombrero al señor? Sí, <b>se lo</b> doy.",
+      "Do you give the hat to the man? Yes, I give it to him."
+     ],
+     [
+      "¿Nos pasas los vasos? Sí, <b>se los</b> paso.",
+      "Can you pass us the glasses? Yes, I pass them to you."
+     ]
+    ]
+   },
+   "cuadro": {
+    "es": "Mira el cuadro. Es una fiesta en Cuba. Chucho quiere la guitarra, y el señor quiere su sombrero.",
+    "en": "Look at the painting. It is a party in Cuba. Chucho wants the guitar, and the man wants his hat.",
+    "video": "m09/video/lucas/lucas-m8-cuadro.mp4"
+   },
+   "ahora": {
+    "say": "¡Ahora tú! Chucho has two questions for you. Answer him in Spanish. ¡Tú puedes!",
+    "audio": "juego/m09-guia-m8-ahora.mp3"
+   },
+   "qs": [
+    {
+     "type": "tiles",
+     "q": "¡Qué bonita guitarra! ¿Me la das?",
+     "qEn": "What a pretty guitar! Will you give it to me?",
+     "answer": "Sí, te la doy.",
+     "tiles": [
+      "Sí",
+      "te",
+      "la",
+      "doy"
+     ],
+     "extras": [
+      "le",
+      "lo"
+     ],
+     "why": "te la doy: te = to you, la = la guitarra, before the verb.",
+     "whyExtras": {
+      "le": "le does not go before la: it becomes se. And here the person is tú: te la doy.",
+      "lo": "lo is for a masculine thing; la guitarra is feminine: la."
+     },
+     "verb": null,
+     "tense": null,
+     "qAudio": "juego/m09-guia-m8-q1.mp3",
+     "aAudio": "juego/m09-guia-m8-a1.mp3",
+     "forms": {
+      "verb": "two pronouns",
+      "tense": "",
+      "title": "two pronouns · who first, then what",
+      "rows": [
+       [
+        "to me",
+        "me lo, me la, me los, me las"
+       ],
+       [
+        "to you",
+        "te lo, te la, te los, te las"
+       ],
+       [
+        "to him, her, you (usted)",
+        "se lo, se la, se los, se las"
+       ],
+       [
+        "to us",
+        "nos lo, nos la, nos los, nos las"
+       ],
+       [
+        "to them",
+        "se lo, se la, se los, se las"
+       ]
+      ],
+      "note": "Le and les become se before lo, la, los, las (Módulo 8)."
+     }
+    },
+    {
+     "type": "choose",
+     "q": "¿Le das el sombrero al señor?",
+     "qEn": "Will you give the hat to the man?",
+     "frame": "Sí, [___] doy.",
+     "answer": "Sí, se lo doy.",
+     "options": [
+      "se lo",
+      "le lo",
+      "se la"
+     ],
+     "right": "se lo",
+     "whyOpt": {
+      "se lo": "se lo doy: le becomes se before lo, and lo = el sombrero.",
+      "le lo": "le lo is never used: le becomes se before lo: se lo.",
+      "se la": "la is for a feminine thing; el sombrero is masculine: se lo."
+     },
+     "verb": null,
+     "tense": null,
+     "qAudio": "juego/m09-guia-m8-q2.mp3",
+     "aAudio": "juego/m09-guia-m8-a2.mp3",
+     "forms": {
+      "verb": "two pronouns",
+      "tense": "",
+      "title": "two pronouns · who first, then what",
+      "rows": [
+       [
+        "to me",
+        "me lo, me la, me los, me las"
+       ],
+       [
+        "to you",
+        "te lo, te la, te los, te las"
+       ],
+       [
+        "to him, her, you (usted)",
+        "se lo, se la, se los, se las"
+       ],
+       [
+        "to us",
+        "nos lo, nos la, nos los, nos las"
+       ],
+       [
+        "to them",
+        "se lo, se la, se los, se las"
+       ]
+      ],
+      "note": "Le and les become se before lo, la, los, las (Módulo 8)."
+     }
+    }
+   ]
+  }
+ ],
+ "welcome": {
+  "say": "¡Hola! ¡Bienvenidos al museo! Today, you are the guide. Our visitors have questions about these eight paintings, and I'll help you answer them in Spanish. ¡Vamos!",
+  "video": "m09/video/lucas/lucas-welcome.mp4",
+  "audio": "juego/m09-guia-welcome.mp3"
+ },
+ "guideCredit": "Lucas on video: animated from his course portrait with ElevenLabs (Creatify Aurora), voice Marcos. Visitors and Lucas in 3D: Microsoft Rocketbox avatars (MIT). Visitor voices: ElevenLabs."
+}

@@ -1,0 +1,6 @@
+Martina + Lucas museum clips for 9.07 (made 2026-12-11, ElevenLabs flow 2Sz00qm5isZWqRjq7b44).
+Lucas: the real Lucas (consent given); identity from the 9.07 guide portrait (lucas-guide/guide1.jpg, "Version 1").
+Martina: the course's orange tabby (white muzzle, chest and paws, yellow bee bandana), from David's wallpaper picture (consent given).
+Start frames: gemini-3-pro-image (bienvenida 2,436; mirando, bravo, final 3,045 each) = 11,571 credits.
+Videos: veo-3.1-fast-generate-001, 8 s, 1080p, no audio, start frame = end frame (loops): 4 x 4,848 = 19,392 credits.
+Total: 30,963 credits. Web files: 1280x720 H.264, no audio track, faststart; poster = first frame.

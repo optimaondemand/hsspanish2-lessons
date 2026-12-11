@@ -1,0 +1,5 @@
+Music for "El cuaderno completo" (Sp2 S2 9.07, 3D):
+- musica.mp3: original calm Spanish/Latin American classical guitar instrumental, two takes crossfaded, generated with ElevenLabs (eleven_music_v2_5) for this course, 2026-12-11. AI-generated.
+- vida.mp3 (painting comes alive shimmer), papel.mp3 (paper card): sound effects generated with ElevenLabs (text to sound v2), 2026-12-11. AI-generated.
+aplauso.mp3: applause, ElevenLabs sound effects (eleven_text_to_sound_v2), 2026-12-11, layered x3.
+musica.mp3 (2026-12-11, later): now ~11.4 min, five soft pieces crossfaded: the original guitar takes + solo guitar with cello, piano and guitar habanera, string quartet romance, guitar with quena and harp. ElevenLabs eleven_music_v2_5, AI-generated, no vocals.
