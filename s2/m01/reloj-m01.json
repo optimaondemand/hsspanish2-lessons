@@ -1,0 +1,306 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 1 · present, preterite",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "ir": {
+   "present": [
+    "voy",
+    "vas",
+    "va",
+    "vamos",
+    "van"
+   ],
+   "preterite": [
+    "fui",
+    "fuiste",
+    "fue",
+    "fuimos",
+    "fueron"
+   ]
+  },
+  "hacer": {
+   "present": [
+    "hago",
+    "haces",
+    "hace",
+    "hacemos",
+    "hacen"
+   ],
+   "preterite": [
+    "hice",
+    "hiciste",
+    "hizo",
+    "hicimos",
+    "hicieron"
+   ]
+  },
+  "dar": {
+   "present": [
+    "doy",
+    "das",
+    "da",
+    "damos",
+    "dan"
+   ],
+   "preterite": [
+    "di",
+    "diste",
+    "dio",
+    "dimos",
+    "dieron"
+   ]
+  },
+  "leer": {
+   "present": [
+    "leo",
+    "lees",
+    "lee",
+    "leemos",
+    "leen"
+   ],
+   "preterite": [
+    "leí",
+    "leíste",
+    "leyó",
+    "leímos",
+    "leyeron"
+   ]
+  },
+  "pedir": {
+   "present": [
+    "pido",
+    "pides",
+    "pide",
+    "pedimos",
+    "piden"
+   ],
+   "preterite": [
+    "pedí",
+    "pediste",
+    "pidió",
+    "pedimos",
+    "pidieron"
+   ]
+  },
+  "dormir": {
+   "present": [
+    "duermo",
+    "duermes",
+    "duerme",
+    "dormimos",
+    "duermen"
+   ],
+   "preterite": [
+    "dormí",
+    "dormiste",
+    "durmió",
+    "dormimos",
+    "durmieron"
+   ]
+  },
+  "preferir": {
+   "present": [
+    "prefiero",
+    "prefieres",
+    "prefiere",
+    "preferimos",
+    "prefieren"
+   ],
+   "preterite": [
+    "preferí",
+    "preferiste",
+    "prefirió",
+    "preferimos",
+    "prefirieron"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer yo ___ a la escuela.",
+   "verb": "ir",
+   "tense": "preterite",
+   "p": 0,
+   "en": "Yesterday I went to school.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m01/ir-preterite-0.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Todos los días…",
+   "zone": "ahora",
+   "s": "Todos los días nosotros ___ a la escuela.",
+   "verb": "ir",
+   "tense": "present",
+   "p": 3,
+   "en": "Every day we go to school.",
+   "why": "Todos los días = every day: a habit now.",
+   "hint": "Every day, now: a present habit.",
+   "audio": "formas/m01/ir-present-3.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy mi abuela ___ la comida.",
+   "verb": "hacer",
+   "tense": "present",
+   "p": 2,
+   "en": "Today my grandmother makes the food.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m01/hacer-present-2.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Anoche…",
+   "zone": "antes",
+   "s": "Anoche tú ___ la tarea.",
+   "verb": "hacer",
+   "tense": "preterite",
+   "p": 1,
+   "en": "Last night you did the homework.",
+   "why": "Anoche = last night: one finished action.",
+   "hint": "Anoche = last night: finished, in the past.",
+   "audio": "formas/m01/hacer-preterite-1.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "La semana pasada…",
+   "zone": "antes",
+   "s": "La semana pasada yo le ___ un regalo a mi tía.",
+   "verb": "dar",
+   "tense": "preterite",
+   "p": 0,
+   "en": "Last week I gave my aunt a present.",
+   "why": "La semana pasada = last week: finished.",
+   "hint": "Pasada = last: the action is over.",
+   "audio": "formas/m01/dar-preterite-0.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Siempre…",
+   "zone": "ahora",
+   "s": "Siempre mi bisabuelo me ___ una moneda.",
+   "verb": "dar",
+   "tense": "present",
+   "p": 2,
+   "en": "My great-grandfather always gives me a coin.",
+   "why": "Siempre = always, today: a habit now.",
+   "hint": "Siempre here = always, nowadays: a present habit.",
+   "audio": "formas/m01/dar-present-2.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Normalmente…",
+   "zone": "ahora",
+   "s": "Normalmente yo ___ un libro antes de dormir.",
+   "verb": "leer",
+   "tense": "present",
+   "p": 0,
+   "en": "Normally I read a book before sleeping.",
+   "why": "Normalmente = usually, today: a habit now.",
+   "hint": "Normalmente = usually: a habit in the present.",
+   "audio": "formas/m01/leer-present-0.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "El año pasado…",
+   "zone": "antes",
+   "s": "El año pasado mis primos ___ el libro del bisabuelo.",
+   "verb": "leer",
+   "tense": "preterite",
+   "p": 4,
+   "en": "Last year my cousins read great-grandfather's book.",
+   "why": "El año pasado = last year: finished.",
+   "hint": "Pasado = last: the action is over.",
+   "audio": "formas/m01/leer-preterite-5.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "El fin de semana pasado…",
+   "zone": "antes",
+   "s": "El fin de semana pasado mi hermana ___ pizza.",
+   "verb": "pedir",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Last weekend my sister ordered pizza.",
+   "why": "Last weekend: finished.",
+   "hint": "Pasado = last: the action is over.",
+   "audio": "formas/m01/pedir-preterite-2.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Todos los días…",
+   "zone": "ahora",
+   "s": "Todos los días ellos ___ ocho horas.",
+   "verb": "dormir",
+   "tense": "present",
+   "p": 4,
+   "en": "Every day they sleep eight hours.",
+   "why": "Todos los días = every day: a habit now.",
+   "hint": "Every day, now: a present habit.",
+   "audio": "formas/m01/dormir-present-5.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Anoche…",
+   "zone": "antes",
+   "s": "Anoche mi abuelo no ___ bien.",
+   "verb": "dormir",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Last night my grandfather didn't sleep well.",
+   "why": "Anoche = last night: one finished action.",
+   "hint": "Anoche = last night: finished, in the past.",
+   "audio": "formas/m01/dormir-preterite-2.mp3",
+   "ask": "Is this happening now, or did it already happen and finish? Now → present; finished in the past → preterite."
+  },
+  {
+   "clue": "Normalmente…",
+   "zone": "ahora",
+   "s": "Normalmente yo ___ el chocolate.",
+   "verb": "preferir",
+   "tense": "present",
+   "p": 0,
+   "en": "Normally I prefer chocolate.",
+   "why": "Normalmente = usually, today: a habit now.",
+   "hint": "Normalmente = usually: a habit in the present.",
+   "audio": "formas/m01/preferir-present-0.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; finished in the past → preterite."
+  }
+ ],
+ "gloss": {
+  "ir": "to go",
+  "hacer": "to do, to make",
+  "dar": "to give",
+  "leer": "to read",
+  "pedir": "to ask for, to order",
+  "dormir": "to sleep",
+  "preferir": "to prefer"
+ }
+}

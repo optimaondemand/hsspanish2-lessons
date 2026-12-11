@@ -1,0 +1,101 @@
+[
+ {
+  "slug": "abanico",
+  "word": "el abanico",
+  "title": "Abanico hueso, español, con espejo retrovisor (Spanish bone fan, c. 1850, museum photo)",
+  "author": "Roberto Fiadone",
+  "date": "2017-11-26 16:12:07",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Abanico_hueso,_espa%C3%B1ol,_con_espejo_retrovisor.jpg"
+ },
+ {
+  "slug": "barco",
+  "word": "el barco",
+  "title": "Joaquín Sorolla - Barcas en la Playa, Valencia (1894)",
+  "author": "Joaquín Sorolla",
+  "date": "1894",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_-_Barcas_en_la_Playa,_Valencia_(1894).jpg"
+ },
+ {
+  "slug": "estacion-de-tren",
+  "word": "la estación de tren",
+  "title": "Valencia- Estación del Norte (25016382220)",
+  "author": "Jorge Franganillo from Barcelona, Spain",
+  "date": "2016-02-13 16:24",
+  "license": "CC BY 2.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Valencia-_Estaci%C3%B3n_del_Norte_(25016382220).jpg"
+ },
+ {
+  "slug": "orilla",
+  "word": "la orilla",
+  "title": "Joaquín Sorolla - Buscando Mariscos, Playa de Valencia",
+  "author": "Joaquín Sorolla",
+  "date": "1907",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_-_Buscando_Mariscos,_Playa_de_Valencia.jpg"
+ },
+ {
+  "slug": "pescador",
+  "word": "el pescador / la pescadora",
+  "title": "Joaquín Sorolla y Bastida - Los pescadores valencianos (1895)",
+  "author": "Joaquín Sorolla",
+  "date": "1895",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Los_pescadores_valencianos_(1895).jpg"
+ },
+ {
+  "slug": "sombrilla",
+  "word": "la sombrilla",
+  "title": "Joaquín Sorolla y Bastida - Playa Valencia (1906)",
+  "author": "Joaquín Sorolla",
+  "date": "1906",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Playa_Valencia_(1906).jpg"
+ },
+ {
+  "slug": "tren",
+  "word": "el tren",
+  "title": "Antigua locomotora de vapor “Pucheta”, año 1887. Estación de Delicias, Museo del Ferrocarril de Madrid. España",
+  "author": "CARLOS TEIXIDOR CADENAS",
+  "date": "2021-02-19 09:56:23",
+  "license": "CC BY-SA 4.0",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Antigua_locomotora_de_vapor_%E2%80%9CPucheta%E2%80%9D,_a%C3%B1o_1887._Estaci%C3%B3n_de_Delicias,_Museo_del_Ferrocarril_de_Madrid._Espa%C3%B1a.jpg"
+ },
+ {
+  "slug": "vela",
+  "word": "la vela",
+  "title": "Joaquín Sorolla - Playa de Valencia (1910)",
+  "author": "Joaquín Sorolla",
+  "date": "1910",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_-_Playa_de_Valencia_(1910).jpg"
+ },
+ {
+  "slug": "sorolla-banda",
+  "word": "",
+  "title": "Paseo a orillas del mar (Strolling along the Seashore), Museo Sorolla, Madrid",
+  "author": "Joaquín Sorolla",
+  "date": "1909",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg"
+ },
+ {
+  "slug": "sorolla-paseo",
+  "word": "",
+  "title": "Paseo a orillas del mar (Strolling along the Seashore), Museo Sorolla, Madrid",
+  "author": "Joaquín Sorolla",
+  "date": "1909",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Joaqu%C3%ADn_Sorolla_y_Bastida_-_Strolling_along_the_Seashore_-_Google_Art_Project.jpg"
+ },
+ {
+  "slug": "mapa-ferrocarriles",
+  "word": "",
+  "title": "Mapa de los ferrocarriles de la Península Ibérica (Baedeker, Espagne et Portugal, 1908)",
+  "author": "Karl Baedeker (ed.); engraved and printed by Wagner & Debes, Leipzig",
+  "date": "1908",
+  "license": "Public domain",
+  "source_url": "https://commons.wikimedia.org/wiki/File:Railway_map_Spain_1908.jpg"
+ }
+]

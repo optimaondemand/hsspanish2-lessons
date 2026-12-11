@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lesson 7.05 · Lo que haría yo · Spanish 2</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet"><style>
+:root{--ink:#3b2a1a;--sepia:#6b5137;--terra:#a5482b;--teal:#2f6f73;--paper:#f6eedb;--paper2:#fbf6ea;--leather:#5a3a25;
+--rule:#d9c9a6;--muted:#6b5d4a;--tape:rgba(226,208,150,.85);--green:#2A9D5C;--serif:Garamond,'Palatino Linotype','Book Antiqua',Georgia,serif;
+--hand:'Caveat','Segoe Print','Bradley Hand',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc9;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);background-image:radial-gradient(ellipse at 12% 6%,rgba(47,111,115,.07),transparent 40%),radial-gradient(ellipse at 90% 30%,rgba(165,72,43,.06),transparent 45%);box-shadow:0 0 0 1px #d8c8a4,0 8px 30px rgba(59,42,26,.18)}
+.band{background:var(--leather);color:#f3e6cc;display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px dashed rgba(243,230,204,.35);position:relative}
+.band img{width:38px;height:38px}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.8;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.9}
+.hero{position:relative}
+.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.95)}
+.hero .tape{position:absolute;width:120px;height:30px;background:var(--tape);top:-10px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.hero .tape.l{left:40px}.hero .tape.r{right:40px;transform:rotate(5deg)}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(59,42,26,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+.titlecard h1{font-family:var(--serif);font-size:44px;line-height:1.1;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;gap:0;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--serif);font-size:30px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--hand);font-size:28px;color:var(--terra);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}
+.card p{margin:8px 0}
+.wash{background:linear-gradient(100deg,rgba(47,111,115,.10),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+ul.goals{margin:6px 0 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:#efe3c6;border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--sepia);margin-left:8px;vertical-align:middle}
+/* guides */
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}
+.guide img{flex:0 0 auto;height:170px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:18px;padding:14px 18px;font-size:18px;box-shadow:2px 3px 0 rgba(107,81,55,.25);margin-bottom:24px}
+.bubble:after{content:'';position:absolute;left:-14px;bottom:18px;border:7px solid transparent;border-right-color:var(--sepia)}
+.bubble .who{font-family:var(--hand);font-size:24px;color:var(--terra);display:block;line-height:1}
+.tip{display:flex;gap:14px;align-items:center;background:#fffaf0;border:2px dashed #e2c27a;border-radius:14px;padding:12px 16px;margin:20px 0}
+.tip img{height:96px;flex:0 0 auto}
+.tip .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.say,.listen{font-size:20px;background:#fff;border:1px solid var(--rule);border-radius:999px;width:40px;height:40px;cursor:pointer;vertical-align:middle}
+.say.playing,.listen.playing{background:#dff0ea;border-color:var(--teal)}
+.listen{width:auto;height:auto;padding:4px 12px;font-size:15px}
+/* sketchbook table */
+.tablewrap{overflow-x:auto}
+table.vt{border-collapse:collapse;width:100%;font-size:18px;background:#fffdf7}
+table.vt th{background:#efe3c6;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sepia);padding:10px 12px;text-align:left;border-bottom:2px solid var(--rule)}
+table.vt td{padding:10px 12px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.vt .pic{width:256px}
+table.vt .pic img{display:block;width:240px;height:180px;object-fit:cover;border:6px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+table.vt .pic small{display:block;font-size:11.5px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:6px}
+table.vt .es{font-size:22px;font-weight:bold;color:var(--ink)}
+table.vt .en{font-size:18px;font-weight:600;color:#2d2a26}
+table.vt .ex{font-size:17px}
+table.vt .ex i{display:block;color:var(--muted);font-size:15px}
+/* choice checks (optima-widget) */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer}
+.widget-options button:hover{border-color:var(--teal)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+.culture{background:linear-gradient(100deg,rgba(165,72,43,.10),rgba(165,72,43,.02) 60%,transparent);border-left:5px solid var(--terra)}
+.framed{float:right;width:300px;margin:4px 0 12px 20px;background:#fff;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(0,0,0,.2);transform:rotate(1.2deg)}
+.framed img{display:block;width:100%}.framed small{display:block;font-size:12px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:5px}
+.clear{clear:both}
+/* before you leave (David 2026-12-07 big two-step box) */
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px;box-shadow:0 4px 14px rgba(26,107,61,.15)}
+.leave h3{font-size:28px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .shot{margin:12px 0 4px;display:inline-block;position:relative;padding:10px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px}
+.leave .shot img{display:block;width:440px;max-width:100%;height:auto}
+.leave .ring{position:absolute;left:calc(14px + 1%);top:6px;width:calc(62% - 6px);height:calc(100% - 12px);border:4px solid #d62828;border-radius:12px;animation:lp 1.4s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.04)}}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px;animation:lb 1.2s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.leave .lucasok{float:right;height:150px;margin:-10px 0 0 12px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:16px 18px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.lnote>img{height:150px;flex:0 0 auto}
+.lnote .who{font-family:var(--hand);font-size:26px;color:var(--teal);display:block;line-height:1}
+.lnote h3{font-family:var(--serif);font-size:24px;margin:2px 0 8px}
+.lnote table{border-collapse:collapse;font-size:19px;margin:8px 0;background:#fff;width:100%}
+.lnote th{background:#e6f0ef;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;text-align:left}
+.lnote td{padding:8px 12px;border-bottom:1px solid #eadfc4}
+.lnote td b{color:var(--terra)}
+.dicho{display:flex;gap:14px;align-items:center;background:linear-gradient(100deg,#fff6e0,#fffaf0);border:2px solid #e2c27a;border-radius:14px;padding:12px 16px;margin:22px 0}
+.dicho img{height:110px;flex:0 0 auto}
+.dicho .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.dicho .es{font-family:var(--serif);font-size:26px;font-style:italic;font-weight:bold;color:var(--ink);display:block;margin:2px 0}
+.dicho .en{font-size:17px;color:#2d2a26}
+
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:12px 16px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.forms-panel.show{display:block}
+.forms-panel h4{font-family:var(--serif);font-size:21px;margin:0 0 6px}
+.forms-panel table{border-collapse:collapse;font-size:19px;background:#fff}
+.forms-panel td{padding:6px 14px;border-bottom:1px solid #eadfc4}.forms-panel td:first-child{color:var(--muted);font-size:16px}
+.forms-panel td b{color:var(--terra)}.forms-panel p{margin:8px 0 0;font-size:16px}
+</style><script defer src="../../shared/read-aloud/read-aloud.js?target=es"></script><style>
+.lnote td .say{width:34px;height:34px;font-size:16px}
+.lnote .forms td:first-child{color:var(--muted);width:42%}
+.lnote .forms td.f{font-size:21px;font-weight:bold}
+.mw-acc{margin:8px 0 6px;background:#fffdf7;border:1px dashed #c9b58a;border-radius:8px;padding:6px 12px 8px;max-width:560px}
+.mw-acc span{display:block;font-size:13px;color:var(--muted);font-style:italic}
+.mw-acc button{min-width:36px;font-size:19px;padding:3px 8px;margin:4px 4px 0 0;border:1px solid var(--rule);border-bottom:2px solid #c7922c;background:#fff;border-radius:6px;cursor:pointer;color:var(--ink)}
+.mw-acc button:hover{border-color:var(--teal)}
+ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}
+ol.typed li{margin:6px 0}
+ol.typed textarea{width:170px;max-width:100%;font:inherit;font-size:18px;padding:2px 8px;margin-left:8px;border:1px solid #9aa6b2;border-radius:4px;vertical-align:middle;resize:none;height:36px}
+.reveal-btn{background:var(--leather);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit}
+.reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}
+.reveal-body.show{display:block}
+.dlg{margin:10px 0;border:1px solid var(--rule);background:#fffdf7;border-radius:6px;padding:8px 14px}
+.dlg p{margin:0;padding:10px 0;font-size:19px;line-height:1.6;border-top:2px solid var(--rule)}.dlg p:first-child{border-top:0}.dlg .sp{display:inline-block;min-width:118px;font:700 17px "Segoe UI",Arial,sans-serif;color:#fff;background:var(--terra);border-radius:14px;padding:3px 12px;margin-right:12px;text-align:center;letter-spacing:.02em}
+.reading{font-family:var(--serif);font-size:23px;line-height:1.75;background:#fffdf7;border:1px solid var(--rule);border-radius:4px;padding:14px 20px;margin:8px 0}
+.speaker{display:block;width:fit-content;margin:30px 0 8px;padding:4px 16px;border-radius:16px;background:var(--terra);color:#fff;font:700 19px "Segoe UI",Arial,sans-serif;letter-spacing:.02em;position:relative}.speaker:first-child{margin-top:4px}.sp.c1,.speaker.c1{background:#a5482b}.sp.c2,.speaker.c2{background:#2f6f73}.sp.c3,.speaker.c3{background:#2b5d9b}.sp.c4,.speaker.c4{background:#6b4a8a}.sp.c5,.speaker.c5{background:#4f7a2e}.lectura:has(+ .speaker){position:relative}.lectura:has(+ .speaker)::after{content:"";position:absolute;left:0;right:0;bottom:-17px;border-top:2px solid var(--rule)}
+.assess{background:#fffdf7;border:1px solid var(--rule);border-top:5px solid var(--terra);border-radius:6px;padding:16px 20px;margin:16px 0}
+.assess h3{font-family:var(--serif);font-size:26px;margin:0 0 6px}
+.btn-canvas{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:bold;font-size:18px;padding:10px 20px;border-radius:8px;margin-top:8px}
+.btn-canvas:hover{background:#245a5d}
+table.rub{border-collapse:collapse;width:100%;font-size:17px;background:#fff;margin:8px 0}
+table.rub th{background:#efe3c6;color:var(--sepia);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;text-align:left}
+table.rub td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:top}
+table.rub td:first-child{font-weight:bold;width:22%}
+.virtue{background:linear-gradient(100deg,rgba(47,111,115,.12),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 12px 4px 6px;font-size:18px}
+.chips .say{width:32px;height:32px;font-size:15px;margin-right:4px}
+</style></head>
+<body>
+<div class="page">
+<div class="band" data-ra-skip><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Spanish 2 · Semester 2<br>Módulo 7 · Lo que haría yo</span></div>
+<div class="hero" data-ra-skip><img class="paint" src="img/sorolla-banda.jpg" alt="Two women in long white dresses walk on the sand by the sea; one holds a white parasol, and the wind moves their veils"><span class="tape l"></span><span class="tape r"></span></div>
+<div class="titlecard"><div class="kick">Spanish 2 · Módulo 7 · Lo que haría yo (What I would do)</div><h1>En tu lugar…</h1><div class="sub">Write an email of advice · Lesson 7.05 · Day 5 of 8 · about 50 minutes</div></div>
+<div class="caption">El cuaderno de viaje, página 7: Joaquín Sorolla, <i>Paseo a orillas del mar</i> (A walk by the sea), 1909, Museo Sorolla, Madrid (public domain). His wife Clotilde and their daughter María walk on the beach at Valencia.</div>
+<div class="info"><div><span class="l">Quarter / Module</span><span class="v">Q4 · Módulo 7</span></div><div><span class="l">Lesson</span><span class="v">Lesson 7.05 · Day 5 of 8</span></div><div><span class="l">Topic</span><span class="v">Guided writing · the stressed í · el paseo y la cortesía · Giner de los Ríos</span></div><div><span class="l">Country</span><span class="v">España</span></div></div>
+<main>
+<div class="guide"><img src="../img/guides/lucas-hola.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>¡Hola! Hoy escribes un correo con consejos para un amigo. ¿Qué harías tú en España?<br><span style="font-size:16px;color:#6b5d4a">(Hi! Today you write an email with advice for a friend. What would you do in Spain?)</span> <button class="listen" data-audio="guias/lucas-m07-hola-5.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<section class="card wash"><span class="kick">Today's focus</span><p class="focus">Today you put the module together: you <b>write</b> an email of advice to a friend who will visit Spain. You also practice a sound, learn about the evening <i>paseo</i>, and meet a teacher known for his courtesy.</p><p><b>By the end of this lesson you will be able to…</b></p><ul class="goals"><li>say the stressed <b>í</b> of the conditional (<i>ha-rí-a, po-drí-a, gus-ta-rí-a</i>);</li><li>hear the Spain <i>c</i> and <i>z</i> sound (<i>Valencia, gracias, Zaragoza</i>);</li><li>write an email of advice with the conditional, <i>deberías</i> and a polite request, with a word key and a checker.</li></ul></section>
+<section class="card "><span class="kick">Pronunciación</span><h2><span class="num">I</span>The stressed í, and the Spain c and z</h2><p>In the conditional, the voice leans on the <b>í</b>, and the <b>í</b> and the <b>a</b> are two separate syllables. Click 🔊 and say each one right after the voice. The bold syllable is the strong one.</p><div class="chips" lang="es"><span><button class="say" data-audio="pron/m07-haria.mp3" aria-label="Listen">🔊</button>ha-<b>rí</b>-a</span><span><button class="say" data-audio="pron/m07-podria.mp3" aria-label="Listen">🔊</button>po-<b>drí</b>-a</span><span><button class="say" data-audio="pron/m07-me-gustaria.mp3" aria-label="Listen">🔊</button>me gus-ta-<b>rí</b>-a</span><span><button class="say" data-audio="pron/m07-viajariamos.mp3" aria-label="Listen">🔊</button>via-ja-<b>rí</b>-a-mos</span><span><button class="say" data-audio="pron/m07-tendrian.mp3" aria-label="Listen">🔊</button>ten-<b>drí</b>-an</span></div><div class="tip"><img src="../img/guides/martina-consejo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span>Don't say <i>ha-ria</i> in two syllables, like “Maria” in English. Say three: <i>ha-rí-a</i>. The accent mark tells you to! <button class="listen" data-audio="guias/martina-m07-tip-705a.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<p style="margin-top:14px"><b>Listen:</b> in most of Spain, <b>c</b> before <i>e</i> or <i>i</i>, and every <b>z</b>, sound like the “th” in English “think.” In Latin America they sound like “s.” Both are correct Spanish; you do not need to copy it, just recognize it.</p><div class="chips" lang="es"><span><button class="say" data-audio="pron/m07-valencia.mp3" aria-label="Listen">🔊</button>Valencia</span><span><button class="say" data-audio="pron/m07-gracias.mp3" aria-label="Listen">🔊</button>gracias</span><span><button class="say" data-audio="pron/m07-zaragoza.mp3" aria-label="Listen">🔊</button>Zaragoza</span><span><button class="say" data-audio="pron/m07-la-plaza.mp3" aria-label="Listen">🔊</button>la plaza</span><span><button class="say" data-audio="pron/m07-cerca.mp3" aria-label="Listen">🔊</button>cerca</span></div><div class="optima-widget ow-eval" data-why="ella haría: three syllables, ha-rí-a, would." data-hint="Listen to the end: -rá or -rí-a?"><div class="widget-kicker">Escucha · 1</div><div class="widget-question"><button class="say" data-audio="gram/m07-ella-haria-un-dibujo.mp3" aria-label="Listen">🔊</button> Which form do you hear?</div><div class="widget-options"><button data-correct="false">hará</button><button data-correct="true">haría</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+<div class="optima-widget ow-eval" data-why="tendríamos: would have, with the í." data-hint="Listen for the í before -amos."><div class="widget-kicker">Escucha · 2</div><div class="widget-question"><button class="say" data-audio="gram/m07-tendriamos-que-trabajar.mp3" aria-label="Listen">🔊</button> Which form do you hear?</div><div class="widget-options"><button data-correct="true">tendríamos</button><button data-correct="false">tendremos</button></div><div class="widget-feedback" aria-live="polite"></div><button class="widget-reset">Try again</button></div>
+</section>
+<section class="card "><span class="kick">El modelo de Lucas</span><h2><span class="num">II</span>An email of advice</h2><div class="guide"><img src="../img/guides/lucas-lee.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>Here is my email to my friend Sara. Look at my plan: advice, what I would do, and one polite request. <button class="listen" data-audio="modelo/m07-705-lucas.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<ol class="goals" lang="es" style="font-size:20px"><li>Hola, Sara: ¡Qué bien que vas a Valencia!<br><span style="font-size:15px;color:#6b5d4a" lang="en">Hi, Sara! How great that you are going to Valencia!</span></li><li>En tu lugar, yo reservaría el billete de tren temprano.<br><span style="font-size:15px;color:#6b5d4a" lang="en">If I were you, I would book the train ticket early.</span></li><li>Elegiría un hotel pequeño cerca de la playa.<br><span style="font-size:15px;color:#6b5d4a" lang="en">I would choose a small hotel near the beach.</span></li><li>Deberías llevar el traje de baño y un abanico.<br><span style="font-size:15px;color:#6b5d4a" lang="en">You should take your swimsuit and a fan.</span></li><li>Un día, saldría temprano y daría un paseo por la orilla.<br><span style="font-size:15px;color:#6b5d4a" lang="en">One day, I would leave early and take a walk along the shore.</span></li><li>¿Me podrías mandar una tarjeta postal? Un abrazo, Lucas.<br><span style="font-size:15px;color:#6b5d4a" lang="en">Could you send me a postcard? A hug, Lucas.</span></li></ol><p>His plan: a <b>greeting</b> (1), <b>en tu lugar</b> + what he would do (2, 3), <b>deberías</b> (4), a <b>short-stem</b> verb (5: <i>saldría</i>), and a <b>polite request</b> to end (6).</p></section>
+<section class="card "><span class="kick">A escribir</span><h2><span class="num">III</span>En tu lugar…</h2><p>Your friend will visit Spain. Write an <b>email of advice</b> in five or six sentences, real or invented. Follow Lucas's plan:</p><ol class="goals"><li>A <b>greeting</b>: <i>Hola, …:</i></li><li>What <b>you</b> would do in their place: <i>En tu lugar, yo reservaría…</i></li><li>Where you would go and what you would see or eat: <i>Elegiría…, Visitaría…, Comería…</i></li><li><b>Advice</b>: <i>Deberías llevar…</i></li><li>One <b>short-stem</b> verb: <i>Un día, saldría… / haría… / tendrías que…</i></li><li>A <b>polite request</b> or a wish to end: <i>¿Me podrías mandar una tarjeta postal? / Me gustaría…</i></li></ol><div class="borrador" data-borrador="{&quot;id&quot;: &quot;l7-05-correo&quot;, &quot;label&quot;: &quot;En tu lugar… · an email of advice (7.05)&quot;, &quot;keyClick&quot;: true, &quot;checkLabel&quot;: &quot;Check my email&quot;, &quot;kicker&quot;: &quot;✎ WRITE IT HERE · five or six sentences in Spanish, then press Check&quot;, &quot;intro&quot;: &quot;Your friend will visit Spain. Click a starter to drop it in, or click a word in the key.&quot;, &quot;starters&quot;: [&quot;Hola, …:&quot;, &quot;En tu lugar, yo…&quot;, &quot;Elegiría…&quot;, &quot;Deberías llevar…&quot;, &quot;Un día, saldría…&quot;, &quot;¿Me podrías…?&quot;, &quot;Me gustaría…&quot;, &quot;Un abrazo,&quot;], &quot;require&quot;: [{&quot;re&quot;: &quot;en tu lugar&quot;, &quot;min&quot;: 1, &quot;label&quot;: &quot;1 · &lt;em&gt;en tu lugar&lt;/em&gt; (if I were you)&quot;}, {&quot;re&quot;: &quot;(^|[\\s¿¡])(?!(?:maría|maria|historia|sería)(?=\\s|$|[.,;:!?¿¡»]))([a-zñáéíóú]+r(?:ía|ías|íamos|ían|ia|ias|iamos|ian))(?=\\s|$|[.,;:!?¿¡»])&quot;, &quot;min&quot;: 4, &quot;distinct&quot;: true, &quot;label&quot;: &quot;2 · four different verbs in the conditional (&lt;em&gt;reservaría, elegiría…&lt;/em&gt;)&quot;}, {&quot;re&quot;: &quot;(^|[\\s¿¡])(tendr|saldr|pondr|vendr|podr|sabr|querr|har|dir)(ía|ías|íamos|ían|ia|ias|iamos|ian)(?=\\s|$|[.,;:!?¿¡»])&quot;, &quot;min&quot;: 1, &quot;label&quot;: &quot;3 · one short-stem verb (&lt;em&gt;haría, saldría, tendría, podríamos…&lt;/em&gt;)&quot;}, {&quot;re&quot;: &quot;deber[ií]as? [a-zñ]+(ar|er|ir)(?=\\s|$|[.,;:!?¿¡»])&quot;, &quot;min&quot;: 1, &quot;label&quot;: &quot;4 · advice: &lt;em&gt;deberías&lt;/em&gt; + infinitive&quot;}, {&quot;re&quot;: &quot;(podr[ií]as?|me gustar[ií]a|te gustar[ií]a)&quot;, &quot;min&quot;: 1, &quot;label&quot;: &quot;5 · a polite request or a wish (&lt;em&gt;¿Me podrías…? / Me gustaría…&lt;/em&gt;)&quot;}], &quot;rules&quot;: [{&quot;re&quot;: &quot;(^|\\s)(tener|salir|saler|poner|vener|venir|poder|saber|querer|hacer|decir)(ía|ías|íamos|ían|ia|ias|iamos|ian)(?=\\s|$|[.,;:!?¿¡»])&quot;, &quot;msg&quot;: &quot;This verb has a &lt;strong&gt;short stem&lt;/strong&gt;, the same as in the future: &lt;em&gt;tendría, saldría, pondría, vendría, podría, sabría, querría, haría, diría&lt;/em&gt;.&quot;}, {&quot;re&quot;: &quot;(^|\\s)(salir|hacer|tener)ía(?=\\s|$|[.,;:!?¿¡»])&quot;, &quot;msg&quot;: &quot;Short stem! &lt;em&gt;saldría, haría, tendría&lt;/em&gt;.&quot;}, {&quot;re&quot;: &quot;(^|[\\s¿¡])[a-zñ]+(ar|er|ir|tendr|saldr|pondr|vendr|podr|sabr|querr|har|dir)(ia|ias|iamos|ian)(?=\\s|$|[.,;:!?¿¡»])&quot;, &quot;msg&quot;: &quot;The conditional needs an accent on the &lt;strong&gt;í&lt;/strong&gt;: &lt;em&gt;viajaría, podrías, haríamos&lt;/em&gt;.&quot;}, {&quot;re&quot;: &quot;(^|\\s)me gusta (ir|ver|visitar|comer|reservar|comprar|tomar|viajar|nadar)(?=\\s|$|[.,;:!?¿¡»])&quot;, &quot;msg&quot;: &quot;For a wish, use the softer &lt;strong&gt;me gustaría&lt;/strong&gt; (I would like): &lt;em&gt;Me gustaría visitar…&lt;/em&gt;&quot;}, {&quot;re&quot;: &quot;(^|\\s)deberías? a &quot;, &quot;msg&quot;: &quot;&lt;em&gt;Deberías&lt;/em&gt; goes straight to the infinitive, with no &lt;em&gt;a&lt;/em&gt;: &lt;em&gt;Deberías llevar…&lt;/em&gt;&quot;}], &quot;ready&quot;: &quot;Ready! Read your email aloud twice. Your writing is saved in All Your Work.&quot;}"><aside class="jt-key"><h4>Word key · click to add</h4><p class="jt-dict" style="margin:4px 0 10px;font-size:14.5px;line-height:1.45;color:#5f554a">These are recommended phrases and words. <a href="../diccionario.html?upto=m07" target="_blank" rel="noopener" style="display:inline-block;margin-top:4px;font-weight:700;color:#2f6f73;background:#e6f1f0;border:1.5px solid #2f6f73;border-radius:999px;padding:3px 12px;text-decoration:none">&#128270; Find any word I&#39;ve learned</a></p><h5>Lo que haría yo</h5><ul><li><b>reservaría</b> I would book</li><li><b>elegiría</b> I would choose</li><li><b>visitaría</b> I would visit</li><li><b>tomaría</b> I would take</li><li><b>comería</b> I would eat</li><li><b>llevaría</b> I would take (along)</li><li><b>daría un paseo</b> I would take a walk</li><li><b>me bañaría</b> I would swim</li><li><b>haría</b> I would do, make</li><li><b>saldría</b> I would go out, leave</li><li><b>tendría que</b> I would have to</li><li><b>podríamos</b> we could</li></ul><h5>Consejos y cortesía</h5><ul><li><b>En tu lugar,</b> if I were you</li><li><b>deberías</b> you should</li><li><b>¿Podrías…?</b> could you…? (tú)</li><li><b>¿Me podría…?</b> could you…? (usted)</li><li><b>me gustaría</b> I would like</li><li><b>¿Te gustaría…?</b> would you like…?</li><li><b>con mucho gusto</b> gladly</li><li><b>por favor</b> please</li></ul><h5>Lugares</h5><ul><li><b>la playa</b> the beach</li><li><b>la orilla</b> the shore</li><li><b>el museo</b> the museum</li><li><b>la plaza</b> the square</li><li><b>la estación de tren</b> the train station</li><li><b>un hotel pequeño</b> a small hotel</li><li><b>Valencia</b> </li><li><b>Madrid</b> </li><li><b>Barcelona</b> </li><li><b>Sevilla</b> </li></ul><h5>Cosas</h5><ul><li><b>el traje de baño</b> the swimsuit</li><li><b>una sombrilla</b> a parasol</li><li><b>un abanico</b> a fan</li><li><b>el billete</b> the ticket</li><li><b>el tren</b> the train</li><li><b>un barco</b> a boat</li><li><b>una tarjeta postal</b> a postcard</li><li><b>un sombrero</b> a hat</li><li><b>la maleta</b> the suitcase</li></ul><h5>También</h5><ul><li><b>temprano</b> early</li><li><b>porque</b> because</li><li><b>cerca de</b> near</li><li><b>primero</b> first</li><li><b>Un abrazo,</b> a hug (to end)</li></ul></aside></div></section>
+<div class="tip"><img src="../img/guides/martina-bravo.png" alt="Martina the cat"><div><span class="who">Martina says</span>Advice, wishes, and a polite request, all in Spanish. You would be a great travel guide! ¡Muy bien! <button class="listen" data-audio="guias/martina-m07-animo-705.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card culture"><span class="kick">Cultura</span><h2><span class="num">IV</span>El paseo y la cortesía</h2><p>In Spain, on summer evenings, whole families go out for <b>el paseo</b>: a slow walk by the sea or through the plaza, to see friends and be seen. Sorolla painted many such walks on the beach at Valencia. Nobody hurries: the point is to be together.</p><p>Everyday <b>courtesy</b> goes with it. When you walk into a small shop, you greet everyone: <i>¡Buenos días!</i> When you need to pass someone, you say <i>con permiso</i>; if you bump into someone, <i>perdón</i>. With older people and strangers, many Spaniards use <b>usted</b>. And when someone asks a favor, the warm answer is <i>¡con mucho gusto!</i></p><p>Think about it: how do people show courtesy where <b>you</b> live?</p></section>
+<section class="card virtue"><span class="kick">Virtud · Courtesy</span><h2><span class="num">V</span>Francisco Giner de los Ríos, teacher</h2><figure class="framed"><img src="img/giner-retrato.jpg" alt="Sorolla's portrait of Francisco Giner de los Ríos, an old man with a white beard"><small>Joaquín Sorolla, <i>Francisco Giner por Sorolla en 1908</i>, 1908</small></figure><p><b>Francisco Giner de los Ríos</b> (1839 to 1915) was born in Ronda, in the south of Spain, and became a professor at the University of Madrid. In 1868 he lost his post because he stood by other professors who had been removed, and he would not teach to fit an official rule. In <b>1876</b> he and his friends opened a new school in Madrid, the <b>Institución Libre de Enseñanza</b> (the Free Institution of Teaching).</p><p>His school was different. The idea was “not to teach things, but to teach how to do them.” Students kept their own notes, wrote and drew; there were no exams to memorize for, and teachers followed each student closely. They also learned on <b>trips</b>: one famous trip crossed the mountains of the Sierra de Guadarrama, near Madrid.</p><p>Giner wanted every student to be known and followed as a person, not only graded. <b>Courtesy</b> means treating every person with respect, in words and in actions, even when nobody makes you. Sorolla, the painter of this module, painted his portrait in 1908.</p><div class="clear"></div></section>
+<div class="dicho"><img src="../img/guides/martina-mira.png" alt="Martina the cat"><div><span class="who">Martina's dicho of the day</span><span class="es">«Lo cortés no quita lo valiente.»</span><span class="en">Being polite doesn't make you any less brave. Courtesy is not weakness. Giner de los Ríos was both kind and brave.</span> <button class="listen" data-audio="guias/martina-m07-dicho-705.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">What's next</span><h2>Mañana</h2><p>Next lesson: the <b>assessment hub</b>. You review, then take the Vocabulary Check and Lengua en acción.</p><p>Your four assessments for this module (Vocabulary Check, Lengua en acción, Tarea oral and Grammar Quiz) are listed on the Módulo 7 start page. You should complete them by the end of the module.</p></section>
+<div class="tip"><img src="../img/guides/martina-bravo.png" alt="Martina the cat"><div><span class="who">Martina says</span>Great job today! Don't forget to click <b>Mark as done</b> in Canvas. ¡Hasta luego! <button class="listen" data-audio="guias/martina-m07-adios.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<div class="markdone leave" role="region" aria-label="Before you leave"><img class="lucasok" src="../img/guides/lucas-bien.png" alt=""><h3>✅ Before you leave</h3><div class="step"><div class="n">1</div><div class="txt"><b>Read it aloud.</b> Write your email in the box above until the checker says <b>Ready</b>, then read it out loud twice.</div></div><div class="step"><div class="n">2</div><div class="txt"><b class="big">Click “Mark as done” in Canvas.</b> It is <b>not</b> on this lesson: scroll down <b>below this lesson</b>. At the <b>bottom right</b>, next to <b>Next</b>, click this button:<br><span class="shot"><img src="../../img/canvas-mark-as-done.png" alt="Canvas's Mark as done button, a grey button with an empty circle, just to the left of the Next button"><span class="ring" aria-hidden="true"></span></span><br>When the circle turns into a <b>check mark (✓ Done)</b>, Canvas has recorded this lesson.</div></div><div class="down" aria-hidden="true">▼ ▼ ▼</div></div>
+</main>
+<footer>Paintings and photographs: public domain or open licenses, via Wikimedia Commons and museum open-access collections (each credited under its picture). Sorolla banner: Museo Sorolla, Madrid, public domain. Lucas and Martina: AI-generated illustrations based on photos used with permission. Voices and sounds: ElevenLabs. Spanish 2 (0708350) · Semester 2 · Módulo 7.</footer>
+</div>
+<script>
+(function(){var A='../audio/',p=new Audio(),act=null;function off(){if(act){act.classList.remove('playing');act=null}}
+p.addEventListener('ended',off);
+document.addEventListener('click',function(e){
+ var el=e.target.closest('[data-audio]');
+ if(el){e.preventDefault();if(act===el&&!p.paused){p.pause();off();return}off();p.src=A+el.getAttribute('data-audio');p.currentTime=0;
+  var q=p.play();if(q&&q.then)q.then(function(){el.classList.add('playing');act=el}).catch(function(){});return}
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent=(w2.dataset.yes||'¡Muy bien!')+' '+(w2.dataset.why||'');
+   var all=document.querySelectorAll('.ow-eval'),done=[].filter.call(all,function(x){return x.querySelector('button.correct')}).length;
+   if(all.length&&done===all.length&&window.Martina)setTimeout(window.Martina.celebrate,600);}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Martina\'s hint: '+w2.dataset.hint):(w2.dataset.no||'Not quite. Try again.');}
+  fb.classList.add('show')}
+});})();
+/* speaker labels: one color per person (David 2026-12-09: names must stand out) */
+(function(){function tag(els,key){var m={};els.forEach(function(e){if(/\bc\d\b/.test(e.className))return;var n=key(e);if(!(n in m))m[n]=Object.keys(m).length%5+1;e.classList.add('c'+m[n]);});}
+document.querySelectorAll('.dlg').forEach(function(d){tag(d.querySelectorAll('.sp'),function(e){return e.textContent.replace(':','').trim().toLowerCase();});});
+tag(document.querySelectorAll('.speaker'),function(e){return e.textContent.split(/[,\u00b7]/)[0].trim().toLowerCase();});})();
+
+(function(){document.addEventListener('click',function(e){
+ var b=e.target.closest('.forms-btn');if(b){var p=b.parentNode.querySelector('.forms-panel');if(p)p.classList.toggle('show');return}
+ var o=e.target.closest('.ow-eval .widget-options button');if(o&&o.dataset.correct!=='true'){var w=o.closest('.optima-widget');
+  if((+w.dataset.tries||0)>=2){var p2=w.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}});})();
+</script>
+<script src="../../borrador.js"></script>
+<script src="../../my-work.js"></script>
+<script src="../../martina.js" data-img="../img/guides/" data-mod="m07"></script>
+</body></html>

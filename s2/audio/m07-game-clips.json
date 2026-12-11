@@ -1,0 +1,1311 @@
+[
+ {
+  "file": "s2/audio/juego/m07-est-1-hola.mp3",
+  "text": "¡Buenos días! ¿Adónde va usted?",
+  "voice": "Sergio (ZuNHfpyi4bYijcaU4jqR)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.32,
+  "transcript": "Buenos días. ¿A dónde va usted?",
+  "ok": true,
+  "words": [
+   {
+    "text": "Buenos",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "días.",
+    "type": "word",
+    "start": 0.26,
+    "end": 0.58
+   },
+   {
+    "text": "¿A",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.34
+   },
+   {
+    "text": "dónde",
+    "type": "word",
+    "start": 1.34,
+    "end": 1.48
+   },
+   {
+    "text": "va",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.68
+   },
+   {
+    "text": "usted?",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.94
+   }
+  ],
+  "note": "Whisper writes \"a dónde\" for \"adónde\": same sounds, spelling only."
+ },
+ {
+  "file": "s2/audio/juego/m07-est-1-resp.mp3",
+  "text": "¡Con mucho gusto! Aquí tiene su billete.",
+  "voice": "Sergio (ZuNHfpyi4bYijcaU4jqR)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.64,
+  "transcript": "Con mucho gusto, aquí tiene su billete.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Con",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.44
+   },
+   {
+    "text": "gusto,",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.82
+   },
+   {
+    "text": "aquí",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.52
+   },
+   {
+    "text": "tiene",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.78
+   },
+   {
+    "text": "su",
+    "type": "word",
+    "start": 1.78,
+    "end": 1.94
+   },
+   {
+    "text": "billete.",
+    "type": "word",
+    "start": 1.94,
+    "end": 2.34
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-2-hola.mp3",
+  "text": "¡Buenas tardes!",
+  "voice": "Nerea (cJ9DlPzdKzPVRkzaS9eY)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.2,
+  "transcript": "Buenas tardes.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Buenas",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.46
+   },
+   {
+    "text": "tardes.",
+    "type": "word",
+    "start": 0.46,
+    "end": 0.92
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-2-resp.mp3",
+  "text": "¡Con mucho gusto!",
+  "voice": "Nerea (cJ9DlPzdKzPVRkzaS9eY)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.44,
+  "transcript": "¡Con mucho gusto!",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Con",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.26
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 0.26,
+    "end": 0.64
+   },
+   {
+    "text": "gusto!",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-3-hola.mp3",
+  "text": "¡Buenos días! ¿Qué toma usted?",
+  "voice": "Óscar (vKrijaqLdcKyhGkrmwQM)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.92,
+  "transcript": "Buenos días. ¿Qué toma usted?",
+  "ok": true,
+  "words": [
+   {
+    "text": "Buenos",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.24
+   },
+   {
+    "text": "días.",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.54
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 1.06,
+    "end": 1.16
+   },
+   {
+    "text": "toma",
+    "type": "word",
+    "start": 1.16,
+    "end": 1.34
+   },
+   {
+    "text": "usted?",
+    "type": "word",
+    "start": 1.34,
+    "end": 1.58
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-3-resp.mp3",
+  "text": "¡Claro que sí!",
+  "voice": "Óscar (vKrijaqLdcKyhGkrmwQM)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.04,
+  "transcript": "¡Claro que sí!",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Claro",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "que",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.5
+   },
+   {
+    "text": "sí!",
+    "type": "word",
+    "start": 0.5,
+    "end": 0.7
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-4-hola.mp3",
+  "text": "¡Buenas tardes!",
+  "voice": "Inmaculada (KJks7FFRbBYP1Sb4Ojf9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.2,
+  "transcript": "Buenas tardes.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Buenas",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.44
+   },
+   {
+    "text": "tardes.",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.94
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-4-resp.mp3",
+  "text": "¡Con mucho gusto! Está muy cerca, a la derecha.",
+  "voice": "Inmaculada (KJks7FFRbBYP1Sb4Ojf9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 3.44,
+  "transcript": "Con mucho gusto, está muy cerca a la derecha.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Con",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.52
+   },
+   {
+    "text": "gusto,",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.94
+   },
+   {
+    "text": "está",
+    "type": "word",
+    "start": 1.34,
+    "end": 1.68
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.86
+   },
+   {
+    "text": "cerca",
+    "type": "word",
+    "start": 1.86,
+    "end": 2.2
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 2.2,
+    "end": 2.7
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 2.7,
+    "end": 2.78
+   },
+   {
+    "text": "derecha.",
+    "type": "word",
+    "start": 2.78,
+    "end": 3.2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-5-hola.mp3",
+  "text": "¡Buenas tardes! ¿Qué desea?",
+  "voice": "Macarena (7zbUEXkSr8kEKXdx606c)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.84,
+  "transcript": "Buenas tardes. ¿Qué desea?",
+  "ok": true,
+  "words": [
+   {
+    "text": "Buenas",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "tardes.",
+    "type": "word",
+    "start": 0.34,
+    "end": 0.84
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "desea?",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.68
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-est-5-resp.mp3",
+  "text": "¡Claro! Este abanico es muy bonito.",
+  "voice": "Macarena (7zbUEXkSr8kEKXdx606c)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.72,
+  "transcript": "¡Claro! Este abanico es muy bonito.",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Claro!",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.54
+   },
+   {
+    "text": "Este",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.06
+   },
+   {
+    "text": "abanico",
+    "type": "word",
+    "start": 1.06,
+    "end": 1.5
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 1.5,
+    "end": 1.68
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.98
+   },
+   {
+    "text": "bonito.",
+    "type": "word",
+    "start": 1.98,
+    "end": 2.3
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-1.mp3",
+  "text": "Me bañaría en el mar.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.6,
+  "transcript": "me bañaría en el mar.",
+  "ok": true,
+  "words": [
+   {
+    "text": "me",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.16
+   },
+   {
+    "text": "bañaría",
+    "type": "word",
+    "start": 0.16,
+    "end": 0.7
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 0.7,
+    "end": 0.94
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0.94,
+    "end": 1.08
+   },
+   {
+    "text": "mar.",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.24
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-2.mp3",
+  "text": "Usaría el abanico.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.44,
+  "transcript": "usaría el abanico.",
+  "ok": true,
+  "words": [
+   {
+    "text": "usaría",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.56
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.74
+   },
+   {
+    "text": "abanico.",
+    "type": "word",
+    "start": 0.74,
+    "end": 1.16
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-3.mp3",
+  "text": "Compraría una tarjeta postal.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.92,
+  "transcript": "Compraría una tarjeta postal.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Compraría",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.52
+   },
+   {
+    "text": "una",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.84
+   },
+   {
+    "text": "tarjeta",
+    "type": "word",
+    "start": 0.84,
+    "end": 1.34
+   },
+   {
+    "text": "postal.",
+    "type": "word",
+    "start": 1.34,
+    "end": 1.56
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-4.mp3",
+  "text": "Hablaría con los pescadores.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.68,
+  "transcript": "Hablaría con los pescadores.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Hablaría",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.48
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.66
+   },
+   {
+    "text": "los",
+    "type": "word",
+    "start": 0.66,
+    "end": 0.8
+   },
+   {
+    "text": "pescadores.",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.28
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-5.mp3",
+  "text": "Comería pescado cerca del mar.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.92,
+  "transcript": "Comería pescado cerca del mar.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Comería",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.4
+   },
+   {
+    "text": "pescado",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.86
+   },
+   {
+    "text": "cerca",
+    "type": "word",
+    "start": 0.86,
+    "end": 1.18
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 1.18,
+    "end": 1.46
+   },
+   {
+    "text": "mar.",
+    "type": "word",
+    "start": 1.46,
+    "end": 1.66
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-6.mp3",
+  "text": "Haría un dibujo de las olas.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.76,
+  "transcript": "haría un dibujo de las olas.",
+  "ok": true,
+  "words": [
+   {
+    "text": "haría",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.3
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.3,
+    "end": 0.42
+   },
+   {
+    "text": "dibujo",
+    "type": "word",
+    "start": 0.42,
+    "end": 0.86
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 0.86,
+    "end": 0.92
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 0.92,
+    "end": 1.06
+   },
+   {
+    "text": "olas.",
+    "type": "word",
+    "start": 1.06,
+    "end": 1.5
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-7.mp3",
+  "text": "Me sentaría debajo de la sombrilla.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.0,
+  "transcript": "Me sentaría debajo de la sombrilla.",
+  "ok": true,
+  "words": [],
+  "note": "2026-12-11 re-recorded for David's changes (whisper-verified, -16 LUFS)"
+ },
+ {
+  "file": "s2/audio/juego/m07-r1-8.mp3",
+  "text": "Saldría en el barco de vela.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.84,
+  "transcript": "saldría en el barco de Vela.",
+  "ok": true,
+  "words": [
+   {
+    "text": "saldría",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.56
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.78
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0.78,
+    "end": 0.9
+   },
+   {
+    "text": "barco",
+    "type": "word",
+    "start": 0.9,
+    "end": 1.2
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "Vela.",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.58
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r2-1.mp3",
+  "text": "¿Me podría dar un billete para Barcelona?",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.24,
+  "transcript": "¿Me podría dar un billete para Barcelona?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¿Me",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "podría",
+    "type": "word",
+    "start": 0.22,
+    "end": 0.5
+   },
+   {
+    "text": "dar",
+    "type": "word",
+    "start": 0.5,
+    "end": 0.72
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.82
+   },
+   {
+    "text": "billete",
+    "type": "word",
+    "start": 0.82,
+    "end": 1.2
+   },
+   {
+    "text": "para",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "Barcelona?",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.8
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r2-2.mp3",
+  "text": "Me gustaría reservar una habitación.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.08,
+  "transcript": "Me gustaría reservar una habitación.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "gustaría",
+    "type": "word",
+    "start": 0.18,
+    "end": 0.46
+   },
+   {
+    "text": "reservar",
+    "type": "word",
+    "start": 0.46,
+    "end": 1.2
+   },
+   {
+    "text": "una",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "habitación.",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.8
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r2-3.mp3",
+  "text": "¿Me podría traer un café, por favor?",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.08,
+  "transcript": "¿Me podría traer un café, por favor?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¿Me",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "podría",
+    "type": "word",
+    "start": 0.22,
+    "end": 0.54
+   },
+   {
+    "text": "traer",
+    "type": "word",
+    "start": 0.54,
+    "end": 0.9
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.9,
+    "end": 0.98
+   },
+   {
+    "text": "café,",
+    "type": "word",
+    "start": 0.98,
+    "end": 1.26
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 1.46,
+    "end": 1.58
+   },
+   {
+    "text": "favor?",
+    "type": "word",
+    "start": 1.58,
+    "end": 1.84
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r2-4.mp3",
+  "text": "¿Me podría decir dónde está la universidad?",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.48,
+  "transcript": "¿Me podría decir dónde está la universidad?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¿Me",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "podría",
+    "type": "word",
+    "start": 0.18,
+    "end": 0.48
+   },
+   {
+    "text": "decir",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.82
+   },
+   {
+    "text": "dónde",
+    "type": "word",
+    "start": 0.82,
+    "end": 1.24
+   },
+   {
+    "text": "está",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.56
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.68
+   },
+   {
+    "text": "universidad?",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.26
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-r2-5.mp3",
+  "text": "Me gustaría comprar un abanico.",
+  "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 1.92,
+  "transcript": "Me gustaría comprar un abanico.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.14
+   },
+   {
+    "text": "gustaría",
+    "type": "word",
+    "start": 0.14,
+    "end": 0.46
+   },
+   {
+    "text": "comprar",
+    "type": "word",
+    "start": 0.46,
+    "end": 0.88
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "abanico.",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.62
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-1.mp3",
+  "text": "Hace mucho calor. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.4,
+  "transcript": "Hace mucho calor. ¿Qué harías?",
+  "ok": true,
+  "words": [
+   {
+    "text": "Hace",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.28
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.62
+   },
+   {
+    "text": "calor.",
+    "type": "word",
+    "start": 0.62,
+    "end": 1.08
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 1.54,
+    "end": 1.7
+   },
+   {
+    "text": "harías?",
+    "type": "word",
+    "start": 1.7,
+    "end": 2.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-2.mp3",
+  "text": "Tienes calor y estás en la arena. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 3.36,
+  "transcript": "tienes calor y estás en la arena. ¿Qué harías?",
+  "ok": true,
+  "words": [
+   {
+    "text": "tienes",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.22
+   },
+   {
+    "text": "calor",
+    "type": "word",
+    "start": 0.22,
+    "end": 0.68
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 0.68,
+    "end": 1.04
+   },
+   {
+    "text": "estás",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.34
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.34,
+    "end": 1.56
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.7
+   },
+   {
+    "text": "arena.",
+    "type": "word",
+    "start": 1.7,
+    "end": 1.96
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.6
+   },
+   {
+    "text": "harías?",
+    "type": "word",
+    "start": 2.6,
+    "end": 2.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-3.mp3",
+  "text": "Quieres un recuerdo para tu abuela. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 3.04,
+  "transcript": "¿Quieres un recuerdo para tu abuela? ¿Qué harías?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¿Quieres",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.34,
+    "end": 0.44
+   },
+   {
+    "text": "recuerdo",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.88
+   },
+   {
+    "text": "para",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.12
+   },
+   {
+    "text": "tu",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "abuela?",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.66
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.32
+   },
+   {
+    "text": "harías?",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.66
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-4.mp3",
+  "text": "Hay unos pescadores con su barco en la arena. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 3.52,
+  "transcript": "Hay unos pescadores con su barco en la arena. ¿Qué harías?",
+  "ok": true,
+  "words": [
+   {
+    "text": "Hay",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.18
+   },
+   {
+    "text": "unos",
+    "type": "word",
+    "start": 0.18,
+    "end": 0.34
+   },
+   {
+    "text": "pescadores",
+    "type": "word",
+    "start": 0.34,
+    "end": 0.92
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 0.92,
+    "end": 1.22
+   },
+   {
+    "text": "su",
+    "type": "word",
+    "start": 1.22,
+    "end": 1.4
+   },
+   {
+    "text": "barco",
+    "type": "word",
+    "start": 1.4,
+    "end": 1.72
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.72,
+    "end": 1.8
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.8,
+    "end": 1.92
+   },
+   {
+    "text": "arena.",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.16
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 2.66,
+    "end": 2.82
+   },
+   {
+    "text": "harías?",
+    "type": "word",
+    "start": 2.82,
+    "end": 3.14
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-5.mp3",
+  "text": "Tienes hambre. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.08,
+  "transcript": "¿Tienes hambre? ¿Qué harías?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¿Tienes",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.34
+   },
+   {
+    "text": "hambre?",
+    "type": "word",
+    "start": 0.34,
+    "end": 0.68
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 1.14,
+    "end": 1.32
+   },
+   {
+    "text": "harías?",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.64
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-6.mp3",
+  "text": "Te gusta dibujar, como el pintor Sorolla. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.72,
+  "transcript": "Te gusta dibujar, como el pintor Sorolla. ¿Qué harías?",
+  "ok": true,
+  "words": [],
+  "note": "2026-12-11 re-recorded for David's changes (whisper-verified, -16 LUFS)"
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-7.mp3",
+  "text": "Hace mucho sol. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 3.12,
+  "transcript": "Hace mucho sol. ¿Qué harías?",
+  "ok": true,
+  "words": [],
+  "note": "2026-12-11 re-recorded for David's changes (whisper-verified, -16 LUFS)"
+ },
+ {
+  "file": "s2/audio/juego/m07-sit-8.mp3",
+  "text": "El barco de vela sale ahora. ¿Qué harías?",
+  "voice": "Montserrat (dubKHhgsG7CuDP2q9AE9)",
+  "model": "eleven_v4",
+  "flow": "fgRzHz4UPqXxqWMEkzDk",
+  "duration_secs": 2.96,
+  "transcript": "El barco de vela sale ahora. ¿Qué harías?",
+  "ok": true,
+  "words": [
+   {
+    "text": "El",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.2
+   },
+   {
+    "text": "barco",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.52
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.64
+   },
+   {
+    "text": "vela",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.94
+   },
+   {
+    "text": "sale",
+    "type": "word",
+    "start": 0.94,
+    "end": 1.22
+   },
+   {
+    "text": "ahora.",
+    "type": "word",
+    "start": 1.22,
+    "end": 1.58
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 1.98,
+    "end": 2.26
+   },
+   {
+    "text": "harías?",
+    "type": "word",
+    "start": 2.26,
+    "end": 2.58
+   }
+  ]
+ }
+]

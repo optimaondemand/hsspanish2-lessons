@@ -1,0 +1,4 @@
+Round 2 (El tren de la cortesia) station scenes, Spanish 2 S2 Modulo 7:
+valencia.jpg, barcelona.jpg, madrid.jpg, salamanca.jpg, sevilla.jpg
+Illustration generated with ElevenLabs (gpt-image-2.5-sunburst, with Lucas's guide art lucas-hola.png as the character reference) for this course, 2026-12-11; Lucas character by Optima. AI-generated.
+2026-12-11 (later): Martina (course cat guide, by Optima) added to all five scenes with an ElevenLabs edit (gpt-image-2.5-sunburst), using martina-mira.png and martina-fiesta-m07.png as references. Originals backed up in ~/fourday/backups/estaciones-martina-2026-12-11/.

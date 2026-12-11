@@ -1,0 +1,641 @@
+{
+ "id": "sorolla-m07",
+ "title": "Un paseo por el cuadro",
+ "subtitle": "El tren de la cortesía",
+ "where": "Spanish 2 · Módulo 7 · Lesson 7.03 · Valencia and a train across Spain",
+ "notes": "First draft for David (2026-12-09). Round 1: 3D walk into Sorolla's beach; Round 2: 2D railway map with polite requests.",
+ "audioBase": "audio/juego/",
+ "painting": {
+  "img": "m07/img/sorolla-paseo.jpg",
+  "credit": "Joaquín Sorolla, Paseo a orillas del mar, 1909, Museo Sorolla, Madrid (public domain)"
+ },
+ "cat": {
+  "purr": "audio/martina/ronroneo.mp3",
+  "trill": "audio/martina/trino.mp3"
+ },
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "bañarse": {
+   "title": "bañarse",
+   "forms": [
+    "me bañar[ía]",
+    "te bañar[ías]",
+    "se bañar[ía]",
+    "nos bañar[íamos]",
+    "se bañar[ían]"
+   ],
+   "note": "A regular verb: the whole infinitive (bañar-) + -ía. Keep me, te, se, nos, se in front."
+  },
+  "usar": {
+   "title": "usar",
+   "forms": [
+    "usar[ía]",
+    "usar[ías]",
+    "usar[ía]",
+    "usar[íamos]",
+    "usar[ían]"
+   ],
+   "note": "A regular verb: the whole infinitive + -ía, -ías, -ía, -íamos, -ían."
+  },
+  "comprar": {
+   "title": "comprar",
+   "forms": [
+    "comprar[ía]",
+    "comprar[ías]",
+    "comprar[ía]",
+    "comprar[íamos]",
+    "comprar[ían]"
+   ],
+   "note": "A regular verb: the whole infinitive + -ía, -ías, -ía, -íamos, -ían."
+  },
+  "hablar": {
+   "title": "hablar",
+   "forms": [
+    "hablar[ía]",
+    "hablar[ías]",
+    "hablar[ía]",
+    "hablar[íamos]",
+    "hablar[ían]"
+   ],
+   "note": "A regular verb: the whole infinitive + -ía, -ías, -ía, -íamos, -ían."
+  },
+  "comer": {
+   "title": "comer",
+   "forms": [
+    "comer[ía]",
+    "comer[ías]",
+    "comer[ía]",
+    "comer[íamos]",
+    "comer[ían]"
+   ],
+   "note": "-er verbs take the same endings: comer + -ía."
+  },
+  "hacer": {
+   "title": "hacer",
+   "forms": [
+    "[har]ía",
+    "[har]ías",
+    "[har]ía",
+    "[har]íamos",
+    "[har]ían"
+   ],
+   "note": "A short stem, the same as in the future: har- (haré, haría)."
+  },
+  "sentarse": {
+   "title": "sentarse",
+   "forms": [
+    "me sentar[ía]",
+    "te sentar[ías]",
+    "se sentar[ía]",
+    "nos sentar[íamos]",
+    "se sentar[ían]"
+   ],
+   "note": "A regular verb in the conditional: the whole infinitive (sentar-) + -ía. Keep me, te, se, nos, se in front."
+  },
+  "salir": {
+   "title": "salir",
+   "forms": [
+    "[saldr]ía",
+    "[saldr]ías",
+    "[saldr]ía",
+    "[saldr]íamos",
+    "[saldr]ían"
+   ],
+   "note": "The future's stem: saldr- (saldré, saldría). Never saliría."
+  }
+ },
+ "spots": [
+  {
+   "id": "mar",
+   "es": "el mar",
+   "en": "the sea"
+  },
+  {
+   "id": "abanico",
+   "es": "el abanico",
+   "en": "the fan"
+  },
+  {
+   "id": "postales",
+   "es": "las tarjetas postales",
+   "en": "the postcards"
+  },
+  {
+   "id": "pescadores",
+   "es": "los pescadores",
+   "en": "the fishermen"
+  },
+  {
+   "id": "mesa",
+   "es": "la mesa del restaurante",
+   "en": "the restaurant table"
+  },
+  {
+   "id": "caballete",
+   "es": "el caballete",
+   "en": "the easel"
+  },
+  {
+   "id": "sombrilla",
+   "es": "la sombrilla",
+   "en": "the beach umbrella"
+  },
+  {
+   "id": "vela",
+   "es": "el barco de vela",
+   "en": "the sailboat"
+  }
+ ],
+ "situations": [
+  {
+   "id": 1,
+   "spot": "mar",
+   "card": "Hace mucho calor. ¿Qué harías?",
+   "en": "It is very hot. What would you do?",
+   "clip": "m07-sit-1.mp3",
+   "spotHint": "Where would you cool off? Go to the sea itself (click the water).",
+   "verb": "bañarse",
+   "options": [
+    [
+     "Me bañaría en el mar.",
+     ""
+    ],
+    [
+     "Me bañaré en el mar.",
+     "That is will (the future). Here you say what you WOULD do: -ía."
+    ],
+    [
+     "Te bañarías en el mar.",
+     "That is the tú form. You answer about yourself: yo."
+    ]
+   ],
+   "lucas": "m07-r1-1.mp3"
+  },
+  {
+   "id": 2,
+   "spot": "abanico",
+   "card": "Tienes calor y estás en la arena. ¿Qué harías?",
+   "en": "You are hot and you are on the sand. What would you do?",
+   "clip": "m07-sit-2.mp3",
+   "spotHint": "Something that makes a little wind...",
+   "verb": "usar",
+   "options": [
+    [
+     "Usaría el abanico.",
+     ""
+    ],
+    [
+     "Usaré el abanico.",
+     "That is will (the future). Say what you WOULD do: -ía."
+    ],
+    [
+     "Usarías el abanico.",
+     "That is the tú form. You answer about yourself: yo."
+    ]
+   ],
+   "lucas": "m07-r1-2.mp3"
+  },
+  {
+   "id": 3,
+   "spot": "postales",
+   "card": "Quieres un recuerdo para tu abuela. ¿Qué harías?",
+   "en": "You want a souvenir for your grandmother. What would you do?",
+   "clip": "m07-sit-3.mp3",
+   "spotHint": "Something small with a picture of the beach, to send by mail.",
+   "verb": "comprar",
+   "options": [
+    [
+     "Compraría una tarjeta postal.",
+     ""
+    ],
+    [
+     "Compraré una tarjeta postal.",
+     "That is will (the future). Say what you WOULD do: -ía."
+    ],
+    [
+     "Comprarías una tarjeta postal.",
+     "That is the tú form. You answer about yourself: yo."
+    ]
+   ],
+   "lucas": "m07-r1-3.mp3"
+  },
+  {
+   "id": 4,
+   "spot": "pescadores",
+   "card": "Hay unos pescadores con su barco en la arena. ¿Qué harías?",
+   "en": "There are some fishermen with their boat on the sand. What would you do?",
+   "clip": "m07-sit-4.mp3",
+   "spotHint": "Find the fishermen beside their boat on the sand, not in the water.",
+   "verb": "hablar",
+   "options": [
+    [
+     "Hablaría con los pescadores.",
+     ""
+    ],
+    [
+     "Hablaré con los pescadores.",
+     "That is will (the future). Say what you WOULD do: -ía."
+    ],
+    [
+     "Hablarían con los pescadores.",
+     "That is the ellos form (-ían). You answer about yourself: yo."
+    ]
+   ],
+   "lucas": "m07-r1-4.mp3"
+  },
+  {
+   "id": 5,
+   "spot": "mesa",
+   "card": "Tienes hambre. ¿Qué harías?",
+   "en": "You are hungry. What would you do?",
+   "clip": "m07-sit-5.mp3",
+   "spotHint": "Where would you sit down to eat? Look for the restaurant table with food.",
+   "verb": "comer",
+   "options": [
+    [
+     "Comería pescado cerca del mar.",
+     ""
+    ],
+    [
+     "Comeré pescado cerca del mar.",
+     "That is will (the future). Say what you WOULD do: -ía."
+    ],
+    [
+     "Comerías pescado cerca del mar.",
+     "That is the tú form. You answer about yourself: yo."
+    ]
+   ],
+   "lucas": "m07-r1-5.mp3"
+  },
+  {
+   "id": 6,
+   "spot": "caballete",
+   "card": "Te gusta dibujar, como el pintor Sorolla. ¿Qué harías?",
+   "en": "You like to draw, like the painter Sorolla. What would you do?",
+   "clip": "m07-sit-6.mp3",
+   "spotHint": "Where does a painter work on the beach? Look for the easel.",
+   "verb": "hacer",
+   "options": [
+    [
+     "Haría un dibujo de las olas.",
+     ""
+    ],
+    [
+     "Hacería un dibujo de las olas.",
+     "Hacer has a short stem, like in the future: har-."
+    ],
+    [
+     "Haré un dibujo de las olas.",
+     "That is will (the future). Say what you WOULD do: -ía."
+    ]
+   ],
+   "lucas": "m07-r1-6.mp3"
+  },
+  {
+   "id": 7,
+   "spot": "sombrilla",
+   "card": "Hace mucho sol. ¿Qué harías?",
+   "en": "It is very sunny. What would you do?",
+   "clip": "m07-sit-7.mp3",
+   "spotHint": "Look for the open beach umbrella on the sand. (debajo de = under)",
+   "verb": "sentarse",
+   "options": [
+    [
+     "Me sentaría debajo de la sombrilla.",
+     ""
+    ],
+    [
+     "Me sentaré debajo de la sombrilla.",
+     "That is will (the future). Say what you WOULD do: -ía. (debajo de = under)"
+    ],
+    [
+     "Te sentarías debajo de la sombrilla.",
+     "That is the tú form. You answer about yourself: yo. (debajo de = under)"
+    ]
+   ],
+   "lucas": "m07-r1-7.mp3",
+   "gloss": "debajo de = under"
+  },
+  {
+   "id": 8,
+   "spot": "vela",
+   "card": "El barco de vela sale ahora. ¿Qué harías?",
+   "en": "The sailboat is leaving now. What would you do?",
+   "clip": "m07-sit-8.mp3",
+   "spotHint": "Look for the boat with a sail, in the water.",
+   "verb": "salir",
+   "options": [
+    [
+     "Saldría en el barco de vela.",
+     ""
+    ],
+    [
+     "Saliría en el barco de vela.",
+     "Salir uses the future's stem: saldr-."
+    ],
+    [
+     "Saldré en el barco de vela.",
+     "That is will (the future). Say what you WOULD do: -ía."
+    ]
+   ],
+   "lucas": "m07-r1-8.mp3"
+  }
+ ],
+ "map": {
+  "img": "m07/img/mapa-ferrocarriles.jpg",
+  "credit": "Karl Baedeker, Mapa de los ferrocarriles de la Península Ibérica, 1908 (public domain)"
+ },
+ "stations": [
+  {
+   "id": "valencia",
+   "name": "Valencia",
+   "place": "la estación de tren",
+   "icon": "🚉",
+   "x": 0.598,
+   "y": 0.534,
+   "who": "El empleado de la estación",
+   "whoEn": "the station clerk",
+   "hola": {
+    "es": "¡Buenos días! ¿Adónde va usted?",
+    "clip": "m07-est-1-hola.mp3"
+   },
+   "task": "You want a ticket to Barcelona. Ask politely.",
+   "tiles": [
+    "¿Me",
+    "podría",
+    "dar",
+    "un",
+    "billete",
+    "para",
+    "Barcelona?"
+   ],
+   "extras": [
+    "podrías",
+    "quiero"
+   ],
+   "accept": [
+    "¿Me podría dar un billete para Barcelona?"
+   ],
+   "lucas": "m07-r2-1.mp3",
+   "reply": {
+    "es": "¡Con mucho gusto! Aquí tiene su billete.",
+    "clip": "m07-est-1-resp.mp3",
+    "gloss": "aquí tiene = here you are"
+   }
+  },
+  {
+   "id": "barcelona",
+   "name": "Barcelona",
+   "place": "el hotel",
+   "icon": "🏨",
+   "x": 0.745,
+   "y": 0.326,
+   "who": "La recepcionista",
+   "whoEn": "the receptionist",
+   "hola": {
+    "es": "¡Buenas tardes!",
+    "clip": "m07-est-2-hola.mp3"
+   },
+   "task": "You would like to reserve a room. Say it politely.",
+   "tiles": [
+    "Me",
+    "gustaría",
+    "reservar",
+    "una",
+    "habitación."
+   ],
+   "extras": [
+    "gusta",
+    "quiero"
+   ],
+   "accept": [
+    "Me gustaría reservar una habitación."
+   ],
+   "lucas": "m07-r2-2.mp3",
+   "reply": {
+    "es": "¡Con mucho gusto!",
+    "clip": "m07-est-2-resp.mp3"
+   }
+  },
+  {
+   "id": "madrid",
+   "name": "Madrid",
+   "place": "el café",
+   "icon": "☕",
+   "x": 0.402,
+   "y": 0.432,
+   "who": "El camarero",
+   "whoEn": "the waiter",
+   "hola": {
+    "es": "¡Buenos días! ¿Qué toma usted?",
+    "clip": "m07-est-3-hola.mp3",
+    "gloss": "¿qué toma usted? = what will you have?"
+   },
+   "task": "Ask the waiter politely to bring you a coffee.",
+   "tiles": [
+    "¿Me",
+    "podría",
+    "traer",
+    "un",
+    "café,",
+    "por favor?"
+   ],
+   "extras": [
+    "podrías",
+    "trae"
+   ],
+   "accept": [
+    "¿Me podría traer un café, por favor?",
+    "Por favor, ¿me podría traer un café?"
+   ],
+   "lucas": "m07-r2-3.mp3",
+   "reply": {
+    "es": "¡Claro que sí!",
+    "clip": "m07-est-3-resp.mp3"
+   }
+  },
+  {
+   "id": "salamanca",
+   "name": "Salamanca",
+   "place": "la plaza",
+   "icon": "⛲",
+   "x": 0.287,
+   "y": 0.364,
+   "who": "Una señora",
+   "whoEn": "a lady",
+   "hola": {
+    "es": "¡Buenas tardes!",
+    "clip": "m07-est-4-hola.mp3"
+   },
+   "task": "Ask the lady politely where the university is.",
+   "tiles": [
+    "¿Me",
+    "podría",
+    "decir",
+    "dónde",
+    "está",
+    "la universidad?"
+   ],
+   "extras": [
+    "podrías",
+    "es"
+   ],
+   "accept": [
+    "¿Me podría decir dónde está la universidad?"
+   ],
+   "lucas": "m07-r2-4.mp3",
+   "reply": {
+    "es": "¡Con mucho gusto! Está muy cerca, a la derecha.",
+    "clip": "m07-est-4-resp.mp3"
+   }
+  },
+  {
+   "id": "sevilla",
+   "name": "Sevilla",
+   "place": "una tienda de abanicos",
+   "icon": "🪭",
+   "x": 0.255,
+   "y": 0.743,
+   "who": "La vendedora",
+   "whoEn": "the shopkeeper",
+   "hola": {
+    "es": "¡Buenas tardes! ¿Qué desea?",
+    "clip": "m07-est-5-hola.mp3",
+    "gloss": "¿qué desea? = what would you like?"
+   },
+   "task": "You would like to buy a fan. Say it politely.",
+   "tiles": [
+    "Me",
+    "gustaría",
+    "comprar",
+    "un",
+    "abanico."
+   ],
+   "extras": [
+    "gusta",
+    "compraría"
+   ],
+   "accept": [
+    "Me gustaría comprar un abanico."
+   ],
+   "lucas": "m07-r2-5.mp3",
+   "reply": {
+    "es": "¡Claro! Este abanico es muy bonito.",
+    "clip": "m07-est-5-resp.mp3"
+   }
+  }
+ ],
+ "photos": {
+  "barcelona": [
+   {
+    "file": "barcelona-1.jpg",
+    "es": "La Sagrada Familia",
+    "credit": "Wjh31 (CC BY 3.0)"
+   },
+   {
+    "file": "barcelona-2.jpg",
+    "es": "El Park Güell",
+    "credit": "Bernard Gagnon (CC BY-SA 3.0)"
+   },
+   {
+    "file": "barcelona-3.jpg",
+    "es": "La Casa Batlló",
+    "credit": "Simon Burchell (CC BY-SA 4.0)"
+   },
+   {
+    "file": "barcelona-4.jpg",
+    "es": "Las Ramblas",
+    "credit": "JopkeB (CC BY-SA 4.0)"
+   }
+  ],
+  "madrid": [
+   {
+    "file": "madrid-1.jpg",
+    "es": "La Plaza Mayor",
+    "credit": "Carlos Delgado (CC BY-SA 3.0)"
+   },
+   {
+    "file": "madrid-2.jpg",
+    "es": "El Palacio Real",
+    "credit": "Carlos Delgado (CC BY-SA 3.0)"
+   },
+   {
+    "file": "madrid-3.jpg",
+    "es": "La Puerta de Alcalá",
+    "credit": "Wikier 2017 (CC0)"
+   }
+  ],
+  "salamanca": [
+   {
+    "file": "salamanca-1.jpg",
+    "es": "La Plaza Mayor",
+    "credit": "Jose Luis Cernadas Iglesias from Coruña, España (CC BY 2.0)"
+   },
+   {
+    "file": "salamanca-2.jpg",
+    "es": "La Universidad de Salamanca",
+    "credit": "Nacaru (CC BY-SA 4.0)"
+   },
+   {
+    "file": "salamanca-3.jpg",
+    "es": "La Catedral Nueva",
+    "credit": "Julián Rejas De Castro (CC BY-SA 2.0)"
+   },
+   {
+    "file": "salamanca-4.jpg",
+    "es": "La Casa de las Conchas",
+    "credit": "Coralma* (CC0)"
+   }
+  ],
+  "sevilla": [
+   {
+    "file": "sevilla-1.jpg",
+    "es": "La Giralda",
+    "credit": "Jan Kranendonk (CC BY-SA 4.0)"
+   },
+   {
+    "file": "sevilla-2.jpg",
+    "es": "La Plaza de España",
+    "credit": "Carlos Delgado (CC BY-SA 4.0)"
+   },
+   {
+    "file": "sevilla-3.jpg",
+    "es": "El Real Alcázar",
+    "credit": "Alvesgaspar (CC BY-SA 4.0)"
+   },
+   {
+    "file": "sevilla-4.jpg",
+    "es": "La Torre del Oro",
+    "credit": "Ввласенко (CC BY 4.0)"
+   }
+  ],
+  "valencia": [
+   {
+    "file": "valencia-1.jpg",
+    "es": "Estación del Norte",
+    "credit": "Savh (CC BY-SA 3.0)"
+   },
+   {
+    "file": "valencia-2.jpg",
+    "es": "La Lonja de la Seda",
+    "credit": "MCAE Consulting (CC0)"
+   },
+   {
+    "file": "valencia-3.jpg",
+    "es": "La Ciudad de las Artes y las Ciencias",
+    "credit": "Diliff (CC BY 2.5)"
+   },
+   {
+    "file": "valencia-4.jpg",
+    "es": "La playa de la Malvarrosa",
+    "credit": "Manuel Martín Vicente from Spain (CC BY 2.0)"
+   }
+  ]
+ }
+}

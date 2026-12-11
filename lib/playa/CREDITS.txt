@@ -1,0 +1,12 @@
+lib/playa · assets for sorolla-m07.js (Spanish 2 S2, Módulo 7 game "Un paseo por el cuadro")
+- tex/aerial_beach_01_diff_1k.jpg, tex/aerial_beach_01_nor_gl_1k.jpg: "Aerial Beach 01" by Poly Haven (polyhaven.com/a/aerial_beach_01), CC0.
+- The table and chair are reused from lib/comedor (Poly Haven, CC0; see lib/comedor/CREDITS.txt).
+- Boats, sails, parasol, easel, postcard stand, fan, plates, waves and sky are drawn in code (sorolla-m07.js).
+- People: Microsoft Rocketbox (MIT), lib/people. Martina: lib/martina (course model).
+- tex/waternormals.jpg: water normal map from the three.js examples (github.com/mrdoob/three.js, r158), MIT licence.
+- tex/rough_linen_nor_gl_1k.jpg (sail cloth relief): "Rough Linen" by Poly Haven (polyhaven.com/a/rough_linen; photography Colormass, processing Rico Cilliers), CC0.
+- tex/weathered_planks_diff_1k.jpg (boat wood grain): "Weathered Planks" by Poly Haven (polyhaven.com/a/weathered_planks), CC0.
+- 2026-12-11: the boats (Valencian lateen-sail barcas), sea shader, foam, swash, buoy, parasols and table food are built in code (sorolla-m07.js).
+- Music (s2/audio/game/sorolla/musica.mp3): original pasodoble generated with ElevenLabs for this course (2026-12-11). AI-generated.
+- Train sound (s2/audio/game/sorolla/tren.mp3): steam whistle and chugging generated with ElevenLabs (2026-12-11). AI-generated.
+- 2026-12-11: Valencia's skyline c. 1909 (Miguelete, cathedral cimborrio, Santa Catalina, blue-tiled domes, Torres de Serranos, La Lonja, the old town, palms, the huerta) and the Grao harbour are modelled in code with procedural textures; no photographs used.

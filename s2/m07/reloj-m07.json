@@ -1,0 +1,687 @@
+{
+ "title": "El reloj del viajero",
+ "subtitle": "The traveler's watch · Módulo 7 · present, preterite, imperfect, future, conditional",
+ "tenses": [
+  {
+   "id": "present",
+   "label": "present",
+   "es": "presente",
+   "zone": "ahora"
+  },
+  {
+   "id": "preterite",
+   "label": "preterite",
+   "es": "pretérito",
+   "zone": "antes"
+  },
+  {
+   "id": "imperfect",
+   "label": "imperfect",
+   "es": "imperfecto",
+   "zone": "antes"
+  },
+  {
+   "id": "future",
+   "label": "future",
+   "es": "futuro",
+   "zone": "despues"
+  },
+  {
+   "id": "conditional",
+   "label": "conditional",
+   "es": "condicional",
+   "zone": "ahora"
+  }
+ ],
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "verbs": {
+  "tomar": {
+   "present": [
+    "tomo",
+    "tomas",
+    "toma",
+    "tomamos",
+    "toman"
+   ],
+   "preterite": [
+    "tomé",
+    "tomaste",
+    "tomó",
+    "tomamos",
+    "tomaron"
+   ],
+   "imperfect": [
+    "tomaba",
+    "tomabas",
+    "tomaba",
+    "tomábamos",
+    "tomaban"
+   ],
+   "future": [
+    "tomaré",
+    "tomarás",
+    "tomará",
+    "tomaremos",
+    "tomarán"
+   ],
+   "conditional": [
+    "tomaría",
+    "tomarías",
+    "tomaría",
+    "tomaríamos",
+    "tomarían"
+   ]
+  },
+  "poder": {
+   "present": [
+    "puedo",
+    "puedes",
+    "puede",
+    "podemos",
+    "pueden"
+   ],
+   "preterite": [
+    "pude",
+    "pudiste",
+    "pudo",
+    "pudimos",
+    "pudieron"
+   ],
+   "imperfect": [
+    "podía",
+    "podías",
+    "podía",
+    "podíamos",
+    "podían"
+   ],
+   "future": [
+    "podré",
+    "podrás",
+    "podrá",
+    "podremos",
+    "podrán"
+   ],
+   "conditional": [
+    "podría",
+    "podrías",
+    "podría",
+    "podríamos",
+    "podrían"
+   ]
+  },
+  "nadar": {
+   "present": [
+    "nado",
+    "nadas",
+    "nada",
+    "nadamos",
+    "nadan"
+   ],
+   "preterite": [
+    "nadé",
+    "nadaste",
+    "nadó",
+    "nadamos",
+    "nadaron"
+   ],
+   "imperfect": [
+    "nadaba",
+    "nadabas",
+    "nadaba",
+    "nadábamos",
+    "nadaban"
+   ],
+   "future": [
+    "nadaré",
+    "nadarás",
+    "nadará",
+    "nadaremos",
+    "nadarán"
+   ],
+   "conditional": [
+    "nadaría",
+    "nadarías",
+    "nadaría",
+    "nadaríamos",
+    "nadarían"
+   ]
+  },
+  "reservar": {
+   "present": [
+    "reservo",
+    "reservas",
+    "reserva",
+    "reservamos",
+    "reservan"
+   ],
+   "preterite": [
+    "reservé",
+    "reservaste",
+    "reservó",
+    "reservamos",
+    "reservaron"
+   ],
+   "imperfect": [
+    "reservaba",
+    "reservabas",
+    "reservaba",
+    "reservábamos",
+    "reservaban"
+   ],
+   "future": [
+    "reservaré",
+    "reservarás",
+    "reservará",
+    "reservaremos",
+    "reservarán"
+   ],
+   "conditional": [
+    "reservaría",
+    "reservarías",
+    "reservaría",
+    "reservaríamos",
+    "reservarían"
+   ]
+  },
+  "descansar": {
+   "present": [
+    "descanso",
+    "descansas",
+    "descansa",
+    "descansamos",
+    "descansan"
+   ],
+   "preterite": [
+    "descansé",
+    "descansaste",
+    "descansó",
+    "descansamos",
+    "descansaron"
+   ],
+   "imperfect": [
+    "descansaba",
+    "descansabas",
+    "descansaba",
+    "descansábamos",
+    "descansaban"
+   ],
+   "future": [
+    "descansaré",
+    "descansarás",
+    "descansará",
+    "descansaremos",
+    "descansarán"
+   ],
+   "conditional": [
+    "descansaría",
+    "descansarías",
+    "descansaría",
+    "descansaríamos",
+    "descansarían"
+   ]
+  },
+  "llevar": {
+   "present": [
+    "llevo",
+    "llevas",
+    "lleva",
+    "llevamos",
+    "llevan"
+   ],
+   "preterite": [
+    "llevé",
+    "llevaste",
+    "llevó",
+    "llevamos",
+    "llevaron"
+   ],
+   "imperfect": [
+    "llevaba",
+    "llevabas",
+    "llevaba",
+    "llevábamos",
+    "llevaban"
+   ],
+   "future": [
+    "llevaré",
+    "llevarás",
+    "llevará",
+    "llevaremos",
+    "llevarán"
+   ],
+   "conditional": [
+    "llevaría",
+    "llevarías",
+    "llevaría",
+    "llevaríamos",
+    "llevarían"
+   ]
+  },
+  "deber": {
+   "present": [
+    "debo",
+    "debes",
+    "debe",
+    "debemos",
+    "deben"
+   ],
+   "preterite": [
+    "debí",
+    "debiste",
+    "debió",
+    "debimos",
+    "debieron"
+   ],
+   "imperfect": [
+    "debía",
+    "debías",
+    "debía",
+    "debíamos",
+    "debían"
+   ],
+   "future": [
+    "deberé",
+    "deberás",
+    "deberá",
+    "deberemos",
+    "deberán"
+   ],
+   "conditional": [
+    "debería",
+    "deberías",
+    "debería",
+    "deberíamos",
+    "deberían"
+   ]
+  },
+  "viajar": {
+   "present": [
+    "viajo",
+    "viajas",
+    "viaja",
+    "viajamos",
+    "viajan"
+   ],
+   "preterite": [
+    "viajé",
+    "viajaste",
+    "viajó",
+    "viajamos",
+    "viajaron"
+   ],
+   "imperfect": [
+    "viajaba",
+    "viajabas",
+    "viajaba",
+    "viajábamos",
+    "viajaban"
+   ],
+   "future": [
+    "viajaré",
+    "viajarás",
+    "viajará",
+    "viajaremos",
+    "viajarán"
+   ],
+   "conditional": [
+    "viajaría",
+    "viajarías",
+    "viajaría",
+    "viajaríamos",
+    "viajarían"
+   ]
+  },
+  "caminar": {
+   "present": [
+    "camino",
+    "caminas",
+    "camina",
+    "caminamos",
+    "caminan"
+   ],
+   "preterite": [
+    "caminé",
+    "caminaste",
+    "caminó",
+    "caminamos",
+    "caminaron"
+   ],
+   "imperfect": [
+    "caminaba",
+    "caminabas",
+    "caminaba",
+    "caminábamos",
+    "caminaban"
+   ],
+   "future": [
+    "caminaré",
+    "caminarás",
+    "caminará",
+    "caminaremos",
+    "caminarán"
+   ],
+   "conditional": [
+    "caminaría",
+    "caminarías",
+    "caminaría",
+    "caminaríamos",
+    "caminarían"
+   ]
+  },
+  "visitar": {
+   "present": [
+    "visito",
+    "visitas",
+    "visita",
+    "visitamos",
+    "visitan"
+   ],
+   "preterite": [
+    "visité",
+    "visitaste",
+    "visitó",
+    "visitamos",
+    "visitaron"
+   ],
+   "imperfect": [
+    "visitaba",
+    "visitabas",
+    "visitaba",
+    "visitábamos",
+    "visitaban"
+   ],
+   "future": [
+    "visitaré",
+    "visitarás",
+    "visitará",
+    "visitaremos",
+    "visitarán"
+   ],
+   "conditional": [
+    "visitaría",
+    "visitarías",
+    "visitaría",
+    "visitaríamos",
+    "visitarían"
+   ]
+  },
+  "llegar": {
+   "present": [
+    "llego",
+    "llegas",
+    "llega",
+    "llegamos",
+    "llegan"
+   ],
+   "preterite": [
+    "llegué",
+    "llegaste",
+    "llegó",
+    "llegamos",
+    "llegaron"
+   ],
+   "imperfect": [
+    "llegaba",
+    "llegabas",
+    "llegaba",
+    "llegábamos",
+    "llegaban"
+   ],
+   "future": [
+    "llegaré",
+    "llegarás",
+    "llegará",
+    "llegaremos",
+    "llegarán"
+   ],
+   "conditional": [
+    "llegaría",
+    "llegarías",
+    "llegaría",
+    "llegaríamos",
+    "llegarían"
+   ]
+  },
+  "recomendar": {
+   "present": [
+    "recomiendo",
+    "recomiendas",
+    "recomienda",
+    "recomendamos",
+    "recomiendan"
+   ],
+   "preterite": [
+    "recomendé",
+    "recomendaste",
+    "recomendó",
+    "recomendamos",
+    "recomendaron"
+   ],
+   "imperfect": [
+    "recomendaba",
+    "recomendabas",
+    "recomendaba",
+    "recomendábamos",
+    "recomendaban"
+   ],
+   "future": [
+    "recomendaré",
+    "recomendarás",
+    "recomendará",
+    "recomendaremos",
+    "recomendarán"
+   ],
+   "conditional": [
+    "recomendaría",
+    "recomendarías",
+    "recomendaría",
+    "recomendaríamos",
+    "recomendarían"
+   ]
+  }
+ },
+ "items": [
+  {
+   "clue": "En tu lugar…",
+   "zone": "ahora",
+   "s": "En tu lugar, yo ___ el tren.",
+   "verb": "tomar",
+   "tense": "conditional",
+   "p": 0,
+   "en": "In your place, I would take the train.",
+   "why": "En tu lugar = in your place: what I would do.",
+   "hint": "In your place, I would…: not what happens, what would happen.",
+   "audio": "formas/m07/tomar-conditional-0.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "Con cortesía…",
+   "zone": "ahora",
+   "s": "¿___ usted abrir la ventana, por favor?",
+   "verb": "poder",
+   "tense": "conditional",
+   "p": 2,
+   "en": "Could you open the window, please?",
+   "why": "With courtesy: a polite request (could you…?).",
+   "hint": "A polite request: could you…?",
+   "audio": "formas/m07/poder-conditional-2.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "Mañana…",
+   "zone": "despues",
+   "s": "Mañana nosotros ___ en el mar.",
+   "verb": "nadar",
+   "tense": "future",
+   "p": 3,
+   "en": "Tomorrow we will swim in the sea.",
+   "why": "Mañana = tomorrow: later.",
+   "hint": "Mañana = tomorrow: it has not happened yet.",
+   "audio": "formas/m07/nadar-future-3.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Ayer…",
+   "zone": "antes",
+   "s": "Ayer mis padres ___ un hotel.",
+   "verb": "reservar",
+   "tense": "preterite",
+   "p": 4,
+   "en": "Yesterday my parents booked a hotel.",
+   "why": "Ayer = yesterday: one finished action.",
+   "hint": "Ayer = yesterday. Did it happen once and end, or is it happening now?",
+   "audio": "formas/m07/reservar-preterite-5.mp3",
+   "ask": "Is this a one-and-done action that is finished, or something that happened again and again (a habit) or was going on? This decides between the preterite (one-and-done) and the imperfect (habit, in progress)."
+  },
+  {
+   "clue": "De niño…",
+   "zone": "antes",
+   "s": "De niño, yo ___ en la playa.",
+   "verb": "nadar",
+   "tense": "imperfect",
+   "p": 0,
+   "en": "As a child, I used to swim at the beach.",
+   "why": "De niño = as a child: how things used to be.",
+   "hint": "De niño = as a child: a habit or a description in the past.",
+   "audio": "formas/m07/nadar-imperfect-0.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  },
+  {
+   "clue": "En tu lugar…",
+   "zone": "ahora",
+   "s": "En tu lugar, yo ___ más.",
+   "verb": "descansar",
+   "tense": "conditional",
+   "p": 0,
+   "en": "In your place, I would rest more.",
+   "why": "En tu lugar = in your place: what I would do.",
+   "hint": "In your place, I would…: not what happens, what would happen.",
+   "audio": "formas/m07/descansar-conditional-0.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "Hoy…",
+   "zone": "ahora",
+   "s": "Hoy tú ___ una maleta grande.",
+   "verb": "llevar",
+   "tense": "present",
+   "p": 1,
+   "en": "Today you are carrying a big suitcase.",
+   "why": "Hoy = today: now.",
+   "hint": "Hoy = today: it is happening now.",
+   "audio": "formas/m07/llevar-present-1.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Un consejo…",
+   "zone": "ahora",
+   "s": "Un consejo: tú ___ descansar.",
+   "verb": "deber",
+   "tense": "conditional",
+   "p": 1,
+   "en": "A piece of advice: you should rest.",
+   "why": "Un consejo = a piece of advice: you should, I would.",
+   "hint": "Advice sounds softer: you should…, I would…",
+   "audio": "formas/m07/deber-conditional-1.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "El año que viene…",
+   "zone": "despues",
+   "s": "El año que viene, ellos ___ a España.",
+   "verb": "viajar",
+   "tense": "future",
+   "p": 4,
+   "en": "Next year they will travel to Spain.",
+   "why": "El año que viene = next year: later.",
+   "hint": "Next year: the future.",
+   "audio": "formas/m07/viajar-future-5.mp3",
+   "ask": "Is this before, now, or later? Something that will happen later → future."
+  },
+  {
+   "clue": "Mientras…",
+   "zone": "antes",
+   "s": "Mientras nosotros ___ por la playa, empezó a llover.",
+   "verb": "caminar",
+   "tense": "imperfect",
+   "p": 3,
+   "en": "While we were walking on the beach, it started to rain.",
+   "why": "Mientras = while: an action in progress in the past.",
+   "hint": "Mientras = while: something was going on (the background).",
+   "audio": "formas/m07/caminar-imperfect-3.mp3",
+   "ask": "Mientras = while. Was this action finished at one moment, or was it in progress while something else happened? An action in progress takes the imperfect."
+  },
+  {
+   "clue": "En tu lugar…",
+   "zone": "ahora",
+   "s": "En tu lugar, yo ___ el museo.",
+   "verb": "visitar",
+   "tense": "conditional",
+   "p": 0,
+   "en": "In your place, I would visit the museum.",
+   "why": "En tu lugar = in your place: what I would do.",
+   "hint": "In your place, I would…: not what happens, what would happen.",
+   "audio": "formas/m07/visitar-conditional-0.mp3",
+   "ask": "Is this something that will happen, or what someone would do (advice, \"if I were you\", being polite)? \"Would\" → conditional."
+  },
+  {
+   "clue": "De repente…",
+   "zone": "antes",
+   "s": "De repente, el tren ___.",
+   "verb": "llegar",
+   "tense": "preterite",
+   "p": 2,
+   "en": "Suddenly the train arrived.",
+   "why": "De repente = suddenly: one thing happened.",
+   "hint": "De repente = suddenly: one action that happened and ended.",
+   "audio": "formas/m05/llegar-preterite-2.mp3",
+   "ask": "Is this something that suddenly happened at one moment (one-and-done), or a background that was going on? A sudden, finished event takes the preterite; background and things in progress take the imperfect."
+  },
+  {
+   "clue": "Ahora…",
+   "zone": "ahora",
+   "s": "Ahora yo te ___ el hotel.",
+   "verb": "recomendar",
+   "tense": "present",
+   "p": 0,
+   "en": "Now I recommend the hotel to you.",
+   "why": "Ahora = now.",
+   "hint": "Ahora = now: not the past, not the future.",
+   "audio": "formas/m07/recomendar-present-0.mp3",
+   "ask": "Is this about now, these days, or about the past? Now or these days → present; a habit back then → imperfect."
+  },
+  {
+   "clue": "Todas las tardes…",
+   "zone": "antes",
+   "s": "Todas las tardes, mis abuelos ___ por la playa.",
+   "verb": "caminar",
+   "tense": "imperfect",
+   "p": 4,
+   "en": "Every afternoon my grandparents used to walk on the beach.",
+   "why": "Todas las tardes, in the past: a habit, what used to happen.",
+   "hint": "Every afternoon, back then: a repeated habit in the past.",
+   "audio": "formas/m07/caminar-imperfect-5.mp3",
+   "ask": "Did this happen once (one-and-done), or again and again back then, a habit (\"used to\")? One-and-done → preterite; a past habit → imperfect."
+  }
+ ],
+ "gloss": {
+  "tomar": "to take, to drink",
+  "poder": "to be able to, can",
+  "nadar": "to swim",
+  "reservar": "to book, to reserve",
+  "descansar": "to rest",
+  "llevar": "to take, to carry",
+  "deber": "should, ought to",
+  "viajar": "to travel",
+  "caminar": "to walk",
+  "visitar": "to visit",
+  "llegar": "to arrive",
+  "recomendar": "to recommend"
+ }
+}

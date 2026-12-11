@@ -1,0 +1,20 @@
+s2/m07/img/ciudades · city photos for Round 2 of the Módulo 7 game (sorolla-m07.js). All from Wikimedia Commons, resized to 800 px wide.
+- barcelona-1.jpg: la Sagrada Familia. "Sf gp.jpg" by Wjh31, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Sf_gp.jpg
+- barcelona-2.jpg: el Park Güell. "Park Güell 02.jpg" by Bernard Gagnon, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Park_G%C3%BCell_02.jpg
+- barcelona-3.jpg: la Casa Batlló. "Casa Batlló, Barcelona 57.jpg" by Simon Burchell, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Casa_Batll%C3%B3,_Barcelona_57.jpg
+- barcelona-4.jpg: las Ramblas. "La Rambla Barcelona bird stall 1991.jpg" by JopkeB, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:La_Rambla_Barcelona_bird_stall_1991.jpg
+- madrid-1.jpg: la Plaza Mayor. "Plaza Mayor de Madrid - 01.jpg" by Carlos Delgado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Plaza_Mayor_de_Madrid_-_01.jpg
+- madrid-2.jpg: el Palacio Real. "Palacio Real de Madrid - 13.jpg" by Carlos Delgado, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Palacio_Real_de_Madrid_-_13.jpg
+- madrid-3.jpg: la Puerta de Alcalá. "Puerta de Alcalá, Madrid, illuminated with the rainbow colours during the celebrations of WorldPride 2017.jpg" by Wikier 2017, CC0, https://commons.wikimedia.org/wiki/File:Puerta_de_Alcal%C3%A1,_Madrid,_illuminated_with_the_rainbow_colours_during_the_celebrations_of_WorldPride_2017.jpg
+- salamanca-1.jpg: la Plaza Mayor. "4570-Plaza Mayor de Salamanca. (19859546092).jpg" by Jose Luis Cernadas Iglesias from Coruña, España, CC BY 2.0, https://commons.wikimedia.org/wiki/File:4570-Plaza_Mayor_de_Salamanca._(19859546092).jpg
+- salamanca-2.jpg: la Universidad de Salamanca. "Fachada escuelas mayores Universidad de Salamanca.jpg" by Nacaru, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Fachada_escuelas_mayores_Universidad_de_Salamanca.jpg
+- salamanca-3.jpg: la Catedral Nueva. "WLM14ES - Catedral Nueva de Salamanca. - julianrdc edited.jpg" by Julián Rejas De Castro, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:WLM14ES_-_Catedral_Nueva_de_Salamanca._-_julianrdc_edited.jpg
+- salamanca-4.jpg: la Casa de las Conchas. "Salamanca Casa de las Conchas.jpg" by Coralma*, CC0, https://commons.wikimedia.org/wiki/File:Salamanca_Casa_de_las_Conchas.jpg
+- sevilla-1.jpg: la Giralda. "Giralda tower in Sevilla, Spain.jpg" by Jan Kranendonk (https://www.jankranendonk.nl), CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Giralda_tower_in_Sevilla,_Spain.jpg
+- sevilla-2.jpg: la Plaza de España. "Plaza de España (Sevilla) - 01.jpg" by Carlos Delgado, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Plaza_de_Espa%C3%B1a_(Sevilla)_-_01.jpg
+- sevilla-3.jpg: el Real Alcázar. "Alcázar Seville April 2019-11.jpg" by Alvesgaspar, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Alc%C3%A1zar_Seville_April_2019-11.jpg
+- sevilla-4.jpg: la Torre del Oro. "Guadalquivir, Torre del Oro, Puente de San Telmo. Sevilla, Spanien.jpg" by Ввласенко, CC BY 4.0, https://commons.wikimedia.org/wiki/File:Guadalquivir,_Torre_del_Oro,_Puente_de_San_Telmo._Sevilla,_Spanien.jpg
+- valencia-1.jpg: Estación del Norte. "Valencia Nord facade at night.JPG" by Savh, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Valencia_Nord_facade_at_night.JPG
+- valencia-2.jpg: La Lonja de la Seda. "La Lonja de la Seda - Exterior - Ciutat Vella, Valencia, Spain.jpg" by MCAE Consulting, CC0, https://commons.wikimedia.org/wiki/File:La_Lonja_de_la_Seda_-_Exterior_-_Ciutat_Vella,_Valencia,_Spain.jpg
+- valencia-3.jpg: la Ciudad de las Artes y las Ciencias. "Hemispheric - Valencia, Spain - Jan 2007.jpg" by Diliff, CC BY 2.5, https://commons.wikimedia.org/wiki/File:Hemispheric_-_Valencia,_Spain_-_Jan_2007.jpg
+- valencia-4.jpg: la playa de la Malvarrosa. "Playa de la Malvarrosa (Valencia) 01.jpg" by Manuel Martín Vicente from Spain, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Playa_de_la_Malvarrosa_(Valencia)_01.jpg

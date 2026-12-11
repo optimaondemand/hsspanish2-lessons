@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Vocabulario · Módulo 7 · Spanish 2</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&display=swap" rel="stylesheet"><style>
+:root{--ink:#3b2a1a;--sepia:#6b5137;--terra:#a5482b;--teal:#2f6f73;--paper:#f6eedb;--paper2:#fbf6ea;--leather:#5a3a25;
+--rule:#d9c9a6;--muted:#6b5d4a;--tape:rgba(226,208,150,.85);--green:#2A9D5C;--serif:Garamond,'Palatino Linotype','Book Antiqua',Georgia,serif;
+--hand:'Caveat','Segoe Print','Bradley Hand',cursive}
+*{box-sizing:border-box}
+body{margin:0;background:#e9dfc9;font-family:Lato,'Segoe UI',Arial,sans-serif;color:var(--ink);font-size:18px;line-height:1.6}
+.page{max-width:1020px;margin:0 auto;background:var(--paper);background-image:radial-gradient(ellipse at 12% 6%,rgba(47,111,115,.07),transparent 40%),radial-gradient(ellipse at 90% 30%,rgba(165,72,43,.06),transparent 45%);box-shadow:0 0 0 1px #d8c8a4,0 8px 30px rgba(59,42,26,.18)}
+.band{background:var(--leather);color:#f3e6cc;display:flex;align-items:center;gap:12px;padding:10px 22px;border-bottom:3px dashed rgba(243,230,204,.35);position:relative}
+.band img{width:38px;height:38px}.band b{display:block;font-size:15px}.band small{display:block;font-size:12px;opacity:.8;letter-spacing:.04em}
+.band .where{margin-left:auto;text-align:right;font-size:13px;opacity:.9}
+.hero{position:relative}
+.hero .paint{display:block;width:100%;height:300px;object-fit:cover;filter:saturate(.95)}
+.hero .tape{position:absolute;width:120px;height:30px;background:var(--tape);top:-10px;transform:rotate(-4deg);box-shadow:0 1px 2px rgba(0,0,0,.15)}
+.hero .tape.l{left:40px}.hero .tape.r{right:40px;transform:rotate(5deg)}
+.titlecard{margin:-70px 40px 0;position:relative;background:var(--paper2);border:1px solid var(--rule);border-radius:3px;padding:22px 30px 18px;box-shadow:0 6px 18px rgba(59,42,26,.18)}
+.kick{font-size:13px;letter-spacing:.18em;text-transform:uppercase;color:var(--terra);font-weight:bold}
+.titlecard h1{font-family:var(--serif);font-size:44px;line-height:1.1;margin:6px 0 4px;color:var(--ink)}
+.titlecard .sub{font-size:18px;color:var(--muted)}
+.caption{font-family:var(--serif);font-style:italic;font-size:14.5px;color:var(--sepia);margin:10px 40px 0}
+.info{display:flex;flex-wrap:wrap;gap:0;margin:16px 40px 0;border:1px solid var(--rule);background:var(--paper2)}
+.info div{flex:1 1 200px;padding:10px 14px;border-right:1px solid var(--rule)}.info div:last-child{border-right:0}
+.info .l{display:block;font-size:11.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.info .v{display:block;font-weight:bold;font-size:16px}
+main{padding:8px 40px 40px}
+.card{background:var(--paper2);border:1px solid var(--rule);border-radius:4px;padding:20px 24px;margin:24px 0;position:relative}
+.card h2{font-family:var(--serif);font-size:30px;margin:2px 0 10px;color:var(--ink)}
+.card .num{font-family:var(--hand);font-size:28px;color:var(--terra);margin-right:14px;display:inline-block}
+.card .kick{display:block;margin-bottom:2px}
+.card p{margin:8px 0}
+.wash{background:linear-gradient(100deg,rgba(47,111,115,.10),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.focus{font-family:var(--serif);font-style:italic;font-size:21px;color:var(--ink)}
+ul.goals{margin:6px 0 0 0;padding-left:22px}ul.goals li{margin:4px 0}
+.pill{display:inline-block;font-size:12.5px;background:#efe3c6;border:1px solid var(--rule);border-radius:999px;padding:1px 10px;color:var(--sepia);margin-left:8px;vertical-align:middle}
+/* guides */
+.guide{display:flex;gap:18px;align-items:flex-end;margin:22px 0}
+.guide img{flex:0 0 auto;height:170px}
+.bubble{position:relative;background:#fff;border:2px solid var(--sepia);border-radius:18px;padding:14px 18px;font-size:18px;box-shadow:2px 3px 0 rgba(107,81,55,.25);margin-bottom:24px}
+.bubble:after{content:'';position:absolute;left:-14px;bottom:18px;border:7px solid transparent;border-right-color:var(--sepia)}
+.bubble .who{font-family:var(--hand);font-size:24px;color:var(--terra);display:block;line-height:1}
+.tip{display:flex;gap:14px;align-items:center;background:#fffaf0;border:2px dashed #e2c27a;border-radius:14px;padding:12px 16px;margin:20px 0}
+.tip img{height:96px;flex:0 0 auto}
+.tip .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.say,.listen{font-size:20px;background:#fff;border:1px solid var(--rule);border-radius:999px;width:40px;height:40px;cursor:pointer;vertical-align:middle}
+.say.playing,.listen.playing{background:#dff0ea;border-color:var(--teal)}
+.listen{width:auto;height:auto;padding:4px 12px;font-size:15px}
+/* sketchbook table */
+.tablewrap{overflow-x:auto}
+table.vt{border-collapse:collapse;width:100%;font-size:18px;background:#fffdf7}
+table.vt th{background:#efe3c6;font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:var(--sepia);padding:10px 12px;text-align:left;border-bottom:2px solid var(--rule)}
+table.vt td{padding:10px 12px;border-bottom:1px solid #eadfc4;vertical-align:middle}
+table.vt .pic{width:256px}
+table.vt .pic img{display:block;width:240px;height:180px;object-fit:cover;border:6px solid #fff;box-shadow:0 1px 4px rgba(0,0,0,.25);transform:rotate(-1deg)}
+table.vt .pic small{display:block;font-size:11.5px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:6px}
+table.vt .es{font-size:22px;font-weight:bold;color:var(--ink)}
+table.vt .en{font-size:18px;font-weight:600;color:#2d2a26}
+table.vt .ex{font-size:17px}
+table.vt .ex i{display:block;color:var(--muted);font-size:15px}
+/* choice checks (optima-widget) */
+.optima-widget{background:#fffdf7;border:1px solid var(--rule);border-radius:6px;padding:14px 16px;margin:14px 0}
+.widget-kicker{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:bold}
+.widget-question{font-size:19px;margin:6px 0 10px}
+.widget-options{display:flex;flex-wrap:wrap;gap:8px}
+.widget-options button{font:inherit;font-size:18px;background:#fff;border:1px solid var(--rule);border-bottom:3px solid var(--rule);border-radius:8px;padding:8px 14px;cursor:pointer}
+.widget-options button:hover{border-color:var(--teal)}
+.widget-options button.correct{background:#e3f3e8;border-color:var(--green);font-weight:bold}
+.widget-options button.correct:after{content:' \2713';color:var(--green);font-weight:900;font-size:20px}
+.widget-options button.incorrect{background:#fbe9e4;border-color:#c0392b;text-decoration:line-through}
+.widget-feedback{display:none;margin-top:10px;font-size:17px}.widget-feedback.show{display:block}
+.widget-reset{font-size:13px;background:none;border:0;color:var(--muted);text-decoration:underline;cursor:pointer;margin-top:6px}
+.culture{background:linear-gradient(100deg,rgba(165,72,43,.10),rgba(165,72,43,.02) 60%,transparent);border-left:5px solid var(--terra)}
+.framed{float:right;width:300px;margin:4px 0 12px 20px;background:#fff;padding:8px 8px 6px;box-shadow:0 2px 8px rgba(0,0,0,.2);transform:rotate(1.2deg)}
+.framed img{display:block;width:100%}.framed small{display:block;font-size:12px;color:var(--muted);font-style:italic;line-height:1.3;margin-top:5px}
+.clear{clear:both}
+/* before you leave (David 2026-12-07 big two-step box) */
+.leave{background:#EAF6EE;border:3px solid var(--green);border-radius:12px;padding:22px 26px 24px;margin:28px 0 24px;box-shadow:0 4px 14px rgba(26,107,61,.15)}
+.leave h3{font-size:28px;color:#1A6B3D;margin:0 0 14px}
+.leave .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+.leave .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--green);color:#fff;font-size:22px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.leave .txt{font-size:19px;line-height:1.55}.leave .txt b.big{font-size:22px}
+.leave .shot{margin:12px 0 4px;display:inline-block;position:relative;padding:10px 14px;background:#fff;border:2px dashed var(--green);border-radius:10px}
+.leave .shot img{display:block;width:440px;max-width:100%;height:auto}
+.leave .ring{position:absolute;left:calc(14px + 1%);top:6px;width:calc(62% - 6px);height:calc(100% - 12px);border:4px solid #d62828;border-radius:12px;animation:lp 1.4s ease-in-out infinite}
+@keyframes lp{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.45;transform:scale(1.04)}}
+.leave .down{font-size:34px;line-height:1;color:#d62828;text-align:center;margin-top:6px;animation:lb 1.2s ease-in-out infinite}
+@keyframes lb{0%,100%{transform:translateY(0)}50%{transform:translateY(7px)}}
+.leave .lucasok{float:right;height:150px;margin:-10px 0 0 12px}
+footer{font-size:12.5px;color:var(--muted);padding:14px 40px 70px;border-top:1px solid var(--rule)}
+
+.lnote{display:flex;gap:18px;align-items:flex-start;margin:22px 0;background:#fffdf7;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:16px 18px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.lnote>img{height:150px;flex:0 0 auto}
+.lnote .who{font-family:var(--hand);font-size:26px;color:var(--teal);display:block;line-height:1}
+.lnote h3{font-family:var(--serif);font-size:24px;margin:2px 0 8px}
+.lnote table{border-collapse:collapse;font-size:19px;margin:8px 0;background:#fff;width:100%}
+.lnote th{background:#e6f0ef;color:var(--teal);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 12px;text-align:left}
+.lnote td{padding:8px 12px;border-bottom:1px solid #eadfc4}
+.lnote td b{color:var(--terra)}
+.dicho{display:flex;gap:14px;align-items:center;background:linear-gradient(100deg,#fff6e0,#fffaf0);border:2px solid #e2c27a;border-radius:14px;padding:12px 16px;margin:22px 0}
+.dicho img{height:110px;flex:0 0 auto}
+.dicho .who{font-family:var(--hand);font-size:24px;color:#b27a12;display:block;line-height:1}
+.dicho .es{font-family:var(--serif);font-size:26px;font-style:italic;font-weight:bold;color:var(--ink);display:block;margin:2px 0}
+.dicho .en{font-size:17px;color:#2d2a26}
+
+.forms-btn{font:inherit;font-size:15px;background:#eef5f4;border:1px solid var(--teal);color:var(--teal);border-radius:999px;padding:4px 12px;cursor:pointer;margin-top:8px}
+.forms-panel{display:none;margin-top:10px;background:#fffaf0;border:1px solid var(--rule);border-left:6px solid var(--teal);border-radius:6px;padding:12px 16px;box-shadow:2px 3px 0 rgba(107,81,55,.12)}
+.forms-panel.show{display:block}
+.forms-panel h4{font-family:var(--serif);font-size:21px;margin:0 0 6px}
+.forms-panel table{border-collapse:collapse;font-size:19px;background:#fff}
+.forms-panel td{padding:6px 14px;border-bottom:1px solid #eadfc4}.forms-panel td:first-child{color:var(--muted);font-size:16px}
+.forms-panel td b{color:var(--terra)}.forms-panel p{margin:8px 0 0;font-size:16px}
+</style><script defer src="../../shared/read-aloud/read-aloud.js?target=es"></script><style>
+.lnote td .say{width:34px;height:34px;font-size:16px}
+.lnote .forms td:first-child{color:var(--muted);width:42%}
+.lnote .forms td.f{font-size:21px;font-weight:bold}
+.mw-acc{margin:8px 0 6px;background:#fffdf7;border:1px dashed #c9b58a;border-radius:8px;padding:6px 12px 8px;max-width:560px}
+.mw-acc span{display:block;font-size:13px;color:var(--muted);font-style:italic}
+.mw-acc button{min-width:36px;font-size:19px;padding:3px 8px;margin:4px 4px 0 0;border:1px solid var(--rule);border-bottom:2px solid #c7922c;background:#fff;border-radius:6px;cursor:pointer;color:var(--ink)}
+.mw-acc button:hover{border-color:var(--teal)}
+ol.typed{font-size:19px;line-height:2;margin:6px 0 6px 1.2em;padding:0}
+ol.typed li{margin:6px 0}
+ol.typed textarea{width:170px;max-width:100%;font:inherit;font-size:18px;padding:2px 8px;margin-left:8px;border:1px solid #9aa6b2;border-radius:4px;vertical-align:middle;resize:none;height:36px}
+.reveal-btn{background:var(--leather);color:#fff;border:0;border-radius:6px;padding:8px 14px;font-size:15px;cursor:pointer;font-family:inherit}
+.reveal-body{display:none;margin-top:10px;background:#fff;border-left:4px solid var(--green);padding:10px 14px;border-radius:4px;font-size:17px}
+.reveal-body.show{display:block}
+.dlg{margin:10px 0;border:1px solid var(--rule);background:#fffdf7;border-radius:6px;padding:8px 14px}
+.dlg p{margin:0;padding:10px 0;font-size:19px;line-height:1.6;border-top:2px solid var(--rule)}.dlg p:first-child{border-top:0}.dlg .sp{display:inline-block;min-width:118px;font:700 17px "Segoe UI",Arial,sans-serif;color:#fff;background:var(--terra);border-radius:14px;padding:3px 12px;margin-right:12px;text-align:center;letter-spacing:.02em}
+.reading{font-family:var(--serif);font-size:23px;line-height:1.75;background:#fffdf7;border:1px solid var(--rule);border-radius:4px;padding:14px 20px;margin:8px 0}
+.speaker{display:block;width:fit-content;margin:30px 0 8px;padding:4px 16px;border-radius:16px;background:var(--terra);color:#fff;font:700 19px "Segoe UI",Arial,sans-serif;letter-spacing:.02em;position:relative}.speaker:first-child{margin-top:4px}.sp.c1,.speaker.c1{background:#a5482b}.sp.c2,.speaker.c2{background:#2f6f73}.sp.c3,.speaker.c3{background:#2b5d9b}.sp.c4,.speaker.c4{background:#6b4a8a}.sp.c5,.speaker.c5{background:#4f7a2e}.lectura:has(+ .speaker){position:relative}.lectura:has(+ .speaker)::after{content:"";position:absolute;left:0;right:0;bottom:-17px;border-top:2px solid var(--rule)}
+.assess{background:#fffdf7;border:1px solid var(--rule);border-top:5px solid var(--terra);border-radius:6px;padding:16px 20px;margin:16px 0}
+.assess h3{font-family:var(--serif);font-size:26px;margin:0 0 6px}
+.btn-canvas{display:inline-block;background:var(--teal);color:#fff;text-decoration:none;font-weight:bold;font-size:18px;padding:10px 20px;border-radius:8px;margin-top:8px}
+.btn-canvas:hover{background:#245a5d}
+table.rub{border-collapse:collapse;width:100%;font-size:17px;background:#fff;margin:8px 0}
+table.rub th{background:#efe3c6;color:var(--sepia);font-size:14px;letter-spacing:.06em;text-transform:uppercase;padding:8px 10px;text-align:left}
+table.rub td{padding:8px 10px;border-bottom:1px solid #eadfc4;vertical-align:top}
+table.rub td:first-child{font-weight:bold;width:22%}
+.virtue{background:linear-gradient(100deg,rgba(47,111,115,.12),rgba(47,111,115,.02) 60%,transparent);border-left:5px solid var(--teal)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.chips span{background:#fff;border:1px solid var(--rule);border-radius:999px;padding:4px 12px 4px 6px;font-size:18px}
+.chips .say{width:32px;height:32px;font-size:15px;margin-right:4px}
+</style></head>
+<body>
+<div class="page">
+<div class="band" data-ra-skip><img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt=""><span><b>Optima Academy Online</b><small>An Education Experience Company</small></span><span class="where">Spanish 2 · Semester 2<br>Módulo 7 · Lo que haría yo</span></div>
+<div class="hero" data-ra-skip><img class="paint" src="img/sorolla-banda.jpg" alt="Two women in long white dresses walk on the sand by the sea; one holds a white parasol, and the wind moves their veils"><span class="tape l"></span><span class="tape r"></span></div>
+<div class="titlecard"><div class="kick">Spanish 2 · Módulo 7 · Lo que haría yo</div><h1>Vocabulario · Módulo 7</h1><div class="sub">By the sea at Valencia, and a train trip across Spain · 22 new words</div></div>
+<div class="caption">El cuaderno de viaje, página 7: Joaquín Sorolla, <i>Paseo a orillas del mar</i> (A walk by the sea), 1909, Museo Sorolla, Madrid (public domain). His wife Clotilde and their daughter María walk on the beach at Valencia.</div>
+<div class="info"><div><span class="l">Course</span><span class="v">Spanish 2 · Semester 2</span></div><div><span class="l">Module</span><span class="v">Módulo 7 · Lo que haría yo</span></div><div><span class="l">Page</span><span class="v">Vocabulary (use it all module long)</span></div></div>
+<main>
+<div class="guide"><img src="../img/guides/lucas-mira.png" alt="Lucas, our guide"><div class="bubble"><span class="who">Lucas</span>This is your word page for the whole module. Click 🔊 to hear each word, then say it out loud. Click the second 🔊 to hear it in a sentence. Come back here whenever you need a word. <button class="listen" data-audio="guias/lucas-66b52dde72.mp3" aria-label="Listen to Lucas">🔊 Listen</button></div></div>
+<section class="card wash"><span class="kick">How to use this page</span><ul class="goals"><li><b>Listen, then repeat</b> each word, article and all (<i>la orilla</i>, <i>el billete</i>).</li><li><b>Look at the picture</b> while you say the word: your memory links them.</li><li>The examples use Spanish you already know. Read the English only after you have tried the Spanish.</li><li>The voice is from Spain: listen for the soft “th” sound in words like <i>Valencia</i> and <i>gracias</i>.</li></ul></section>
+<section class="card "><span class="kick">Sección A · by the sea</span><h2>A orillas del mar</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-orilla.mp3" aria-label="Listen: la orilla">🔊</button></td><td class="pic"><img src="img/vocab/orilla.jpg" alt="the shore, the edge (a orillas del mar = by the sea)" loading="lazy"><small>Joaquín Sorolla, <i>Joaquín Sorolla - Buscando Mariscos, Playa de Valencia</i>, 1907</small></td><td><span class="es">la orilla</span><br><span class="en">the shore, the edge (a orillas del mar = by the sea)</span></td><td class="ex"><button class="say" data-audio="vocab/m07-orilla-ej.mp3" aria-label="Listen to the example">🔊</button> Los niños juegan en la orilla.<i>The children play on the shore.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-arena.mp3" aria-label="Listen: la arena">🔊</button></td><td class="pic"><img src="img/vocab/arena.jpg" alt="the sand" loading="lazy"><small>Angel Lite Photography, <i>Natures Magic Patterns of Gold</i></small></td><td><span class="es">la arena</span><br><span class="en">the sand</span></td><td class="ex"><button class="say" data-audio="vocab/m07-arena-ej.mp3" aria-label="Listen to the example">🔊</button> Hay mucha arena en la playa.<i>There is a lot of sand on the beach.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-ola.mp3" aria-label="Listen: la ola">🔊</button></td><td class="pic"><img src="img/vocab/ola.jpg" alt="the wave" loading="lazy"><small>piropiro3, <i>Sea waves breaking</i></small></td><td><span class="es">la ola</span><br><span class="en">the wave</span></td><td class="ex"><button class="say" data-audio="vocab/m07-ola-ej.mp3" aria-label="Listen to the example">🔊</button> Hoy las olas son muy grandes.<i>Today the waves are very big.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-sombrilla.mp3" aria-label="Listen: la sombrilla">🔊</button></td><td class="pic"><img src="img/vocab/sombrilla.jpg" alt="the beach umbrella, the parasol" loading="lazy"><small>Joaquín Sorolla, <i>Joaquín Sorolla y Bastida - Playa Valencia (1906)</i>, 1906</small></td><td><span class="es">la sombrilla</span><br><span class="en">the beach umbrella, the parasol</span></td><td class="ex"><button class="say" data-audio="vocab/m07-sombrilla-ej.mp3" aria-label="Listen to the example">🔊</button> Mi abuela descansa con su sombrilla.<i>My grandmother rests with her parasol.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-abanico.mp3" aria-label="Listen: el abanico">🔊</button></td><td class="pic"><img src="img/vocab/abanico.jpg" alt="the fan (held in the hand)" loading="lazy"><small>Roberto Fiadone, <i>Abanico hueso, español, con espejo retrovisor (Spanish bone fan, c. 1850, museum photo)</i>, 2017-11-26 16:12:07</small></td><td><span class="es">el abanico</span><br><span class="en">the fan (held in the hand)</span></td><td class="ex"><button class="say" data-audio="vocab/m07-abanico-ej.mp3" aria-label="Listen to the example">🔊</button> Hace calor. Necesito un abanico.<i>It&#x27;s hot. I need a fan.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-barco.mp3" aria-label="Listen: el barco">🔊</button></td><td class="pic"><img src="img/vocab/barco.jpg" alt="the boat" loading="lazy"><small>Joaquín Sorolla, <i>Joaquín Sorolla - Barcas en la Playa, Valencia (1894)</i>, 1894</small></td><td><span class="es">el barco</span><br><span class="en">the boat</span></td><td class="ex"><button class="say" data-audio="vocab/m07-barco-ej.mp3" aria-label="Listen to the example">🔊</button> El barco llega a la playa.<i>The boat arrives at the beach.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-vela.mp3" aria-label="Listen: la vela">🔊</button></td><td class="pic"><img src="img/vocab/vela.jpg" alt="the sail" loading="lazy"><small>Joaquín Sorolla, <i>Joaquín Sorolla - Playa de Valencia (1910)</i>, 1910</small></td><td><span class="es">la vela</span><br><span class="en">the sail</span></td><td class="ex"><button class="say" data-audio="vocab/m07-vela-ej.mp3" aria-label="Listen to the example">🔊</button> El barco tiene una vela blanca.<i>The boat has a white sail.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-pescador.mp3" aria-label="Listen: el pescador / la pescadora">🔊</button></td><td class="pic"><img src="img/vocab/pescador.jpg" alt="the fisherman / the fisherwoman" loading="lazy"><small>Joaquín Sorolla, <i>Joaquín Sorolla y Bastida - Los pescadores valencianos (1895)</i>, 1895</small></td><td><span class="es">el pescador / la pescadora</span><br><span class="en">the fisherman / the fisherwoman</span></td><td class="ex"><button class="say" data-audio="vocab/m07-pescador-ej.mp3" aria-label="Listen to the example">🔊</button> El pescador trabaja en el mar.<i>The fisherman works on the sea.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-traje-de-bano.mp3" aria-label="Listen: el traje de baño">🔊</button></td><td class="pic"><img src="img/vocab/traje-de-bano.jpg" alt="the swimsuit" loading="lazy"><small>The Metropolitan Museum of Art, <i>Bathing suit, British, 1900 to 1910 (The Metropolitan Museum of Art)</i>, 1900 to 1910</small></td><td><span class="es">el traje de baño</span><br><span class="en">the swimsuit</span></td><td class="ex"><button class="say" data-audio="vocab/m07-traje-de-bano-ej.mp3" aria-label="Listen to the example">🔊</button> Llevo mi traje de baño a la playa.<i>I take my swimsuit to the beach.</i></td></tr></tbody></table></div></section>
+<div class="tip"><img src="../img/guides/martina-consejo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span><i>El pescador</i> comes from <i>el pescado</i>, the fish you eat. Add <b>-dor</b> and you get the person who does it: <i>pescador</i>, the person who fishes. For a woman: <i>la pescadora</i>. <button class="listen" data-audio="guias/martina-m07-tip-pescador.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">Sección B · traveling through Spain</span><h2>De viaje por España</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-tren.mp3" aria-label="Listen: el tren">🔊</button></td><td class="pic"><img src="img/vocab/tren.jpg" alt="the train" loading="lazy"><small>CARLOS TEIXIDOR CADENAS, <i>Antigua locomotora de vapor “Pucheta”, año 1887. Estación de Delicias, Museo del Ferrocarril de Madrid. España</i>, 2021-02-19 09:56:23</small></td><td><span class="es">el tren</span><br><span class="en">the train</span></td><td class="ex"><button class="say" data-audio="vocab/m07-tren-ej.mp3" aria-label="Listen to the example">🔊</button> Tomo el tren a Valencia.<i>I take the train to Valencia.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-estacion-de-tren.mp3" aria-label="Listen: la estación de tren">🔊</button></td><td class="pic"><img src="img/vocab/estacion-de-tren.jpg" alt="the train station" loading="lazy"><small>Jorge Franganillo from Barcelona, Spain, <i>Valencia- Estación del Norte (25016382220)</i>, 2016-02-13 16:24</small></td><td><span class="es">la estación de tren</span><br><span class="en">the train station</span></td><td class="ex"><button class="say" data-audio="vocab/m07-estacion-de-tren-ej.mp3" aria-label="Listen to the example">🔊</button> La estación de tren está cerca del hotel.<i>The train station is near the hotel.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-billete.mp3" aria-label="Listen: el billete">🔊</button></td><td class="pic"><img src="img/vocab/billete.jpg" alt="the ticket (in Spain; el boleto in Latin America)" loading="lazy"><small>Zarateman, <i>Billete de tren regional, Vitoria to Miranda</i>, 2009</small></td><td><span class="es">el billete</span><br><span class="en">the ticket (in Spain; el boleto in Latin America)</span></td><td class="ex"><button class="say" data-audio="vocab/m07-billete-ej.mp3" aria-label="Listen to the example">🔊</button> Compro un billete de tren.<i>I buy a train ticket.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-reservar.mp3" aria-label="Listen: reservar">🔊</button></td><td class="pic"><img src="img/vocab/reservar.jpg" alt="to reserve, to book" loading="lazy"><small>Rafael Ortega Díaz, <i>Recepción de hotel</i>, 2021-07-11</small></td><td><span class="es">reservar</span><br><span class="en">to reserve, to book</span></td><td class="ex"><button class="say" data-audio="vocab/m07-reservar-ej.mp3" aria-label="Listen to the example">🔊</button> Voy a reservar una habitación en el hotel.<i>I&#x27;m going to book a room at the hotel.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-tarjeta-postal.mp3" aria-label="Listen: la tarjeta postal">🔊</button></td><td class="pic"><img src="img/vocab/tarjeta-postal.jpg" alt="the postcard" loading="lazy"><small>Aussie~mobs, <i>Balmoral Beach near Sydney, Australia - circa 1900</i></small></td><td><span class="es">la tarjeta postal</span><br><span class="en">the postcard</span></td><td class="ex"><button class="say" data-audio="vocab/m07-tarjeta-postal-ej.mp3" aria-label="Listen to the example">🔊</button> Escribo una tarjeta postal a mi abuela.<i>I write a postcard to my grandmother.</i></td></tr></tbody></table></div></section>
+<div class="tip"><img src="../img/guides/martina-consejo.png" alt="Martina the cat"><div><span class="who">Martina's tip</span>In Spain a ticket is <b>el billete</b>. In México and most of Latin America it is <b>el boleto</b>, the word you already know. Both are correct! <button class="listen" data-audio="guias/martina-m07-tip-billete.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+<section class="card "><span class="kick">Sección C · advice and courtesy</span><h2>Consejos y cortesía</h2><div class="tablewrap"><table class="vt"><thead><tr><th>🔊</th><th>Picture</th><th>Word</th><th>Example</th></tr></thead><tbody><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-consejo.mp3" aria-label="Listen: el consejo">🔊</button></td><td class="pic"><img src="img/vocab/consejo.jpg" alt="the piece of advice" loading="lazy"><small>juhansonin, <i>Deep conversation</i></small></td><td><span class="es">el consejo</span><br><span class="en">the piece of advice</span></td><td class="ex"><button class="say" data-audio="vocab/m07-consejo-ej.mp3" aria-label="Listen to the example">🔊</button> Mi madre me da un consejo.<i>My mother gives me a piece of advice.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-deber.mp3" aria-label="Listen: deber + infinitive">🔊</button></td><td class="pic"><img src="img/vocab/deber.jpg" alt="should, ought to (debo, debes, debe…)" loading="lazy"><small>Albert Anker, <i>Die Schulaufgaben (Homework)</i>, 1906</small></td><td><span class="es">deber + infinitive</span><br><span class="en">should, ought to (debo, debes, debe…)</span></td><td class="ex"><button class="say" data-audio="vocab/m07-deber-ej.mp3" aria-label="Listen to the example">🔊</button> Debes reservar el billete.<i>You should book the ticket.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-en-tu-lugar.mp3" aria-label="Listen: en tu lugar">🔊</button></td><td class="pic"><img src="img/vocab/en-tu-lugar.jpg" alt="in your place, if I were you" loading="lazy"><small>wesleynitsckie, <i>A Thinking Man</i></small></td><td><span class="es">en tu lugar</span><br><span class="en">in your place, if I were you</span></td><td class="ex"><button class="say" data-audio="vocab/m07-en-tu-lugar-ej.mp3" aria-label="Listen to the example">🔊</button> Yo, en tu lugar, tomo el tren.<i>If I were you, I&#x27;d take the train.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-elegir.mp3" aria-label="Listen: elegir (e → i)">🔊</button></td><td class="pic"><img src="img/vocab/elegir.jpg" alt="to choose" loading="lazy"><small>Pero Kvrzica, <i>Choose- Tresnjevacki plac</i></small></td><td><span class="es">elegir (e → i)</span><br><span class="en">to choose</span></td><td class="ex"><button class="say" data-audio="vocab/m07-elegir-ej.mp3" aria-label="Listen to the example">🔊</button> Tú eliges el restaurante.<i>You choose the restaurant.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-recomendar.mp3" aria-label="Listen: recomendar (e → ie)">🔊</button></td><td class="pic"><img src="img/vocab/recomendar.jpg" alt="to recommend" loading="lazy"><small>Makuahine Pa'i Ki'i, <i>Washington DC--October 18 2007--Tour Guide Pointing to the Bricked-up Window where the Commodore Decatur&#x27;s Ghost lives</i></small></td><td><span class="es">recomendar (e → ie)</span><br><span class="en">to recommend</span></td><td class="ex"><button class="say" data-audio="vocab/m07-recomendar-ej.mp3" aria-label="Listen to the example">🔊</button> Te recomiendo el museo.<i>I recommend the museum to you.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-con-permiso.mp3" aria-label="Listen: con permiso">🔊</button></td><td class="pic"><img src="img/vocab/con-permiso.jpg" alt="excuse me (to pass by)" loading="lazy"><small>Francis Lenn, <i>Diada de Sant Jordi</i></small></td><td><span class="es">con permiso</span><br><span class="en">excuse me (to pass by)</span></td><td class="ex"><button class="say" data-audio="vocab/m07-con-permiso-ej.mp3" aria-label="Listen to the example">🔊</button> Con permiso, señora.<i>Excuse me, ma&#x27;am.</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-perdon.mp3" aria-label="Listen: perdón">🔊</button></td><td class="pic"><img src="img/vocab/perdon.jpg" alt="sorry, excuse me" loading="lazy"><small>freestocks.org, <i>Coffee apology</i></small></td><td><span class="es">perdón</span><br><span class="en">sorry, excuse me</span></td><td class="ex"><button class="say" data-audio="vocab/m07-perdon-ej.mp3" aria-label="Listen to the example">🔊</button> Perdón, ¿dónde está la estación?<i>Excuse me, where is the station?</i></td></tr><tr><td style="width:52px"><button class="say" data-audio="vocab/m07-con-mucho-gusto.mp3" aria-label="Listen: con mucho gusto">🔊</button></td><td class="pic"><img src="img/vocab/con-mucho-gusto.jpg" alt="gladly, with pleasure" loading="lazy"><small>British Red Cross., <i>Care in the home</i></small></td><td><span class="es">con mucho gusto</span><br><span class="en">gladly, with pleasure</span></td><td class="ex"><button class="say" data-audio="vocab/m07-con-mucho-gusto-ej.mp3" aria-label="Listen to the example">🔊</button> ¿Me das el mapa? ¡Con mucho gusto!<i>Will you give me the map? Gladly!</i></td></tr></tbody></table></div></section>
+<div class="tip"><img src="../img/guides/martina-mira.png" alt="Martina the cat"><div><span class="who">Martina's tip</span><i>Deber</i> is a regular -er verb: <i>debo, debes, debe, debemos, deben</i>. Put an infinitive right after it: <i>Debes reservar el billete.</i> <button class="listen" data-audio="guias/martina-m07-tip-deber.mp3" aria-label="Listen to Martina">🔊 Listen</button></div></div>
+</main>
+<footer>Paintings and photographs: public domain or open licenses, via Wikimedia Commons and museum open-access collections (each credited under its picture). Sorolla banner: Museo Sorolla, Madrid, public domain. Lucas and Martina: AI-generated illustrations based on photos used with permission. Voices and sounds: ElevenLabs. Spanish 2 (0708350) · Semester 2 · Módulo 7.</footer>
+</div>
+<script>
+(function(){var A='../audio/',p=new Audio(),act=null;function off(){if(act){act.classList.remove('playing');act=null}}
+p.addEventListener('ended',off);
+document.addEventListener('click',function(e){
+ var el=e.target.closest('[data-audio]');
+ if(el){e.preventDefault();if(act===el&&!p.paused){p.pause();off();return}off();p.src=A+el.getAttribute('data-audio');p.currentTime=0;
+  var q=p.play();if(q&&q.then)q.then(function(){el.classList.add('playing');act=el}).catch(function(){});return}
+ var r=e.target.closest('.widget-reset');if(r){var w=r.closest('.optima-widget');w.querySelectorAll('.widget-options button').forEach(function(b){b.classList.remove('correct','incorrect')});
+  var f=w.querySelector('.widget-feedback');f.classList.remove('show');f.textContent='';w.dataset.tries='0';return}
+ var b=e.target.closest('.ow-eval .widget-options button');if(b){var w2=b.closest('.optima-widget'),ok=b.dataset.correct==='true',fb=w2.querySelector('.widget-feedback');
+  b.classList.add(ok?'correct':'incorrect');w2.dataset.tries=String((+w2.dataset.tries||0)+1);
+  if(ok){fb.textContent=(w2.dataset.yes||'¡Muy bien!')+' '+(w2.dataset.why||'');
+   var all=document.querySelectorAll('.ow-eval'),done=[].filter.call(all,function(x){return x.querySelector('button.correct')}).length;
+   if(all.length&&done===all.length&&window.Martina)setTimeout(window.Martina.celebrate,600);}
+  else{fb.textContent=(+w2.dataset.tries>=2&&w2.dataset.hint)?('Martina\'s hint: '+w2.dataset.hint):(w2.dataset.no||'Not quite. Try again.');}
+  fb.classList.add('show')}
+});})();
+/* speaker labels: one color per person (David 2026-12-09: names must stand out) */
+(function(){function tag(els,key){var m={};els.forEach(function(e){if(/\bc\d\b/.test(e.className))return;var n=key(e);if(!(n in m))m[n]=Object.keys(m).length%5+1;e.classList.add('c'+m[n]);});}
+document.querySelectorAll('.dlg').forEach(function(d){tag(d.querySelectorAll('.sp'),function(e){return e.textContent.replace(':','').trim().toLowerCase();});});
+tag(document.querySelectorAll('.speaker'),function(e){return e.textContent.split(/[,\u00b7]/)[0].trim().toLowerCase();});})();
+
+(function(){document.addEventListener('click',function(e){
+ var b=e.target.closest('.forms-btn');if(b){var p=b.parentNode.querySelector('.forms-panel');if(p)p.classList.toggle('show');return}
+ var o=e.target.closest('.ow-eval .widget-options button');if(o&&o.dataset.correct!=='true'){var w=o.closest('.optima-widget');
+  if((+w.dataset.tries||0)>=2){var p2=w.querySelector('.forms-panel');if(p2)p2.classList.add('show')}}});})();
+</script>
+<script src="../../my-work.js"></script>
+<script src="../../martina.js" data-img="../img/guides/" data-mod="m07"></script>
+</body></html>
