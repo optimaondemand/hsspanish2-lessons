@@ -1,0 +1,8 @@
+Sound effects for the 3D party in Lesson 8.03 (zapateo3d.js), generated with ElevenLabs (text to sound v2) for this course, 2026-12-11; loudness-normalised:
+  guiro.mp3    a güiro scraped in son rhythm (Chucho plays it)
+  maracas.mp3  maracas shaken (Tomás)
+  sorbo.mp3    a polite sip and "ahh" (don Anselmo)
+  brindis.mp3  two glasses clink (Pepe and Lola's toast)
+  platos.mp3   plates stacked on a table (Caridad)
+Music (s2/audio/game/zapateo/musica.mp3): an original Cuban son generated with ElevenLabs Music for this course.
+- rasgueo.mp3 (tres strum) and bongo.mp3 (bongó pattern): ElevenLabs sound effects (text to sound v2), made 2026-12-11 for Round 2's orchestra. AI-generated.

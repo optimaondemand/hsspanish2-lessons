@@ -1,0 +1,444 @@
+{
+ "title": "La fiesta del zapateo",
+ "painting": {
+  "img": "m08/img/landaluze-zapateo.jpg",
+  "ratio": 0.8511111111111112,
+  "credit": "Víctor Patricio de Landaluze, El zapateo, Cuba, 1800s. Public domain."
+ },
+ "patio": {
+  "img": "m08/img/game/patio-trinidad.jpg",
+  "ratio": 0.6640625,
+  "credit": "A patio in Trinidad, Cuba. Photo: Panther, CC BY-SA 3.0, Wikimedia Commons."
+ },
+ "music": {
+  "audio": "audio/juego/m08-son-orquesta.mp3",
+  "credit": "Music: an AI-generated son, made with ElevenLabs Music for this course."
+ },
+ "people": {
+  "rafael": {
+   "name": "Rafael",
+   "role": "a guest from Puerto Rico · usted",
+   "box": [
+    0.133,
+    0.41,
+    0.125,
+    0.4
+   ],
+   "face": "m08/img/game/cara-rafael.jpg",
+   "usted": true,
+   "intro": "Buenas tardes. Soy Rafael. Soy de Puerto Rico y toco el cuatro.",
+   "intro_audio": "audio/juego/m08-intro-rafael.mp3",
+   "thanks": "Muchas gracias. Es usted muy amable.",
+   "thanks_audio": "audio/juego/m08-gracias-rafael.mp3"
+  },
+  "pepe": {
+   "name": "Pepe",
+   "role": "a dancer",
+   "box": [
+    0.34,
+    0.4,
+    0.215,
+    0.49
+   ],
+   "face": "m08/img/game/cara-pepe.jpg",
+   "usted": false,
+   "intro": "¡Hola! Soy Pepe. Bailo el zapateo con Lola.",
+   "intro_audio": "audio/juego/m08-intro-pepe.mp3",
+   "thanks": "¡Gracias!",
+   "thanks_audio": "audio/juego/m08-gracias-pepe.mp3"
+  },
+  "lola": {
+   "name": "Lola",
+   "role": "a dancer",
+   "box": [
+    0.578,
+    0.38,
+    0.19,
+    0.44
+   ],
+   "face": "m08/img/game/cara-lola.jpg",
+   "usted": false,
+   "intro": "Soy Lola. ¡Me encanta bailar!",
+   "intro_audio": "audio/juego/m08-intro-lola.mp3",
+   "thanks": "¡Ay, gracias!",
+   "thanks_audio": "audio/juego/m08-gracias-lola.mp3"
+  },
+  "caridad": {
+   "name": "Caridad",
+   "role": "Lola's neighbor",
+   "box": [
+    0.806,
+    0.4,
+    0.085,
+    0.22
+   ],
+   "face": "m08/img/game/cara-caridad.jpg",
+   "usted": false,
+   "intro": "Soy Caridad, la vecina de Lola.",
+   "intro_audio": "audio/juego/m08-intro-caridad.mp3",
+   "thanks": "¡Muchas gracias!",
+   "thanks_audio": "audio/juego/m08-gracias-caridad.mp3"
+  },
+  "tomas": {
+   "name": "Tomás",
+   "role": "the guitar player",
+   "box": [
+    0.715,
+    0.57,
+    0.21,
+    0.34
+   ],
+   "face": "m08/img/game/cara-tomas.jpg",
+   "usted": false,
+   "intro": "Soy Tomás. Toco la guitarra en la orquesta.",
+   "intro_audio": "audio/juego/m08-intro-tomas.mp3",
+   "thanks": "¡Gracias! ¡Qué bien!",
+   "thanks_audio": "audio/juego/m08-gracias-tomas.mp3"
+  },
+  "chucho": {
+   "name": "Chucho",
+   "role": "the güiro player",
+   "box": [
+    0.93,
+    0.44,
+    0.07,
+    0.11
+   ],
+   "face": "m08/img/game/cara-chucho.jpg",
+   "usted": false,
+   "intro": "¡Oye! Soy Chucho. Toco el güiro.",
+   "intro_audio": "audio/juego/m08-intro-chucho.mp3",
+   "thanks": "¡Gracias!",
+   "thanks_audio": "audio/juego/m08-gracias-chucho.mp3"
+  },
+  "anselmo": {
+   "name": "don Anselmo",
+   "role": "Lola's grandfather · usted",
+   "box": [
+    0.935,
+    0.555,
+    0.065,
+    0.25
+   ],
+   "face": "m08/img/game/cara-anselmo.jpg",
+   "usted": true,
+   "intro": "Buenas tardes. Soy don Anselmo, el abuelo de Lola.",
+   "intro_audio": "audio/juego/m08-intro-anselmo.mp3",
+   "thanks": "Gracias. Muy amable.",
+   "thanks_audio": "audio/juego/m08-gracias-anselmo.mp3"
+  }
+ },
+ "objects": {
+  "guiro": {
+   "name": "el güiro",
+   "img": "m08/img/vocab/guiro.jpg"
+  },
+  "flor": {
+   "name": "la flor",
+   "img": "m08/img/vocab/flor.jpg"
+  },
+  "bebida": {
+   "name": "la bebida",
+   "img": "m08/img/vocab/bebida.jpg"
+  },
+  "plato": {
+   "name": "los platos",
+   "img": "m08/img/vocab/plato.jpg"
+  },
+  "maracas": {
+   "name": "las maracas",
+   "img": "m08/img/vocab/maracas.jpg"
+  },
+  "pastel": {
+   "name": "el pastel",
+   "img": "m08/img/vocab/pastel.jpg"
+  },
+  "vaso": {
+   "name": "los vasos",
+   "img": "m08/img/vocab/vaso.jpg"
+  },
+  "cuatro": {
+   "name": "el cuatro",
+   "img": "m08/img/vocab/cuatro.jpg"
+  },
+  "tambor": {
+   "name": "el tambor",
+   "img": "m08/img/game/tambor.jpg"
+  },
+  "guitarra": {
+   "name": "la guitarra",
+   "img": "m08/img/game/guitarra.jpg"
+  }
+ },
+ "round1": [
+  {
+   "who": "chucho",
+   "also": [],
+   "obj": "guiro",
+   "ask": "¿Me pasas el güiro?",
+   "ask_audio": "audio/juego/m08-r1-1-chucho.mp3",
+   "options": [
+    "Sí, te lo paso.",
+    "Sí, te la paso.",
+    "Sí, se lo paso."
+   ],
+   "answer": "Sí, te lo paso.",
+   "why": "Chucho says pasas (tú): te. El güiro: lo.",
+   "gloss": ""
+  },
+  {
+   "who": "lola",
+   "also": [],
+   "obj": "flor",
+   "ask": "¿Me pasas la flor?",
+   "ask_audio": "audio/juego/m08-r1-2-lola.mp3",
+   "options": [
+    "Sí, te la paso.",
+    "Sí, te lo paso.",
+    "Sí, me la paso."
+   ],
+   "answer": "Sí, te la paso.",
+   "why": "Lola says me, so you say te. La flor: la.",
+   "gloss": ""
+  },
+  {
+   "who": "anselmo",
+   "also": [],
+   "obj": "bebida",
+   "ask": "¿Me pasa la bebida, por favor?",
+   "ask_audio": "audio/juego/m08-r1-3-anselmo.mp3",
+   "options": [
+    "Sí, se la paso.",
+    "Sí, te la paso.",
+    "Sí, se lo paso."
+   ],
+   "answer": "Sí, se la paso.",
+   "why": "Don Anselmo says pasa: usted, so se. La bebida: la.",
+   "gloss": ""
+  },
+  {
+   "who": "caridad",
+   "also": [],
+   "obj": "plato",
+   "ask": "¿Me pasas los platos?",
+   "ask_audio": "audio/juego/m08-r1-4-caridad.mp3",
+   "options": [
+    "Sí, te los paso.",
+    "Sí, te las paso.",
+    "Sí, se los paso."
+   ],
+   "answer": "Sí, te los paso.",
+   "why": "Caridad says pasas (tú): te. Los platos: los.",
+   "gloss": ""
+  },
+  {
+   "who": "tomas",
+   "also": [],
+   "obj": "maracas",
+   "ask": "¿Me pasas las maracas?",
+   "ask_audio": "audio/juego/m08-r1-5-tomas.mp3",
+   "options": [
+    "Sí, te las paso.",
+    "Sí, te los paso.",
+    "Sí, se las paso."
+   ],
+   "answer": "Sí, te las paso.",
+   "why": "Tomás says pasas (tú): te. Las maracas: las.",
+   "gloss": ""
+  },
+  {
+   "who": "rafael",
+   "also": [],
+   "obj": "pastel",
+   "ask": "Buenas tardes. ¿Me pasa el pastel, por favor?",
+   "ask_audio": "audio/juego/m08-r1-6-rafael.mp3",
+   "options": [
+    "Sí, se lo paso.",
+    "Sí, te lo paso.",
+    "Sí, se la paso."
+   ],
+   "answer": "Sí, se lo paso.",
+   "why": "Rafael says pasa: usted, so se. El pastel: lo.",
+   "gloss": ""
+  },
+  {
+   "who": "pepe",
+   "also": [
+    "lola"
+   ],
+   "obj": "vaso",
+   "ask": "Lola y yo bailamos mucho. ¿Nos pasas los vasos?",
+   "ask_audio": "audio/juego/m08-r1-7-pepe.mp3",
+   "options": [
+    "Sí, se los paso.",
+    "Sí, nos los paso.",
+    "Sí, te los paso."
+   ],
+   "answer": "Sí, se los paso.",
+   "why": "Pepe asks for himself and Lola: two people → se. Los vasos: los.",
+   "gloss": "Can you pass us the glasses? (us = Pepe and Lola)"
+  }
+ ],
+ "round2": [
+  {
+   "who": "chucho",
+   "obj": "guiro",
+   "ask": "Dime dónde está el güiro. ¿Me lo das?",
+   "ask_audio": "audio/juego/m08-r2-1-chucho.mp3",
+   "answer": [
+    "Sí,",
+    "te",
+    "lo",
+    "doy."
+   ],
+   "extra": [
+    "se",
+    "la",
+    "das."
+   ],
+   "why": "Chucho says das (tú): te lo doy.",
+   "gloss": "Dime = tell me.",
+   "also": []
+  },
+  {
+   "who": "pepe",
+   "obj": "maracas",
+   "ask": "Ven, por favor. ¿Me das las maracas?",
+   "ask_audio": "audio/juego/m08-r2-2-pepe.mp3",
+   "answer": [
+    "Sí,",
+    "te",
+    "las",
+    "doy."
+   ],
+   "extra": [
+    "me",
+    "los",
+    "das."
+   ],
+   "why": "Pepe says das (tú): te las doy.",
+   "gloss": "Ven = come.",
+   "also": []
+  },
+  {
+   "who": "rafael",
+   "obj": "cuatro",
+   "ask": "Perdone, ¿me trae el cuatro?",
+   "ask_audio": "audio/juego/m08-r2-3-rafael.mp3",
+   "answer": [
+    "Sí,",
+    "se",
+    "lo",
+    "traigo."
+   ],
+   "extra": [
+    "te",
+    "la",
+    "trae."
+   ],
+   "why": "Rafael says trae (usted): se lo traigo.",
+   "gloss": "Perdone = excuse me (usted).",
+   "also": []
+  },
+  {
+   "who": "anselmo",
+   "obj": "tambor",
+   "ask": "Escuche, ¿me presta el tambor, por favor?",
+   "ask_audio": "audio/juego/m08-r2-4-anselmo.mp3",
+   "answer": [
+    "Sí,",
+    "se",
+    "lo",
+    "presto."
+   ],
+   "extra": [
+    "te",
+    "le",
+    "los"
+   ],
+   "why": "Don Anselmo says presta (usted): se lo presto.",
+   "gloss": "Escuche = listen (usted).",
+   "also": []
+  },
+  {
+   "who": "tomas",
+   "obj": "guitarra",
+   "ask": "Lola canta y yo toco. ¿Nos traes la guitarra?",
+   "ask_audio": "audio/juego/m08-r2-5-tomas.mp3",
+   "answer": [
+    "Sí,",
+    "se",
+    "la",
+    "traigo."
+   ],
+   "extra": [
+    "nos",
+    "te",
+    "lo"
+   ],
+   "why": "Tomás asks for himself and Lola: two people → se. La guitarra: la.",
+   "gloss": "Can you bring us the guitar? (us = Tomás and Lola)",
+   "also": [
+    "lola"
+   ]
+  }
+ ],
+ "spots": {
+  "chucho": [
+   0.1,
+   0.6
+  ],
+  "pepe": [
+   0.3,
+   0.86
+  ],
+  "rafael": [
+   0.64,
+   0.86
+  ],
+  "anselmo": [
+   0.88,
+   0.66
+  ],
+  "tomas": [
+   0.5,
+   0.24
+  ]
+ },
+ "scatter": {
+  "guiro": [
+   0.45,
+   0.7
+  ],
+  "maracas": [
+   0.76,
+   0.42
+  ],
+  "cuatro": [
+   0.2,
+   0.3
+  ],
+  "tambor": [
+   0.93,
+   0.25
+  ],
+  "guitarra": [
+   0.6,
+   0.55
+  ]
+ },
+ "panel": {
+  "title": "All the double object pronouns",
+  "html": "<table><tr><td>to me</td><td><em>me</em> lo · <em>me</em> la · <em>me</em> los · <em>me</em> las</td></tr><tr><td>to you (a friend)</td><td><em>te</em> lo · <em>te</em> la · <em>te</em> los · <em>te</em> las</td></tr><tr><td>to him, her, you (usted), them, you all</td><td><em>se</em> lo · <em>se</em> la · <em>se</em> los · <em>se</em> las</td></tr><tr><td>to us</td><td><em>nos</em> lo · <em>nos</em> la · <em>nos</em> los · <em>nos</em> las</td></tr></table><p>The person first, then the thing, both before the verb. A friend says <em>pasas</em>: te lo paso. Usted says <em>pasa</em>: se lo paso. Two people say <em>nos</em>: se lo paso. Lo = el…, la = la…, los = los…, las = las….</p>"
+ },
+ "tray1": [
+  "guiro",
+  "flor",
+  "bebida",
+  "plato",
+  "maracas",
+  "pastel",
+  "vaso",
+  "cuatro"
+ ]
+}

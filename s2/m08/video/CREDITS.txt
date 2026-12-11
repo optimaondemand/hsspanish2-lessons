@@ -1,0 +1,7 @@
+El zapateo, brought to life (Spanish 2 S2, Lesson 8.03, Round 1)
+- After Víctor Patricio de Landaluze, "El zapateo" (Cuba, 19th century), public domain (s2/m08/img/landaluze-zapateo.jpg).
+- poster.jpg: the painting widened to 16:9 with ElevenLabs (gpt-image-2.5) for this course, 2026-12-11. AI-assisted.
+- loop.mp4 and the four reaction clips (flor, bebida, pastel, vasos): ElevenLabs (Google Veo 3.1 Fast),
+  made 2026-12-11 for this course from the widened painting (first and last frame). AI-generated. Re-encoded 1280x720 H.264.
+- Music (s2/audio/game/zapateo/musica.mp3): original Cuban son / guaracha, ElevenLabs Music, made for this course. AI-generated.
+- Chucho (güiro), Tomás (maracas) and Caridad (plates) react with painted props drawn in code (fiesta-m08.js), not video (David 2026-12-11).

@@ -1,0 +1,10 @@
+Textures for zapateo3d.js (Spanish 2 S2, Lesson 8.03, 3D party after Landaluze's El zapateo), 2026-12-11.
+All from Poly Haven (https://polyhaven.com), CC0 (public domain), 1k JPG, resized/recompressed:
+  clay_floor_001      veranda floor          https://polyhaven.com/a/clay_floor_001
+  roof_planks         slatted roof           https://polyhaven.com/a/roof_planks
+  rough_wood          posts, beam, tables    https://polyhaven.com/a/rough_wood
+  weathered_plank_siding  yard fence         https://polyhaven.com/a/weathered_plank_siding
+  thatch_roof_angled  the bohio's roof       https://polyhaven.com/a/thatch_roof_angled
+  clay_plaster        house and hut walls    https://polyhaven.com/a/clay_plaster
+  dry_ground_01       the yard               https://polyhaven.com/a/dry_ground_01
+  palm_tree_bark      royal palm trunks      https://polyhaven.com/a/palm_tree_bark
