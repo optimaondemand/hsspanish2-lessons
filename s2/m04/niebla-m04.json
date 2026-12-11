@@ -1,0 +1,648 @@
+{
+ "id": "niebla-m04",
+ "title": "El sendero en la niebla",
+ "subtitle": "The path in the fog",
+ "where": "Spanish 2 · Módulo 4 · Lección 4.03",
+ "notes": "Paths for audio, painting and the cat are relative to the s2/ folder; sounds.* are relative to the repo root (lib/sendero). Spanish text comes from fourday/cuaderno/build/m04work/niebla_content.json. scene.* tunes the 3D walk: stop positions (meters along the path, the path runs toward negative z), which side each person sits on (1 = right, -1 = left, walking toward the waterfall), fog density after each stop (index 0 = before stop 1), and colors.",
+ "audioBase": "audio/juego/",
+ "painting": {
+  "img": "m04/img/church-tequendama.jpg",
+  "caption": "Frederic Edwin Church, El salto del Tequendama, cerca de Bogotá, 1854 (public domain)"
+ },
+ "cat": {
+  "purr": "audio/martina/ronroneo.mp3",
+  "trill": "audio/martina/trino.mp3"
+ },
+ "sounds": {
+  "rain": "lib/sendero/rain.mp3",
+  "falls": "lib/sendero/falls.mp3",
+  "thunder": "lib/sendero/thunder.mp3",
+  "thunderAfterStop": 1
+ },
+ "scene": {
+  "startZ": 5,
+  "bridgeZ": -6,
+  "stopZ": [
+   -12,
+   -24,
+   -36,
+   -48,
+   -60,
+   -72
+  ],
+  "sides": [
+   1,
+   -1,
+   1,
+   -1,
+   1,
+   -1
+  ],
+  "seatOffset": 2.3,
+  "bankGap": 3.2,
+  "lookoutZ": -80,
+  "edgeZ": -84,
+  "fallsZ": -122,
+  "pathWiggle": 2.6,
+  "halfWidth": 3.6,
+  "fogR1": [
+   0.11,
+   0.092,
+   0.076,
+   0.062,
+   0.049,
+   0.037,
+   0.006
+  ],
+  "fogR2": [
+   0.085,
+   0.072,
+   0.06,
+   0.049,
+   0.039,
+   0.03,
+   0.02
+  ],
+  "dayFog": "#aab3ae",
+  "eveningFog": "#7f7a8c",
+  "eveningSun": "#ffab6b"
+ },
+ "ui": {
+  "start": "Andean cloud forest near Bogotá, Colombia. A family walked this mountain path to the Salto del Tequendama, the great waterfall, on a day of rain and fog. Now the fog is back. Each person on the path tells you a piece of that day. Choose the right past forms and the fog lifts.",
+  "nudge1": "Not quite. Is it part of the scene, or is it something that happened?",
+  "nudge2": "Not quite. Scene or event? And who is doing it?",
+  "hintLead": "Martina's hint: ",
+  "r1done": "You reached the Salto del Tequendama. Frederic Church painted this waterfall in 1854.",
+  "r2intro": "Evening. The fog comes back over the path as the family walks home. Walk back toward the bridge. Each person has one more sentence: one verb missing, three forms to choose from."
+ },
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "panelRule": "Imperfect = the scene (time, weather, feelings, what was going on). Preterite = what happened (de repente, por fin).",
+ "characters": [
+  {
+   "id": "andres",
+   "name": "Andrés",
+   "label": "Andrés · el guía",
+   "model": "rb-tio",
+   "voice": "Alex - Colombian Neutral Narrator HQ5bXqNBmx4NxyFLSjCA",
+   "intro": {
+    "es": "Soy Andrés, el guía.",
+    "clip": "m04-intro-andres.mp3"
+   }
+  },
+  {
+   "id": "camila",
+   "name": "Camila",
+   "label": "Camila · la hija de Lucía",
+   "model": "rb-nieta",
+   "voice": "Hellen - Natural, Suave, Juvenil fSdfFSsuhxAbMOq35MJx",
+   "intro": {
+    "es": "Soy Camila, la hija de Lucía.",
+    "clip": "m04-intro-camila.mp3"
+   }
+  },
+  {
+   "id": "mateo",
+   "name": "Mateo",
+   "label": "Mateo · el hermano de Camila",
+   "model": "rb-nieto",
+   "voice": "Alejo - Fresh and Earnest a1oHeIFWIsDjeIXLu83K",
+   "intro": {
+    "es": "Soy Mateo, el hermano de Camila.",
+    "clip": "m04-intro-mateo.mp3"
+   }
+  },
+  {
+   "id": "lucia",
+   "name": "Lucía",
+   "label": "Lucía · la mamá de Camila y Mateo",
+   "model": "rb-tia",
+   "voice": "Manuela - Bright and Friendly I1tcIkK7lsNDkLhlgi05",
+   "intro": {
+    "es": "Soy Lucía, la mamá de Camila y Mateo.",
+    "clip": "m04-intro-lucia.mp3"
+   }
+  },
+  {
+   "id": "ines",
+   "name": "Inés",
+   "label": "Inés · la abuela de Camila y Mateo",
+   "model": "rb-abuela",
+   "voice": "Yolima - Velvety and Calm pCdiKCPzHh3zlGie8hO4",
+   "intro": {
+    "es": "Soy Inés, la abuela de Camila y Mateo.",
+    "clip": "m04-intro-ines.mp3"
+   }
+  },
+  {
+   "id": "ramon",
+   "name": "Ramón",
+   "label": "Ramón · el abuelo de Camila y Mateo",
+   "model": "rb-bisabuelo",
+   "voice": "Mauricio - Warm and Grounded Zqy1Jiy7U3hjIFJMvfa7",
+   "intro": {
+    "es": "Soy Ramón, el abuelo de Camila y Mateo.",
+    "clip": "m04-intro-ramon.mp3"
+   }
+  }
+ ],
+ "round1": {
+  "title": "Ronda 1 · Hacia la cascada (Toward the waterfall)",
+  "stops": [
+   {
+    "who": "andres",
+    "sentence": "Mientras ___ por el puente, de repente ___ la tormenta.",
+    "blanks": [
+     {
+      "verb": "caminar",
+      "options": [
+       "caminábamos",
+       "caminamos"
+      ],
+      "answer": "caminábamos",
+      "why": "Mientras sets the scene: something that was going on. Use the imperfect."
+     },
+     {
+      "verb": "empezar",
+      "options": [
+       "empezaba",
+       "empezó"
+      ],
+      "answer": "empezó",
+      "why": "De repente: something happened. Use the preterite."
+     }
+    ],
+    "full": "Mientras caminábamos por el puente, de repente empezó la tormenta.",
+    "clip": "m04-r1-andres.mp3",
+    "en": "While we were walking across the bridge, suddenly the storm began."
+   },
+   {
+    "who": "camila",
+    "sentence": "___ las tres de la tarde cuando, de repente, ___ un trueno.",
+    "blanks": [
+     {
+      "verb": "ser",
+      "options": [
+       "Eran",
+       "Fueron"
+      ],
+      "answer": "Eran",
+      "why": "The time of day is part of the scene: always the imperfect (eran las tres)."
+     },
+     {
+      "verb": "oír",
+      "options": [
+       "oía",
+       "oí"
+      ],
+      "answer": "oí",
+      "why": "De repente: an event. Use the preterite. Camila is speaking: yo oí."
+     }
+    ],
+    "full": "Eran las tres de la tarde cuando, de repente, oí un trueno.",
+    "clip": "m04-r1-camila.mp3",
+    "en": "It was three in the afternoon when, suddenly, I heard a thunderclap."
+   },
+   {
+    "who": "mateo",
+    "sentence": "___ mucho cuando, de repente, ___ en el puente.",
+    "blanks": [
+     {
+      "verb": "llover",
+      "options": [
+       "Llovía",
+       "Llovió"
+      ],
+      "answer": "Llovía",
+      "why": "Weather sets the scene: use the imperfect."
+     },
+     {
+      "verb": "resbalarse",
+      "options": [
+       "me resbalaba",
+       "me resbalé"
+      ],
+      "answer": "me resbalé",
+      "why": "De repente: an event that interrupts the scene. Use the preterite."
+     }
+    ],
+    "full": "Llovía mucho cuando, de repente, me resbalé en el puente.",
+    "clip": "m04-r1-mateo.mp3",
+    "en": "It was raining hard when, suddenly, I slipped on the bridge."
+   },
+   {
+    "who": "lucia",
+    "sentence": "Yo ___ muy nerviosa, pero por fin ___.",
+    "blanks": [
+     {
+      "verb": "estar",
+      "options": [
+       "estaba",
+       "estuve"
+      ],
+      "answer": "estaba",
+      "why": "Feelings describe the scene: use the imperfect."
+     },
+     {
+      "verb": "calmarse",
+      "options": [
+       "me calmaba",
+       "me calmé"
+      ],
+      "answer": "me calmé",
+      "why": "Por fin: it happened at last. Use the preterite."
+     }
+    ],
+    "full": "Yo estaba muy nerviosa, pero por fin me calmé.",
+    "clip": "m04-r1-lucia.mp3",
+    "en": "I was very nervous, but at last I calmed down."
+   },
+   {
+    "who": "ines",
+    "sentence": "___ mucho frío y, de repente, ___ en la niebla.",
+    "blanks": [
+     {
+      "verb": "hacer",
+      "options": [
+       "Hacía",
+       "Hizo"
+      ],
+      "answer": "Hacía",
+      "why": "Weather sets the scene: use the imperfect (hacía frío)."
+     },
+     {
+      "verb": "perderse",
+      "options": [
+       "me perdía",
+       "me perdí"
+      ],
+      "answer": "me perdí",
+      "why": "De repente: an event. Use the preterite."
+     }
+    ],
+    "full": "Hacía mucho frío y, de repente, me perdí en la niebla.",
+    "clip": "m04-r1-ines.mp3",
+    "en": "It was very cold and, suddenly, I got lost in the fog."
+   },
+   {
+    "who": "ramon",
+    "sentence": "Mientras yo ___ a Inés, de repente ___ la cascada.",
+    "blanks": [
+     {
+      "verb": "buscar",
+      "options": [
+       "buscaba",
+       "busqué"
+      ],
+      "answer": "buscaba",
+      "why": "Mientras: what was going on. Use the imperfect."
+     },
+     {
+      "verb": "ver",
+      "options": [
+       "veía",
+       "vi"
+      ],
+      "answer": "vi",
+      "why": "De repente: an event. Use the preterite. Ver has no accents: vi, vio."
+     }
+    ],
+    "full": "Mientras yo buscaba a Inés, de repente vi la cascada.",
+    "clip": "m04-r1-ramon.mp3",
+    "en": "While I was looking for Inés, suddenly I saw the waterfall."
+   }
+  ],
+  "finale": {
+   "who": "andres",
+   "text": "¡Por fin! ¡Aquí está la cascada del Tequendama!",
+   "clip": "m04-finale-andres.mp3"
+  }
+ },
+ "round2": {
+  "title": "Ronda 2 · La vuelta (The walk back)",
+  "stops": [
+   {
+    "who": "ramon",
+    "sentence": "Cuando por fin vi a Inés, ella ___ muy tranquila.",
+    "verb": "estar",
+    "options": [
+     "estaba",
+     "estuvo",
+     "estaban"
+    ],
+    "answer": "estaba",
+    "why": "How she felt is part of the scene: imperfect, and ella = estaba.",
+    "full": "Cuando por fin vi a Inés, ella estaba muy tranquila.",
+    "clip": "m04-r2-ramon.mp3",
+    "en": "When I finally saw Inés, she was very calm."
+   },
+   {
+    "who": "ines",
+    "sentence": "En la niebla, yo respiré hondo y por fin ___.",
+    "verb": "calmarse",
+    "options": [
+     "me calmé",
+     "me calmaba",
+     "se calmó"
+    ],
+    "answer": "me calmé",
+    "why": "Por fin: an event, preterite. Inés is speaking: yo me calmé.",
+    "full": "En la niebla, yo respiré hondo y por fin me calmé.",
+    "clip": "m04-r2-ines.mp3",
+    "en": "In the fog, I took a deep breath and at last I calmed down."
+   },
+   {
+    "who": "lucia",
+    "sentence": "Mientras nosotros ___, empezó a llover otra vez.",
+    "verb": "volver",
+    "options": [
+     "volvíamos",
+     "volvimos",
+     "volvían"
+    ],
+    "answer": "volvíamos",
+    "why": "Mientras: what was going on. Imperfect, and nosotros = volvíamos.",
+    "full": "Mientras nosotros volvíamos, empezó a llover otra vez.",
+    "clip": "m04-r2-lucia.mp3",
+    "en": "While we were coming back, it started to rain again."
+   },
+   {
+    "who": "mateo",
+    "sentence": "___ las cinco de la tarde cuando llegamos al puente.",
+    "verb": "ser",
+    "options": [
+     "Eran",
+     "Fueron",
+     "Era"
+    ],
+    "answer": "Eran",
+    "why": "Time of day: imperfect. Las cinco is plural: eran.",
+    "full": "Eran las cinco de la tarde cuando llegamos al puente.",
+    "clip": "m04-r2-mateo.mp3",
+    "en": "It was five in the afternoon when we reached the bridge."
+   },
+   {
+    "who": "camila",
+    "sentence": "Mientras mi abuelo ___ a la abuela, yo esperé con Mateo.",
+    "verb": "buscar",
+    "options": [
+     "buscaba",
+     "buscó",
+     "buscaban"
+    ],
+    "answer": "buscaba",
+    "why": "Mientras: what was going on. Imperfect, and mi abuelo = él: buscaba.",
+    "full": "Mientras mi abuelo buscaba a la abuela, yo esperé con Mateo.",
+    "clip": "m04-r2-camila.mp3",
+    "en": "While my grandfather was looking for my grandmother, I waited with Mateo."
+   },
+   {
+    "who": "andres",
+    "sentence": "De repente, Mateo ___: ¡Mira, la cascada!",
+    "verb": "gritar",
+    "options": [
+     "gritó",
+     "gritaba",
+     "gritaron"
+    ],
+    "answer": "gritó",
+    "why": "De repente: an event, preterite. Mateo = él: gritó.",
+    "full": "De repente, Mateo gritó: ¡Mira, la cascada!",
+    "clip": "m04-r2-andres.mp3",
+    "en": "Suddenly, Mateo shouted: Look, the waterfall!"
+   }
+  ]
+ },
+ "forms": {
+  "caminar": {
+   "pret": [
+    "caminé",
+    "caminaste",
+    "caminó",
+    "caminamos",
+    "caminaron"
+   ],
+   "imp": [
+    "caminaba",
+    "caminabas",
+    "caminaba",
+    "caminábamos",
+    "caminaban"
+   ]
+  },
+  "empezar": {
+   "pret": [
+    "empecé",
+    "empezaste",
+    "empezó",
+    "empezamos",
+    "empezaron"
+   ],
+   "imp": [
+    "empezaba",
+    "empezabas",
+    "empezaba",
+    "empezábamos",
+    "empezaban"
+   ]
+  },
+  "ser": {
+   "pret": [
+    "fui",
+    "fuiste",
+    "fue",
+    "fuimos",
+    "fueron"
+   ],
+   "imp": [
+    "era",
+    "eras",
+    "era",
+    "éramos",
+    "eran"
+   ]
+  },
+  "oír": {
+   "pret": [
+    "oí",
+    "oíste",
+    "oyó",
+    "oímos",
+    "oyeron"
+   ],
+   "imp": [
+    "oía",
+    "oías",
+    "oía",
+    "oíamos",
+    "oían"
+   ]
+  },
+  "llover": {
+   "pret": [
+    "",
+    "",
+    "llovió",
+    "",
+    ""
+   ],
+   "imp": [
+    "",
+    "",
+    "llovía",
+    "",
+    ""
+   ],
+   "note": "Llover is only used in the él form: llovía (it was raining), llovió (it rained)."
+  },
+  "resbalarse": {
+   "pret": [
+    "me resbalé",
+    "te resbalaste",
+    "se resbaló",
+    "nos resbalamos",
+    "se resbalaron"
+   ],
+   "imp": [
+    "me resbalaba",
+    "te resbalabas",
+    "se resbalaba",
+    "nos resbalábamos",
+    "se resbalaban"
+   ]
+  },
+  "estar": {
+   "pret": [
+    "estuve",
+    "estuviste",
+    "estuvo",
+    "estuvimos",
+    "estuvieron"
+   ],
+   "imp": [
+    "estaba",
+    "estabas",
+    "estaba",
+    "estábamos",
+    "estaban"
+   ]
+  },
+  "calmarse": {
+   "pret": [
+    "me calmé",
+    "te calmaste",
+    "se calmó",
+    "nos calmamos",
+    "se calmaron"
+   ],
+   "imp": [
+    "me calmaba",
+    "te calmabas",
+    "se calmaba",
+    "nos calmábamos",
+    "se calmaban"
+   ]
+  },
+  "hacer": {
+   "pret": [
+    "hice",
+    "hiciste",
+    "hizo",
+    "hicimos",
+    "hicieron"
+   ],
+   "imp": [
+    "hacía",
+    "hacías",
+    "hacía",
+    "hacíamos",
+    "hacían"
+   ]
+  },
+  "perderse": {
+   "pret": [
+    "me perdí",
+    "te perdiste",
+    "se perdió",
+    "nos perdimos",
+    "se perdieron"
+   ],
+   "imp": [
+    "me perdía",
+    "te perdías",
+    "se perdía",
+    "nos perdíamos",
+    "se perdían"
+   ]
+  },
+  "buscar": {
+   "pret": [
+    "busqué",
+    "buscaste",
+    "buscó",
+    "buscamos",
+    "buscaron"
+   ],
+   "imp": [
+    "buscaba",
+    "buscabas",
+    "buscaba",
+    "buscábamos",
+    "buscaban"
+   ]
+  },
+  "ver": {
+   "pret": [
+    "vi",
+    "viste",
+    "vio",
+    "vimos",
+    "vieron"
+   ],
+   "imp": [
+    "veía",
+    "veías",
+    "veía",
+    "veíamos",
+    "veían"
+   ]
+  },
+  "gritar": {
+   "pret": [
+    "grité",
+    "gritaste",
+    "gritó",
+    "gritamos",
+    "gritaron"
+   ],
+   "imp": [
+    "gritaba",
+    "gritabas",
+    "gritaba",
+    "gritábamos",
+    "gritaban"
+   ]
+  },
+  "volver": {
+   "pret": [
+    "volví",
+    "volviste",
+    "volvió",
+    "volvimos",
+    "volvieron"
+   ],
+   "imp": [
+    "volvía",
+    "volvías",
+    "volvía",
+    "volvíamos",
+    "volvían"
+   ]
+  }
+ }
+}

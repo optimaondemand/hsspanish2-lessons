@@ -1,0 +1,10 @@
+lib/sendero · assets for niebla-m04.js (Spanish 2 S2, Módulo 4 game "El sendero en la niebla")
+- leafy_grass_diff_1k.jpg: "Leafy Grass" by Poly Haven (polyhaven.com/a/leafy_grass), CC0. Re-saved at lower JPEG quality.
+- brown_mud_leaves_01_diff_1k.jpg: "Brown Mud Leaves 01" by Poly Haven (polyhaven.com/a/brown_mud_leaves_01), CC0. Re-saved at lower JPEG quality.
+- mossy_rock_diff_1k.jpg, mossy_rock_nor_gl_1k.jpg: "Mossy Rock" by Poly Haven (polyhaven.com/a/mossy_rock), CC0. Re-saved at lower JPEG quality.
+- weathered_planks_diff_1k.jpg: "Weathered Planks" by Poly Haven (polyhaven.com/a/weathered_planks), CC0. Re-saved at lower JPEG quality.
+- rock_face_diff_1k.jpg: "Rock Face" by Poly Haven (polyhaven.com/a/rock_face), CC0. Re-saved at lower JPEG quality.
+- rain.mp3 (light rain and wind), falls.mp3 (waterfall roar), thunder.mp3 (thunder clap): sound effects generated with ElevenLabs (text to sound, 2026-12-09) for this course. AI-generated.
+- Trees, ferns, bridge, railing, cliffs, waterfall, spray and fog banks are drawn in code (niebla-m04.js).
+- People: Microsoft Rocketbox (MIT), lib/people. Martina: lib/martina (course model). three.js (MIT), lib/three.min.js.
+- Voices: ElevenLabs (eleven_v4), see s2/audio/m04-game-clips.json.
