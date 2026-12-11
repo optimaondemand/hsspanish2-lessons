@@ -1,0 +1,25 @@
+The estancia patio for "El patio de la estancia · ¿Qué había aquí?" (Spanish 2 S2, Lesson 3.03), used by estancia.js
+=====================================================================================================================
+
+Poly Haven (https://polyhaven.com), CC0 1.0 (public domain, no attribution required; credited anyway). Downloaded
+2026-12-09 at 1k. The models were packed from Poly Haven's 1k glTF into single .glb files, otherwise unchanged.
+  painted_wooden_bench.glb      "Painted Wooden Bench" (grandma's bench and the doll's bench)  https://polyhaven.com/a/painted_wooden_bench
+  wooden_bucket_01.glb          "Wooden Bucket 01"                                             https://polyhaven.com/a/wooden_bucket_01
+  tex/white_rough_plaster_*     "White Rough Plaster" (the whitewashed house)                  https://polyhaven.com/a/white_rough_plaster
+  tex/clay_roof_tiles_*         "Clay Roof Tiles"                                              https://polyhaven.com/a/clay_roof_tiles
+  tex/leafy_grass_*             "Leafy Grass" (the pampa)                                       https://polyhaven.com/a/leafy_grass
+  tex/raked_dirt_*              "Raked Dirt" (the patio)                                        https://polyhaven.com/a/raked_dirt
+  The merienda table reuses lib/comedor/painted_wooden_table.glb (Poly Haven, CC0; see lib/comedor/CREDITS.txt).
+
+Quaternius, "Farm Animals Pack" (2018), CC0 1.0, https://opengameart.org/content/lowpoly-animated-farm-animal-pack
+(credit not required: "Farm Animals Pack was created by Quaternius, https://www.patreon.com/quaternius").
+  q-horse.glb, q-cow.glb        exported from the pack's Horse.blend and Cow.blend with Blender 5.2 (clips Idle and
+                                Walk kept); recoloured in code (bay and dark horses; white, brown and black cows).
+
+Drawn in code in estancia.js: the house, veranda, windows, the ombú, the ox cart, the hitching rail, the corral,
+the fire with the kettle and mate gourd, the stools, the saddle, the bread and milk, the doll, the ball, the sky and
+the far trees and pampas grass.
+Grandma Elena: Microsoft Rocketbox (MIT), lib/people/rb-abuela.glb. Martina: lib/martina/martina-blender.glb.
+The painting on the wall: Juan León Pallière, Idilio criollo (about 1861), public domain, see
+s2/m03/img/game/CREDITS-game-m03.json.
+Voice of la abuela Elena: ElevenLabs, voice "Gladys" (Argentine), eleven_v4.

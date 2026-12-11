@@ -1,0 +1,348 @@
+{
+ "about": "La sala de redacción (Spanish 2 S2, Módulo 2, Lesson 2.03). All text, audio and map pins of the game live here; noticias.js only draws and checks. Audio paths are relative to s2/audio/, images to s2/. Pin x and y are fractions of the map picture (0 = left / top, 1 = right / bottom).",
+ "id": "noticias-m02",
+ "title": "La sala de redacción",
+ "subtitle": "The newsroom · news from the Caribbean islands",
+ "maps": [
+  {
+   "id": "antillas",
+   "img": "m02/img/antillas-mapa.jpg",
+   "w": 1600,
+   "h": 477,
+   "label": "Las Antillas · Samuel A. Mitchell, 1850",
+   "box": {
+    "for": "pr",
+    "x": 0.695,
+    "y": 0.745,
+    "w": 0.075,
+    "h": 0.09,
+    "label": "Puerto Rico ▼"
+   }
+  },
+  {
+   "id": "pr",
+   "img": "m02/img/puerto-rico-mapa.jpg",
+   "w": 1400,
+   "h": 597,
+   "label": "Puerto Rico · Colton, 1886"
+  }
+ ],
+ "pins": [
+  {
+   "id": "habana",
+   "name": "La Habana",
+   "map": "antillas",
+   "x": 0.0919,
+   "y": 0.0713,
+   "where": "Cuba",
+   "photo": "m02/img/towns/habana.jpg",
+   "photoCredit": "Anonymous (albumen photograph), 1898 (Public domain, via Wikimedia Commons)",
+   "photoAlt": "Havana's Parque Central with the Gran Hotel Inglaterra and the statue of Isabel II."
+  },
+  {
+   "id": "santiago",
+   "name": "Santiago de Cuba",
+   "map": "antillas",
+   "x": 0.3519,
+   "y": 0.5451,
+   "where": "Cuba",
+   "photo": "m02/img/towns/santiago.jpg",
+   "photoCredit": "From William J. Clark, Commercial Cuba (1899); British Library scan, 1899 (Public domain, via Wikimedia Commons)",
+   "photoAlt": "A steep street of tiled houses with mule carts, looking down to ships in the harbor and the mountains beyond (caption cropped off)."
+  },
+  {
+   "id": "pplata",
+   "name": "Puerto Plata",
+   "map": "antillas",
+   "x": 0.5625,
+   "y": 0.5807,
+   "where": "la República Dominicana",
+   "photo": "m02/img/towns/pplata.jpg",
+   "photoCredit": "Unknown, c. 1900 (file dated 1900-08-27) (Public domain, via Wikimedia Commons)",
+   "photoAlt": "The town park (Parque de Recreo) of Puerto Plata with its wooden gazebo and the Teatro Curiel, balconied buildings and palms."
+  },
+  {
+   "id": "sdomingo",
+   "name": "Santo Domingo",
+   "map": "antillas",
+   "x": 0.5963,
+   "y": 0.7736,
+   "where": "la República Dominicana",
+   "photo": "m02/img/towns/sdomingo.jpg",
+   "photoCredit": "Anonymous, published in Munsey's Magazine, 1899 (Public domain, via Wikimedia Commons)",
+   "photoAlt": "The cathedral of Santo Domingo beside Columbus Park and the statue of Columbus (caption cropped off)."
+  },
+  {
+   "id": "sanjuan",
+   "name": "San Juan",
+   "map": "pr",
+   "x": 0.6907,
+   "y": 0.1524,
+   "where": "Puerto Rico",
+   "photo": "m02/img/towns/sanjuan.jpg",
+   "photoCredit": "Mast, Crowell & Kirkpatrick (publisher), 1898 (Public domain, via Wikimedia Commons)",
+   "photoAlt": "A main business street in Old San Juan with balconied shops, a barber shop sign and a horse-drawn carriage (caption cropped off)."
+  },
+  {
+   "id": "arecibo",
+   "name": "Arecibo",
+   "map": "pr",
+   "x": 0.3279,
+   "y": 0.1709,
+   "where": "Puerto Rico",
+   "photo": "m02/img/towns/arecibo.jpg",
+   "photoCredit": "Albert G. Robinson, The Porto Rico of To-day, 1899 (Public domain, via Wikimedia Commons)",
+   "photoAlt": "The cathedral of Arecibo facing its plaza and garden, with townspeople by the railing (caption cropped off)."
+  },
+  {
+   "id": "mayaguez",
+   "name": "Mayagüez",
+   "map": "pr",
+   "x": 0.0929,
+   "y": 0.5394,
+   "where": "Puerto Rico",
+   "photo": "m02/img/towns/mayaguez.jpg",
+   "photoCredit": "Arthur Livingston, New York (postcard publisher), c. 1900 (Public domain, via Wikimedia Commons)",
+   "photoAlt": "The Plaza Colón of Mayagüez with the twin-towered church and the Columbus statue (cropped from the postcard to remove a flag vignette and caption)."
+  },
+  {
+   "id": "ponce",
+   "name": "Ponce",
+   "map": "pr",
+   "x": 0.38,
+   "y": 0.8174,
+   "where": "Puerto Rico",
+   "photo": "m02/img/towns/ponce.jpg",
+   "photoCredit": "Margherita Arlina Hamm, Porto Rico and the West Indies (book plate; British Library scan), 1899 (Public domain, via Wikimedia Commons)",
+   "photoAlt": "The tree-lined main plaza of Ponce with its music pavilion, the cathedral and the Hotel Inglaterra behind (caption cropped off)."
+  }
+ ],
+ "verbs": {
+  "traer": {
+   "forms": [
+    "traje",
+    "trajiste",
+    "trajo",
+    "trajimos",
+    "trajeron"
+   ],
+   "note": "The j group: a new stem with j (traj-). The ellos form ends in -eron, not -ieron. No written accents."
+  },
+  "traducir": {
+   "forms": [
+    "traduje",
+    "tradujiste",
+    "tradujo",
+    "tradujimos",
+    "tradujeron"
+   ],
+   "note": "The j group: a new stem with j (traduj-). The ellos form ends in -eron, not -ieron. No written accents."
+  },
+  "decir": {
+   "forms": [
+    "dije",
+    "dijiste",
+    "dijo",
+    "dijimos",
+    "dijeron"
+   ],
+   "note": "The j group: a new stem with j (dij-). The ellos form ends in -eron, not -ieron. No written accents."
+  },
+  "conducir": {
+   "forms": [
+    "conduje",
+    "condujiste",
+    "condujo",
+    "condujimos",
+    "condujeron"
+   ],
+   "note": "The j group: a new stem with j (conduj-). The ellos form ends in -eron, not -ieron. No written accents."
+  },
+  "venir": {
+   "forms": [
+    "vine",
+    "viniste",
+    "vino",
+    "vinimos",
+    "vinieron"
+   ],
+   "note": "The i group: a new stem with i (vin-). The ellos form ends in -ieron. No written accents."
+  },
+  "querer": {
+   "forms": [
+    "quise",
+    "quisiste",
+    "quiso",
+    "quisimos",
+    "quisieron"
+   ],
+   "note": "The i group: a new stem with i (quis-). The ellos form ends in -ieron. No written accents. No quiso = he or she refused."
+  },
+  "hacer": {
+   "forms": [
+    "hice",
+    "hiciste",
+    "hi[z]o",
+    "hicimos",
+    "hicieron"
+   ],
+   "note": "The i group: a new stem with i (hic-). In hizo, c becomes z to keep the sound."
+  }
+ },
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "news": [
+  {
+   "pin": "ponce",
+   "audio": "juego/m02-noticia-1.mp3",
+   "full": "Los vecinos trajeron el barco al puerto de Ponce.",
+   "card": "Los vecinos trajeron el barco al puerto.",
+   "gap": "Los vecinos ___ el barco al puerto.",
+   "verb": "traer",
+   "answer": "trajeron",
+   "options": [
+    "trajo",
+    "trajeron",
+    "traieron"
+   ],
+   "why": "Los vecinos = ellos: trajeron. In the j group, the ellos form ends in -eron.",
+   "en": "The neighbors brought the boat to the port of Ponce."
+  },
+  {
+   "pin": "sanjuan",
+   "audio": "juego/m02-noticia-2.mp3",
+   "full": "En San Juan, la periodista tradujo una carta.",
+   "card": "La periodista tradujo una carta.",
+   "gap": "La periodista ___ una carta.",
+   "verb": "traducir",
+   "answer": "tradujo",
+   "options": [
+    "tradujo",
+    "tradució",
+    "tradujeron"
+   ],
+   "why": "La periodista = ella: tradujo, with a j and no accent.",
+   "en": "In San Juan, the journalist translated a letter."
+  },
+  {
+   "pin": "mayaguez",
+   "audio": "juego/m02-noticia-3.mp3",
+   "full": "Un barco grande vino al puerto de Mayagüez.",
+   "card": "Un barco grande vino al puerto.",
+   "gap": "Un barco grande ___ al puerto.",
+   "verb": "venir",
+   "answer": "vino",
+   "options": [
+    "vinieron",
+    "venió",
+    "vino"
+   ],
+   "why": "Un barco = one thing, like él: vino. The stem is vin-, with no accent.",
+   "en": "A big ship came to the port of Mayagüez."
+  },
+  {
+   "pin": "arecibo",
+   "audio": "juego/m02-noticia-4.mp3",
+   "full": "En Arecibo, los testigos dijeron la verdad.",
+   "card": "Los testigos dijeron la verdad.",
+   "gap": "Los testigos ___ la verdad.",
+   "verb": "decir",
+   "answer": "dijeron",
+   "options": [
+    "dijeron",
+    "dijieron",
+    "dijo"
+   ],
+   "why": "Los testigos = ellos: dijeron. The j group ends in -eron, not -ieron.",
+   "en": "In Arecibo, the witnesses told the truth."
+  },
+  {
+   "pin": "habana",
+   "audio": "juego/m02-noticia-5.mp3",
+   "full": "Cerca de La Habana, un periodista condujo a la hacienda.",
+   "card": "Un periodista condujo a la hacienda.",
+   "gap": "Un periodista ___ a la hacienda.",
+   "verb": "conducir",
+   "answer": "condujo",
+   "options": [
+    "conduje",
+    "condujo",
+    "condució"
+   ],
+   "why": "Un periodista = él: condujo. Conduje is the yo form.",
+   "en": "Near Havana, a journalist drove to the hacienda."
+  },
+  {
+   "pin": "santiago",
+   "audio": "juego/m02-noticia-6.mp3",
+   "full": "En Santiago de Cuba, la gente no quiso salir de la casa.",
+   "card": "La gente no quiso salir de la casa.",
+   "gap": "La gente no ___ salir de la casa.",
+   "verb": "querer",
+   "answer": "quiso",
+   "options": [
+    "quisieron",
+    "quiso",
+    "querió"
+   ],
+   "why": "La gente is one word for many people, but it takes the él / ella form: quiso. No quiso = refused.",
+   "en": "In Santiago de Cuba, the people refused to leave the house."
+  },
+  {
+   "pin": "sdomingo",
+   "audio": "juego/m02-noticia-7.mp3",
+   "full": "En Santo Domingo, los periodistas hicieron una entrevista.",
+   "card": "Los periodistas hicieron una entrevista.",
+   "gap": "Los periodistas ___ una entrevista.",
+   "verb": "hacer",
+   "answer": "hicieron",
+   "options": [
+    "hizo",
+    "hacieron",
+    "hicieron"
+   ],
+   "why": "Los periodistas = ellos: hicieron. The stem is hic-.",
+   "en": "In Santo Domingo, the journalists did an interview."
+  },
+  {
+   "pin": "pplata",
+   "audio": "juego/m02-noticia-8.mp3",
+   "full": "En Puerto Plata, los niños trajeron agua a la escuela.",
+   "card": "Los niños trajeron agua a la escuela.",
+   "gap": "Los niños ___ agua a la escuela.",
+   "verb": "traer",
+   "answer": "trajeron",
+   "options": [
+    "trajieron",
+    "trajeron",
+    "trajo"
+   ],
+   "why": "Los niños = ellos: trajeron. The j group ends in -eron, not -ieron.",
+   "en": "In Puerto Plata, the children brought water to the school."
+  }
+ ],
+ "ui": {
+  "r1title": "Round 1 · Escucha y coloca",
+  "r1sub": "Listen and place",
+  "r1help": "Click 🔊 and listen to the news. The headline does not say where it happened: the news does. Drag the headline to that town on the map, or click the town.",
+  "r2title": "Round 2 · Completa el titular",
+  "r2sub": "Complete the headline",
+  "r2help": "Now we go into each town. The game zooms in on the map and shows you a real photograph of the town from about 1899. The headline is missing its verb: choose the right form. You do not need to place the card again.",
+  "wrongPin": "Not there. Listen again: which town does the news name?",
+  "hintPin": "Listen for the name of the town. It comes after en or de: en San Juan, de Ponce. The Puerto Rico towns are on the big map of Puerto Rico.",
+  "rightPin": "¡Sí! The news is from {town}.",
+  "chooseFirst": "First choose the verb, then place the headline.",
+  "wrongForm": "Not that form. Who does it: one person or more? Look at the verb's group too.",
+  "hintForm": "Open the table of all the forms and find the right person.",
+  "showWords": "Show the words",
+  "liarBtn": "¡Mentira!",
+  "doneTitle": "¡Muy bien! The front page is ready.",
+  "done": "You placed 8 news items on the map and chose {n} of 8 verb forms right on the first try.",
+  "zoomNext": "Next town"
+ }
+}

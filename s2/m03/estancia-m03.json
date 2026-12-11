@@ -1,0 +1,403 @@
+{
+ "id": "estancia-m03",
+ "title": "El patio de la estancia",
+ "subtitle": "¿Qué había aquí?",
+ "where": "Spanish 2 · Módulo 3 · Lección 3.03",
+ "notes": "All paths are relative to the s2/ folder. spots[].options: the RIGHT form first (the game shuffles them). blank: the line with ___ for the missing verb. hint1 = Round 1 hint (after the 2nd wrong click), hint2 = Round 2 hint (after the 2nd wrong choice; the forms panel opens then too). x, z = where the place stands (metres; the house front is at z = -7, the player starts at z = 12 looking at the house). labelY = height of the name label. obstacle = [x0, x1, z0, z1] around the place that you cannot walk through.",
+ "audioBase": "audio/juego/",
+ "tenseLabel": "the imperfect (how things used to be)",
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "startText": "Grandma Elena grew up on an estancia, a ranch on the pampa of Argentina. The old house still stands, but in her memory the patio has faded, like an old pencil drawing. Listen to what used to be there and click that faded place: it comes back in color.",
+ "start": {
+  "x": 0,
+  "z": 7.5,
+  "yaw": 0
+ },
+ "bounds": [
+  -20,
+  20,
+  -6.4,
+  20
+ ],
+ "benchRy": 0,
+ "benchSeat": 0.74,
+ "painting": {
+  "img": "m03/img/game/estancia-pintura.jpg",
+  "x": 0.35,
+  "y": 1.75,
+  "w": 1.5,
+  "tip": "Juan León Pallière, Idilio criollo (about 1861): a rancho on the pampa"
+ },
+ "cat": {
+  "purr": "audio/martina/ronroneo.mp3",
+  "trill": "audio/martina/trino.mp3"
+ },
+ "abuela": {
+  "model": "rb-abuela",
+  "label": "la abuela Elena",
+  "x": 2.8,
+  "z": -5.95,
+  "ry": 0,
+  "lift": 0,
+  "intro": {
+   "es": "¡Hola! Soy la abuela Elena. De niña, yo vivía aquí, en la estancia. ¿Me ayudas a recordar?",
+   "en": "Hi! I'm Grandma Elena. As a girl, I lived here, on the estancia. Will you help me remember?",
+   "clip": "m03-intro.mp3"
+  },
+  "end1": {
+   "es": "¡Gracias! Ahora la estancia tiene colores otra vez.",
+   "en": "Thank you! Now the estancia has its colors again.",
+   "clip": "m03-fin1.mp3"
+  },
+  "end2": {
+   "es": "¡Muchas gracias! Ahora recuerdo todo.",
+   "en": "Thank you very much! Now I remember everything.",
+   "clip": "m03-fin2.mp3"
+  },
+  "standX": 0.05,
+  "standZ": 0.75,
+  "standClips": "m06-carmen"
+ },
+ "spots": [
+  {
+   "id": "ombu",
+   "es": "el ombú",
+   "x": 10,
+   "z": 6,
+   "labelY": 7.6,
+   "obstacle": [
+    -1.7,
+    1.7,
+    -1.7,
+    1.7
+   ],
+   "clip": "m03-ombu.mp3",
+   "line": "Aquí había un ombú muy grande. Mi hermano Juan trepaba al árbol todos los días.",
+   "en": "Here there was a very big ombú. My brother Juan used to climb the tree every day.",
+   "blank": "Aquí había un ombú muy grande. Mi hermano Juan ___ al árbol todos los días.",
+   "options": [
+    "trepaba",
+    "trepábamos",
+    "trepaban"
+   ],
+   "verb": "trepar",
+   "hint1": "Listen for ombú: the great shade tree of the pampa.",
+   "hint2": "Mi hermano Juan = él. The él form of an -ar verb ends in -aba.",
+   "who": {
+    "p": "3s",
+    "words": "Mi hermano Juan",
+    "pron": "él"
+   }
+  },
+  {
+   "id": "carreta",
+   "es": "la carreta",
+   "x": -8,
+   "z": 10.5,
+   "ry": 0.5,
+   "labelY": 3.2,
+   "obstacle": [
+    -2.3,
+    2.3,
+    -1.8,
+    1.8
+   ],
+   "clip": "m03-carreta.mp3",
+   "line": "Aquí había una carreta. Mi hermana Rosa y yo nos escondíamos en la carreta.",
+   "en": "Here there was an ox cart. My sister Rosa and I used to hide in the cart.",
+   "blank": "Aquí había una carreta. Mi hermana Rosa y yo ___ en la carreta.",
+   "options": [
+    "nos escondíamos",
+    "se escondía",
+    "se escondían"
+   ],
+   "verb": "esconderse",
+   "hint1": "Listen for carreta: the big ox cart with tall wheels.",
+   "hint2": "Mi hermana Rosa y yo = nosotras: nos + -íamos.",
+   "who": {
+    "p": "1p",
+    "words": "Mi hermana Rosa y yo",
+    "pron": "nosotras"
+   }
+  },
+  {
+   "id": "caballos",
+   "es": "los caballos",
+   "x": -13.5,
+   "z": -1,
+   "labelY": 2.6,
+   "obstacle": [
+    -0.6,
+    2.2,
+    -2.0,
+    2.0
+   ],
+   "clip": "m03-caballos.mp3",
+   "line": "Aquí había dos caballos. Mi padre montaba a caballo todas las mañanas.",
+   "en": "Here there were two horses. My father used to ride every morning.",
+   "blank": "Aquí había dos caballos. Mi padre ___ a caballo todas las mañanas.",
+   "options": [
+    "montaba",
+    "montaban",
+    "montábamos"
+   ],
+   "verb": "montar",
+   "hint1": "Listen for caballos: two horses at the wooden rail.",
+   "hint2": "Mi padre = él. The él form of an -ar verb ends in -aba.",
+   "who": {
+    "p": "3s",
+    "words": "Mi padre",
+    "pron": "él"
+   }
+  },
+  {
+   "id": "vacas",
+   "es": "las vacas",
+   "x": 4,
+   "z": 27,
+   "labelY": 2.8,
+   "clip": "m03-vacas.mp3",
+   "line": "Allí había muchas vacas. Los gauchos trabajaban con las vacas todo el día.",
+   "en": "Over there there were many cows. The gauchos worked with the cows all day.",
+   "blank": "Allí ___ muchas vacas. Los gauchos trabajaban con las vacas todo el día.",
+   "options": [
+    "había",
+    "habían",
+    "hay"
+   ],
+   "verb": "haber",
+   "hint1": "Listen for vacas: the cows. Allí means over there, far away.",
+   "hint2": "In the past, hay becomes había, and it has only one form: había una vaca, había muchas vacas.",
+   "who": {
+    "p": "imp",
+    "words": "",
+    "pron": ""
+   }
+  },
+  {
+   "id": "mate",
+   "es": "el mate",
+   "x": -7.5,
+   "z": 2.5,
+   "labelY": 1.6,
+   "obstacle": [
+    -1.2,
+    1.2,
+    -1.3,
+    1.5
+   ],
+   "clip": "m03-mate.mp3",
+   "line": "Aquí los gauchos tomaban mate por la tarde. Compartían el mate con mi abuelo.",
+   "en": "Here the gauchos used to drink mate in the afternoon. They shared the mate with my grandfather.",
+   "blank": "Aquí los gauchos tomaban mate por la tarde. ___ el mate con mi abuelo.",
+   "options": [
+    "Compartían",
+    "Compartía",
+    "Compartíamos"
+   ],
+   "verb": "compartir",
+   "hint1": "Listen for mate: the fire with the kettle and the mate gourd.",
+   "hint2": "Los gauchos = ellos. The ellos form of an -ir verb ends in -ían.",
+   "who": {
+    "p": "3p",
+    "words": "los gauchos",
+    "pron": "ellos"
+   }
+  },
+  {
+   "id": "merienda",
+   "es": "la merienda",
+   "x": 6,
+   "z": -1.5,
+   "labelY": 1.7,
+   "obstacle": [
+    -1.1,
+    1.1,
+    -1.0,
+    1.0
+   ],
+   "clip": "m03-merienda.mp3",
+   "line": "Aquí había una mesa. Por la tarde, mi hermana Rosa y yo comíamos la merienda: pan y leche.",
+   "en": "Here there was a table. In the afternoon, my sister Rosa and I used to eat our snack: bread and milk.",
+   "blank": "Aquí había una mesa. Por la tarde, mi hermana Rosa y yo ___ la merienda: pan y leche.",
+   "options": [
+    "comíamos",
+    "comía",
+    "comían"
+   ],
+   "verb": "comer",
+   "hint1": "Listen for mesa and merienda: the table with bread and milk.",
+   "hint2": "Mi hermana Rosa y yo = nosotras. The nosotros form of an -er verb ends in -íamos.",
+   "who": {
+    "p": "1p",
+    "words": "mi hermana Rosa y yo",
+    "pron": "nosotras"
+   }
+  },
+  {
+   "id": "muneca",
+   "es": "la muñeca",
+   "x": -4.5,
+   "z": -6.05,
+   "labelY": 1.4,
+   "obstacle": [
+    -0.8,
+    0.8,
+    -0.5,
+    0.4
+   ],
+   "clip": "m03-muneca.mp3",
+   "line": "En este banco, yo tenía mi muñeca favorita. Siempre jugaba con ella aquí.",
+   "en": "On this bench, I had my favorite doll. I always used to play with her here.",
+   "blank": "En este banco, yo ___ mi muñeca favorita. Siempre jugaba con ella aquí.",
+   "options": [
+    "tenía",
+    "tenías",
+    "tenían"
+   ],
+   "verb": "tener",
+   "hint1": "Listen for banco and muñeca: the doll on the bench by the wall.",
+   "hint2": "Yo: the yo form of an -er verb ends in -ía.",
+   "who": {
+    "p": "1s",
+    "words": "yo",
+    "pron": "yo"
+   }
+  },
+  {
+   "id": "pelota",
+   "es": "la pelota",
+   "x": -1,
+   "z": 2,
+   "labelY": 0.9,
+   "clip": "m03-pelota.mp3",
+   "line": "Aquí, en el patio, mi primo Pedro saltaba con la pelota. ¡No obedecía nunca!",
+   "en": "Here, in the patio, my cousin Pedro used to jump around with the ball. He never obeyed!",
+   "blank": "Aquí, en el patio, mi primo Pedro saltaba con la pelota. ¡No ___ nunca!",
+   "options": [
+    "obedecía",
+    "obedecían",
+    "obedecíamos"
+   ],
+   "verb": "obedecer",
+   "hint1": "Listen for pelota: the ball in the middle of the patio.",
+   "hint2": "Mi primo Pedro = él. The él form of an -er verb ends in -ía.",
+   "who": {
+    "p": "3s",
+    "words": "mi primo Pedro",
+    "pron": "él"
+   }
+  }
+ ],
+ "verbs": {
+  "trepar": {
+   "title": "trepar",
+   "forms": [
+    "trep[aba]",
+    "trep[abas]",
+    "trep[aba]",
+    "trep[ábamos]",
+    "trep[aban]"
+   ],
+   "note": "-ar verbs: -aba, -abas, -aba, -ábamos, -aban. Only the nosotros form has a written accent."
+  },
+  "montar": {
+   "title": "montar",
+   "forms": [
+    "mont[aba]",
+    "mont[abas]",
+    "mont[aba]",
+    "mont[ábamos]",
+    "mont[aban]"
+   ],
+   "note": "-ar verbs: -aba, -abas, -aba, -ábamos, -aban. Only the nosotros form has a written accent."
+  },
+  "comer": {
+   "title": "comer",
+   "forms": [
+    "com[ía]",
+    "com[ías]",
+    "com[ía]",
+    "com[íamos]",
+    "com[ían]"
+   ],
+   "note": "-er and -ir verbs share these endings: -ía, -ías, -ía, -íamos, -ían. Every í has an accent."
+  },
+  "tener": {
+   "title": "tener",
+   "forms": [
+    "ten[ía]",
+    "ten[ías]",
+    "ten[ía]",
+    "ten[íamos]",
+    "ten[ían]"
+   ],
+   "note": "-er and -ir verbs share these endings: -ía, -ías, -ía, -íamos, -ían. Every í has an accent."
+  },
+  "obedecer": {
+   "title": "obedecer",
+   "forms": [
+    "obedec[ía]",
+    "obedec[ías]",
+    "obedec[ía]",
+    "obedec[íamos]",
+    "obedec[ían]"
+   ],
+   "note": "-er and -ir verbs share these endings: -ía, -ías, -ía, -íamos, -ían. Every í has an accent."
+  },
+  "compartir": {
+   "title": "compartir",
+   "forms": [
+    "compart[ía]",
+    "compart[ías]",
+    "compart[ía]",
+    "compart[íamos]",
+    "compart[ían]"
+   ],
+   "note": "-er and -ir verbs share these endings: -ía, -ías, -ía, -íamos, -ían. Every í has an accent."
+  },
+  "esconderse": {
+   "title": "esconderse",
+   "forms": [
+    "me escond[ía]",
+    "te escond[ías]",
+    "se escond[ía]",
+    "nos escond[íamos]",
+    "se escond[ían]"
+   ],
+   "note": "-er verb with me, te, se, nos, se in front: me escondía, nos escondíamos."
+  },
+  "haber": {
+   "title": "hay → había",
+   "persons": [
+    "today (the present)",
+    "back then (the imperfect)"
+   ],
+   "forms": [
+    "hay",
+    "hab[ía]"
+   ],
+   "note": "Hay (there is, there are) becomes había (there was, there were, there used to be). It has only one form: había un caballo, había muchas vacas."
+  }
+ },
+ "personLabels": {
+  "1s": "1st person singular (yo)",
+  "2s": "2nd person singular (tú)",
+  "3s": "3rd person singular (él / ella / usted)",
+  "1p": "1st person plural (nosotros / nosotras)",
+  "3p": "3rd person plural (ellos / ellas / ustedes)"
+ },
+ "personOrder": [
+  "1s",
+  "2s",
+  "3s",
+  "1p",
+  "3p"
+ ]
+}
