@@ -41,3 +41,7 @@ Format: glTF binary, Y-up, metres; character faces +Z. Textures 1024 JPEG (colou
 1024 PNG with alpha (alphaMode MASK, cutoff 0.35). Animation sampled every 2nd frame at 30 fps.
 In the seated clips the hips sit about 0.58 m (adult) / 0.46-0.50 m (child) above the floor; a 0.76 m table
 puts the forearms on the table top.
+
+selva-itzel.glb (2026-12-11, for selva.js only): rb-nieta.glb + a third clip "run" = Rocketbox f_run_slow_01 (MIT,
+all_animations_max_motextr_xy) retargeted in Blender 5.2 by copying each bone's parent-relative rotation (Biped to
+Biped) and scaling the pelvis height to her size. The seated skirt is hidden while she runs; selva.js adds a corte.

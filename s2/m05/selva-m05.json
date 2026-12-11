@@ -1,0 +1,97 @@
+{
+ "title": "El friso de la historia",
+ "subtitle": "Ronda 1 · La selva",
+ "where": "Spanish 2 · Módulo 5 · Lección 5.03",
+ "source": "m05/friso-m05.json",
+ "audioBase": "audio/",
+ "assets": "img/game/selva/",
+ "cat": {
+  "purr": "audio/martina/ronroneo.mp3",
+  "trill": "audio/martina/trino.mp3"
+ },
+ "ui": {
+  "rules": [
+   "Walk the jungle path to the old Maya plaza at Copán. Ten carved stones stand beside the path.",
+   "Walk up to the glowing stone. It tells you one piece of the story <i>La niña y el quetzal</i>.",
+   "Listen to the verb and decide: does it paint the <b>background</b> (how things were: the imperfect), or does something <b>happen</b> (once: the preterite)?",
+   "Watch the jungle: the background quietly fills in, and events happen right in front of you.",
+   "Click things in the jungle to hear their names in Spanish."
+  ],
+  "keys": "<kbd>W</kbd> <kbd>S</kbd> or <kbd>↑</kbd> <kbd>↓</kbd> walk. <kbd>A</kbd> <kbd>D</kbd> or <kbd>←</kbd> <kbd>→</kbd> turn. Drag the mouse to look around. Click a stone to hear it again. Click things in the jungle to hear their names.",
+  "sceneBtn": "🎨 Escena · the background (imperfect)",
+  "eventBtn": "⚡ Evento · it happens now (preterite)",
+  "martina": "Is this how things were, or something that happened once?",
+  "blocked": "Listen to the glowing stone first.",
+  "toNext": "Walk on to the next glowing stone.",
+  "toPlaza": "All ten pieces sorted! Walk on to the plaza and the great stela.",
+  "doneTitle": "¡Escena y eventos!",
+  "doneText": "All ten pieces sorted: the background painted in, the events happened in front of you.",
+  "round2": "Next: Round 2 · El friso. Put the carved panels of the story in order (it stays as it is on the lesson page for now)."
+ },
+ "effects": [
+  {
+   "fx": "lake",
+   "en": "The background paints in: Lake Atitlán appears beyond the trees."
+  },
+  {
+   "fx": "volcano",
+   "en": "The background paints in: the great volcano rises behind the lake."
+  },
+  {
+   "fx": "cornfield",
+   "en": "The background paints in: the cornfield grows, and Itzel and her grandfather are at work in it."
+  },
+  {
+   "fx": "quetzalLoop",
+   "en": "The background paints in: a quetzal circles over the field, again and again. That is a habit: the imperfect."
+  },
+  {
+   "fx": "morning",
+   "en": "The background paints in: morning light, and everything is calm."
+  },
+  {
+   "fx": "rumble",
+   "en": "Something happens! The volcano roars, once. The preterite moves the story forward."
+  },
+  {
+   "fx": "quetzalFlies",
+   "en": "Something happens! The quetzal stops circling and flies off to the village."
+  },
+  {
+   "fx": "itzelRuns",
+   "en": "Something happens! Itzel jumps up and runs to the village."
+  },
+  {
+   "fx": "night",
+   "en": "Something happens! Night falls, and everyone waits by the lake."
+  },
+  {
+   "fx": "calm",
+   "en": "Something happens! The next day, the smoke stops: the volcano calms down."
+  }
+ ],
+ "scene": {
+  "startZ": 0,
+  "stoneZ": [
+   -12,
+   -21,
+   -30,
+   -39,
+   -48,
+   -58,
+   -67,
+   -76,
+   -85,
+   -94
+  ],
+  "plazaZ": -112,
+  "halfWidth": 1.7,
+  "pathWiggle": 1.6,
+  "field": {
+   "z0": -20,
+   "z1": -48,
+   "x0": -4.5,
+   "x1": -17
+  }
+ }
+}

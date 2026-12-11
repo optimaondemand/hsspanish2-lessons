@@ -1,0 +1,342 @@
+{
+ "title": "El friso de la historia",
+ "persons": [
+  "yo",
+  "tú",
+  "él / ella / usted",
+  "nosotros / nosotras",
+  "ellos / ellas / ustedes"
+ ],
+ "painting": "m05/img/juego-copan.jpg",
+ "paintingAlt": "A drawing of old Maya stone carvings among the trees of the rainforest",
+ "paintingCredit": "The painting: Frederick Catherwood, Maya Stela at Copán, Honduras, 1843, CC0",
+ "sfx": {
+  "leaves": "juego/m05-sfx-hojas.mp3",
+  "stone": "juego/m05-sfx-piedra.mp3",
+  "ok": "juego/m05-sfx-ok.mp3",
+  "cheer": "juego/m05-sfx-fiesta.mp3"
+ },
+ "round1": {
+  "label": "Round 1 · Escena y eventos",
+  "pieces": [
+   {
+    "es": "Itzel vivía cerca del lago Atitlán.",
+    "en": "Itzel lived near Lake Atitlán.",
+    "verb": "vivía",
+    "kind": "scene",
+    "audio": "juego/m05-pieza-1.mp3",
+    "why": "vivía: the scene, in the imperfect. It paints how things were.",
+    "hint": "Listen to the verb: vivía. The ending -ía is the imperfect: it paints the scene. Send it up to the sky."
+   },
+   {
+    "es": "Cerca del pueblo había un volcán muy grande.",
+    "en": "Near the village there was a very big volcano.",
+    "verb": "había",
+    "kind": "scene",
+    "audio": "juego/m05-pieza-2.mp3",
+    "why": "había: the scene, in the imperfect. It paints how things were.",
+    "hint": "Había is the imperfect of hay: there was. That paints the scene. Send it up to the sky."
+   },
+   {
+    "es": "Itzel y su abuelo trabajaban en el campo de maíz.",
+    "en": "Itzel and her grandfather worked in the cornfield.",
+    "verb": "trabajaban",
+    "kind": "scene",
+    "audio": "juego/m05-pieza-3.mp3",
+    "why": "trabajaban: the scene, in the imperfect. It paints how things were.",
+    "hint": "Listen to the verb: trabajaban. The ending -aban is the imperfect: it paints the scene. Send it up to the sky."
+   },
+   {
+    "es": "Un quetzal siempre volaba sobre el campo.",
+    "en": "A quetzal always flew over the field.",
+    "verb": "volaba",
+    "kind": "scene",
+    "audio": "juego/m05-pieza-4.mp3",
+    "why": "volaba: the scene, in the imperfect. It paints how things were.",
+    "hint": "Listen to the verb: volaba. The ending -aba is the imperfect: it paints the scene. Send it up to the sky."
+   },
+   {
+    "es": "Una mañana, todo estaba tranquilo.",
+    "en": "One morning, everything was calm.",
+    "verb": "estaba",
+    "kind": "scene",
+    "audio": "juego/m05-pieza-5.mp3",
+    "why": "estaba: the scene, in the imperfect. It paints how things were.",
+    "hint": "Estaba tells how things were: the scene. Send it up to the sky."
+   },
+   {
+    "es": "De pronto, el volcán hizo un ruido muy fuerte.",
+    "en": "Suddenly, the volcano made a very loud noise.",
+    "verb": "hizo",
+    "kind": "event",
+    "audio": "juego/m05-pieza-6.mp3",
+    "why": "hizo: an event, in the preterite. It tells what happened.",
+    "hint": "Hizo is the preterite of hacer: one event, a sudden noise. Send it down to the path."
+   },
+   {
+    "es": "El quetzal voló al pueblo.",
+    "en": "The quetzal flew to the village.",
+    "verb": "voló",
+    "kind": "event",
+    "audio": "juego/m05-pieza-7.mp3",
+    "why": "voló: an event, in the preterite. It tells what happened.",
+    "hint": "Listen to the verb: voló. The ending -ó is the preterite: one thing that happened, an event. Send it down to the path."
+   },
+   {
+    "es": "Itzel corrió al pueblo.",
+    "en": "Itzel ran to the village.",
+    "verb": "corrió",
+    "kind": "event",
+    "audio": "juego/m05-pieza-8.mp3",
+    "why": "corrió: an event, in the preterite. It tells what happened.",
+    "hint": "Listen to the verb: corrió. The ending -ó is the preterite: one thing that happened, an event. Send it down to the path."
+   },
+   {
+    "es": "Durante la noche, todos esperaron en el lago.",
+    "en": "During the night, everyone waited at the lake.",
+    "verb": "esperaron",
+    "kind": "event",
+    "audio": "juego/m05-pieza-9.mp3",
+    "why": "esperaron: an event, in the preterite. It tells what happened.",
+    "hint": "Listen to the verb: esperaron. The ending -aron is the preterite: one thing that happened, an event. Send it down to the path."
+   },
+   {
+    "es": "Al día siguiente, el volcán se calmó.",
+    "en": "The next day, the volcano calmed down.",
+    "verb": "se calmó",
+    "kind": "event",
+    "audio": "juego/m05-pieza-10.mp3",
+    "why": "se calmó: an event, in the preterite. It tells what happened.",
+    "hint": "Listen to the verb: se calmó. The ending -ó is the preterite: one thing that happened, an event. Send it down to the path."
+   }
+  ],
+  "spots": [
+   [
+    12,
+    22
+   ],
+   [
+    34,
+    16
+   ],
+   [
+    58,
+    20
+   ],
+   [
+    82,
+    18
+   ],
+   [
+    20,
+    50
+   ],
+   [
+    46,
+    46
+   ],
+   [
+    72,
+    50
+   ],
+   [
+    14,
+    80
+   ],
+   [
+    42,
+    78
+   ],
+   [
+    76,
+    80
+   ]
+  ],
+  "intro": "The old Maya stones are hidden under the leaves. Click a leaf cluster to clear it. Listen to the story piece, then sort it: the scene (imperfect) goes up to the sky; an event (preterite) goes down to the path.",
+  "skyLabel": "☁ El cielo · the sky: the scene (imperfect)",
+  "pathLabel": "👣 El camino · the path: the events (preterite)",
+  "upBtn": "↑ The sky: the scene",
+  "downBtn": "↓ The path: an event",
+  "oneAtATime": "First sort the piece that is open, then clear more leaves.",
+  "tryAgain": "Not quite. Listen to the verb again: the scene, or an event?",
+  "more": "{n} more under the leaves.",
+  "doneTitle": "¡Escena y eventos!",
+  "doneText": "All ten pieces sorted: the scene in the sky, the events on the path. Now build the frieze!",
+  "nextBtn": "Round 2 · El friso →"
+ },
+ "round2": {
+  "label": "Round 2 · El friso",
+  "panels": [
+   {
+    "img": "m05/img/panel-lago.jpg",
+    "alt": "Lake Atitlán with volcanoes behind it",
+    "es": "Había una vez una niña, Itzel. Vivía con su abuelo cerca del lago Atitlán.",
+    "audio": [
+     "juego/m05-panel-1.mp3"
+    ],
+    "where": "Había una vez opens a story: this panel goes in the first space.",
+    "why": "Había una vez: the story opens."
+   },
+   {
+    "img": "m05/img/panel-maiz.jpg",
+    "alt": "A cornfield",
+    "es": "Al principio, todo ___ tranquilo en el campo de maíz.",
+    "audio": [
+     "juego/m05-panel-2.mp3"
+    ],
+    "where": "Al principio comes right after the opening: the calm before the surprise.",
+    "why": "Al principio: the scene before the surprise.",
+    "gap": {
+     "inf": "estar",
+     "right": "estaba",
+     "options": [
+      "estaba",
+      "estuvo",
+      "está"
+     ],
+     "pret": [
+      "estuve",
+      "estuviste",
+      "estuvo",
+      "estuvimos",
+      "estuvieron"
+     ],
+     "impf": [
+      "estaba",
+      "estabas",
+      "estaba",
+      "estábamos",
+      "estaban"
+     ],
+     "hint": "Is it the scene or an event? How things were at first is the scene: the imperfect. The story is in the past, so not the present."
+    }
+   },
+   {
+    "img": "m05/img/panel-volcan.jpg",
+    "alt": "A volcano with smoke",
+    "es": "De pronto, el volcán ___ un ruido muy fuerte.",
+    "audio": [
+     "juego/m05-panel-3.mp3"
+    ],
+    "where": "De pronto is the surprise that breaks the calm. It comes before the quetzal flies.",
+    "why": "De pronto: the surprise!",
+    "gap": {
+     "inf": "hacer",
+     "right": "hizo",
+     "options": [
+      "hizo",
+      "hacía",
+      "hace"
+     ],
+     "pret": [
+      "hice",
+      "hiciste",
+      "hizo",
+      "hicimos",
+      "hicieron"
+     ],
+     "impf": [
+      "hacía",
+      "hacías",
+      "hacía",
+      "hacíamos",
+      "hacían"
+     ],
+     "hint": "Is it the scene or an event? De pronto = one sudden event: the preterite. The story is in the past, so not the present."
+    }
+   },
+   {
+    "img": "m05/img/panel-quetzal.jpg",
+    "alt": "A quetzal",
+    "es": "Luego, el quetzal ___ al pueblo. Itzel gritó: «¡Todos al lago!»",
+    "audio": [
+     "juego/m05-panel-4.mp3",
+     "juego/m05-itzel-grito.mp3"
+    ],
+    "where": "Luego means then: it follows the surprise. First the noise, then the quetzal flies.",
+    "why": "Luego: the next event.",
+    "gap": {
+     "inf": "volar",
+     "right": "voló",
+     "options": [
+      "voló",
+      "volaba",
+      "vuela"
+     ],
+     "pret": [
+      "volé",
+      "volaste",
+      "voló",
+      "volamos",
+      "volaron"
+     ],
+     "impf": [
+      "volaba",
+      "volabas",
+      "volaba",
+      "volábamos",
+      "volaban"
+     ],
+     "hint": "Is it the scene or an event? Luego = the next event: the preterite. The story is in the past, so not the present."
+    }
+   },
+   {
+    "img": "m05/img/panel-barcos.jpg",
+    "alt": "Wooden boats on a lake",
+    "es": "Durante la noche, todos esperaron en los barcos. Al día siguiente, el volcán se calmó.",
+    "audio": [
+     "juego/m05-panel-5.mp3"
+    ],
+    "where": "Durante la noche and al día siguiente: the night after the surprise, and the next day. Near the end, but not the end.",
+    "why": "Durante la noche, al día siguiente: the story goes on."
+   },
+   {
+    "img": "m05/img/panel-pueblo.jpg",
+    "alt": "A town by a lake",
+    "es": "Al final, todos ___ al pueblo.",
+    "audio": [
+     "juego/m05-panel-6.mp3"
+    ],
+    "where": "Al final closes the story: the last space.",
+    "why": "Al final: the story closes.",
+    "gap": {
+     "inf": "volver",
+     "right": "volvieron",
+     "options": [
+      "volvieron",
+      "volvían",
+      "vuelven"
+     ],
+     "pret": [
+      "volví",
+      "volviste",
+      "volvió",
+      "volvimos",
+      "volvieron"
+     ],
+     "impf": [
+      "volvía",
+      "volvías",
+      "volvía",
+      "volvíamos",
+      "volvían"
+     ],
+     "hint": "Is it the scene or an event? Al final = the closing event: the preterite. The story is in the past, so not the present."
+    }
+   }
+  ],
+  "intro": "Click ▶ Hear the story. Then click a panel on the ground and click its space in the frieze (or drag it there). The story words are your clues: Había una vez, al principio, de pronto, luego, durante la noche, al final.",
+  "hearBtn": "▶ Hear the story",
+  "numbersNote": "The spaces are numbered in Maya numbers: a dot is one, a bar is five.",
+  "credit": "The pictures: Murray Foubister, Lake Atitlán and volcanoes, 2012, CC BY-SA 2.0; Fabian Hanneforth, Milpa in Quiché, Guatemala, 2002, CC BY 2.5; Bruno Rijsman, Volcán de Fuego, 2020, CC BY-SA 2.0; Supreet Sahoo, Resplendent quetzal, 2016, CC BY-SA 4.0; Murray Foubister, Boats at sunrise on Lake Atitlán, 2012, CC BY-SA 2.0; Toby Argüelles, San Pedro La Laguna, 2018, CC BY-SA 2.0",
+  "picked": "Now click the space in the frieze where this panel goes.",
+  "wrongSlot": "Not that space. Read the story word at the start of the panel: where does it go in a story?",
+  "gapAsk": "This panel is missing its verb ({inf}). Choose the right form.",
+  "gapWrong": "Not quite. Is it the scene or an event? Try again.",
+  "complete": "¡El friso está completo! Listen: the frieze tells the whole story.",
+  "playback": "Listen to the whole story, panel by panel.",
+  "doneTitle": "¡La historia completa!",
+  "doneText": "You built the whole story, from Había una vez to Al final. ¡Muy bien!",
+  "againBtn": "▶ Play the story again"
+ }
+}

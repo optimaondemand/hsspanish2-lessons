@@ -1,0 +1,22 @@
+img/game/selva · assets for selva.js (Spanish 2 S2, Módulo 5, Lección 5.03, "La selva": Round 1 of El friso de la historia in 3D). Proof of concept, 2026-12-11.
+
+Real photographs (Wikimedia Commons), cropped and resized for this game:
+- estela-waxaklajuun.jpg: "Honduras-0265 - Waxaklajuun Ub'aah K'awiil (2213595909).jpg" by Dennis G. Jarvis, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Honduras-0265_-_Waxaklajuun_Ub%27aah_K%27awiil_(2213595909).jpg. Cropped to the carved shaft (the stela of Waxaklajuun Ub'aah K'awiil, Copán). Shared under the same licence.
+- estela-f.jpg: "Copan, Stela F, 18 Rabbit (15771345348).jpg" by Arian Zwegers from Brussels, Belgium, CC BY 2.0, https://commons.wikimedia.org/wiki/File:Copan,_Stela_F,_18_Rabbit_(15771345348).jpg. Cropped to the carved shaft (Stela F, Copán).
+- estela-j.jpg: "Copán Stela J.jpg" by Nosferattus, CC0, https://commons.wikimedia.org/wiki/File:Cop%C3%A1n_Stela_J.jpg. Cropped to the carved face (Stela J, Copán).
+- altar-q.jpg: "Copan altar Q1.jpg" by HJPD, CC BY 3.0, https://commons.wikimedia.org/wiki/File:Copan_altar_Q1.jpg. Cropped to the carved side (Altar Q, Copán).
+- glifo-01.jpg to glifo-10.jpg: "Maya glyph blocks assembled out of order in the Copan museum.jpg" by Senchin11, CC BY-SA 4.0, https://commons.wikimedia.org/wiki/File:Maya_glyph_blocks_assembled_out_of_order_in_the_Copan_museum.jpg. Ten glyph blocks cut out, made greyscale and toned like stone. Shared under the same licence.
+- atitlan.jpg: "Lake Atitlan & Volcanoes from the East (6996008535).jpg" by Murray Foubister, CC BY-SA 2.0, https://commons.wikimedia.org/wiki/File:Lake_Atitlan_%26_Volcanoes_from_the_East_(6996008535).jpg. Resized. Lake Atitlán (Guatemala) with its volcanoes and a lakeside town, seen far off beyond the trees. Shared under the same licence.
+
+Sound:
+- selva.mp3 (rainforest morning ambience) and volcan.mp3 (volcano rumble): sound effects generated with ElevenLabs (text to sound v3, 2026-12-11) for this course; volcan.mp3 re-made the same day with a sharper ElevenLabs boom (text to sound v2) on top of the first rumble, so laptop speakers carry it. AI-generated.
+- musica.mp3: a copy of the Módulo 5 piñata music (s2/m05/img/pinata/musica.mp3), course-made with ElevenLabs. AI-generated.
+
+Reused from the course (see their own CREDITS): ground, path and rock textures lib/sendero (Poly Haven, CC0); Itzel and her grandfather lib/people (Microsoft Rocketbox, MIT); Martina lib/martina (course model); three.js (MIT) lib/three.min.js.
+Drawn in code (selva.js): trees, palms, ferns, vines, the cornfield, the quetzal, mist, light, fires, stars.
+Voices: the ten story pieces are the existing Módulo 5 clips (s2/audio/juego/m05-pieza-1..10.mp3).
+- guerrero.jpg: "Yaxchilan Lintel 26.jpg" by Michel wal, CC BY-SA 3.0, https://commons.wikimedia.org/wiki/File:Yaxchilan_Lintel_26.jpg. Cropped to the carved panel and toned down. The Maya king Itzamnaaj Bahlam of Yaxchilán is handed his war helmet: the carved warrior ("el guerrero") by the path. Shared under the same licence.
+
+2026-12-11 (round 3)
+- piedra-bloques.jpg + piedra-bloques-nor.jpg (the pyramid's weathered limestone blocks): "Large Sandstone Blocks 01" by Rob Tuytel, Poly Haven, CC0, https://polyhaven.com/a/large_sandstone_blocks_01 (re-saved smaller).
+- Itzel's run: lib/people/selva-itzel.glb = rb-nieta.glb (Microsoft Rocketbox, MIT) plus the running clip "f_run_slow_01" from the Microsoft Rocketbox animation library (MIT, https://github.com/microsoft/Microsoft-Rocketbox), retargeted to her skeleton in Blender. Her running corte (wrap skirt) and Martina's striped fiesta scarf are drawn in code.
