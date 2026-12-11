@@ -1,0 +1,2169 @@
+{
+ "lang": "es",
+ "course": "Spanish 2 · Semester 2",
+ "title": "Módulo 1 · Recuerdos",
+ "audioBase": "../audio/",
+ "vosotros": "off",
+ "theme": "cuaderno",
+ "module": "m01",
+ "tenses": [
+  "present",
+  "preterite"
+ ],
+ "words": [
+  {
+   "t": "el bisabuelo",
+   "en": "the great-grandfather",
+   "audio": "vocab/m01-bisabuelo.mp3"
+  },
+  {
+   "t": "la bisabuela",
+   "en": "the great-grandmother",
+   "audio": "vocab/m01-bisabuela.mp3"
+  },
+  {
+   "t": "el tío",
+   "en": "the uncle",
+   "audio": "vocab/m01-tio.mp3"
+  },
+  {
+   "t": "la tía",
+   "en": "the aunt",
+   "audio": "vocab/m01-tia.mp3"
+  },
+  {
+   "t": "el nieto",
+   "en": "the grandson",
+   "audio": "vocab/m01-nieto.mp3"
+  },
+  {
+   "t": "la nieta",
+   "en": "the granddaughter",
+   "audio": "vocab/m01-nieta.mp3"
+  },
+  {
+   "t": "recordar (o → ue)",
+   "en": "to remember",
+   "audio": "vocab/m01-recordar.mp3"
+  },
+  {
+   "t": "nacer",
+   "en": "to be born",
+   "audio": "vocab/m01-nacer.mp3"
+  },
+  {
+   "t": "mudarse",
+   "en": "to move (to a new home)",
+   "audio": "vocab/m01-mudarse.mp3"
+  },
+  {
+   "t": "la sobremesa",
+   "en": "the time spent talking at the table after a meal",
+   "audio": "vocab/m01-sobremesa.mp3"
+  },
+  {
+   "t": "hace muchos años",
+   "en": "many years ago",
+   "audio": "vocab/m01-hace-muchos-anos.mp3"
+  },
+  {
+   "t": "el baúl",
+   "en": "the trunk",
+   "audio": "vocab/m01-baul.mp3"
+  },
+  {
+   "t": "la caja",
+   "en": "the box",
+   "audio": "vocab/m01-caja.mp3"
+  },
+  {
+   "t": "el anillo",
+   "en": "the ring",
+   "audio": "vocab/m01-anillo.mp3"
+  },
+  {
+   "t": "el pañuelo",
+   "en": "the handkerchief",
+   "audio": "vocab/m01-panuelo.mp3"
+  },
+  {
+   "t": "la moneda",
+   "en": "the coin",
+   "audio": "vocab/m01-moneda.mp3"
+  },
+  {
+   "t": "el dibujo",
+   "en": "the drawing",
+   "audio": "vocab/m01-dibujo.mp3"
+  },
+  {
+   "t": "el cuaderno de viaje",
+   "en": "the travel sketchbook",
+   "audio": "vocab/m01-cuaderno-de-viaje.mp3"
+  },
+  {
+   "t": "el pintor / la pintora",
+   "en": "the painter",
+   "audio": "vocab/m01-pintor.mp3"
+  },
+  {
+   "t": "el paisaje",
+   "en": "the landscape",
+   "audio": "vocab/m01-paisaje.mp3"
+  },
+  {
+   "t": "creer",
+   "en": "to believe, to think",
+   "audio": "vocab/m01-creer.mp3"
+  },
+  {
+   "t": "caerse",
+   "en": "to fall (down)",
+   "audio": "vocab/m01-caerse.mp3"
+  },
+  {
+   "t": "construir",
+   "en": "to build",
+   "audio": "vocab/m01-construir.mp3"
+  },
+  {
+   "t": "encontrar (o → ue)",
+   "en": "to find",
+   "audio": "vocab/m01-encontrar.mp3"
+  },
+  {
+   "t": "pintar",
+   "en": "to paint",
+   "audio": "vocab/m01-pintar.mp3"
+  }
+ ],
+ "verbs": [
+  {
+   "inf": "ser",
+   "gloss": "to be",
+   "tag": "preterite fui (same as ir); irregular present",
+   "forms": {
+    "present": [
+     "soy",
+     "eres",
+     "es",
+     "somos",
+     "sois",
+     "son"
+    ],
+    "preterite": [
+     "fui",
+     "fuiste",
+     "fue",
+     "fuimos",
+     "fuisteis",
+     "fueron"
+    ]
+   },
+   "pat": {
+    "present": "unique",
+    "preterite": "unique"
+   },
+   "hi": {
+    "present": [
+     "so[y]",
+     "[er]es",
+     "[es]",
+     "s[o]mos",
+     "s[o]is",
+     "s[o]n"
+    ],
+    "preterite": [
+     "[fui]",
+     "[fu]iste",
+     "[fue]",
+     "[fu]imos",
+     "[fu]isteis",
+     "[fu]eron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/ser-present-0.mp3",
+     "formas/m01/ser-present-1.mp3",
+     "formas/m01/ser-present-2.mp3",
+     "formas/m01/ser-present-3.mp3",
+     "formas/m01/ser-present-4.mp3",
+     "formas/m01/ser-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/ser-preterite-0.mp3",
+     "formas/m01/ser-preterite-1.mp3",
+     "formas/m01/ser-preterite-2.mp3",
+     "formas/m01/ser-preterite-3.mp3",
+     "formas/m01/ser-preterite-4.mp3",
+     "formas/m01/ser-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "ir",
+   "gloss": "to go",
+   "tag": "preterite fui (same as ser); irregular present",
+   "forms": {
+    "present": [
+     "voy",
+     "vas",
+     "va",
+     "vamos",
+     "vais",
+     "van"
+    ],
+    "preterite": [
+     "fui",
+     "fuiste",
+     "fue",
+     "fuimos",
+     "fuisteis",
+     "fueron"
+    ]
+   },
+   "pat": {
+    "present": "unique",
+    "preterite": "unique"
+   },
+   "hi": {
+    "present": [
+     "[voy]",
+     "[va]s",
+     "[va]",
+     "[va]mos",
+     "[vai]s",
+     "[va]n"
+    ],
+    "preterite": [
+     "[fui]",
+     "[fu]iste",
+     "[fue]",
+     "[fu]imos",
+     "[fu]isteis",
+     "[fu]eron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/ir-present-0.mp3",
+     "formas/m01/ir-present-1.mp3",
+     "formas/m01/ir-present-2.mp3",
+     "formas/m01/ir-present-3.mp3",
+     "formas/m01/ir-present-4.mp3",
+     "formas/m01/ir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/ir-preterite-0.mp3",
+     "formas/m01/ir-preterite-1.mp3",
+     "formas/m01/ir-preterite-2.mp3",
+     "formas/m01/ir-preterite-3.mp3",
+     "formas/m01/ir-preterite-4.mp3",
+     "formas/m01/ir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "hacer",
+   "gloss": "to do, to make",
+   "tag": "irregular preterite: i-stem hic-; irregular yo: hago",
+   "forms": {
+    "present": [
+     "hago",
+     "haces",
+     "hace",
+     "hacemos",
+     "hacéis",
+     "hacen"
+    ],
+    "preterite": [
+     "hice",
+     "hiciste",
+     "hizo",
+     "hicimos",
+     "hicisteis",
+     "hicieron"
+    ]
+   },
+   "pat": {
+    "present": "yo_go",
+    "preterite": "i"
+   },
+   "hi": {
+    "present": [
+     "ha[g]o",
+     "haces",
+     "hace",
+     "hacemos",
+     "hacéis",
+     "hacen"
+    ],
+    "preterite": [
+     "h[ice]",
+     "h[i]ciste",
+     "h[izo]",
+     "h[i]cimos",
+     "h[i]cisteis",
+     "h[i]cieron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/hacer-present-0.mp3",
+     "formas/m01/hacer-present-1.mp3",
+     "formas/m01/hacer-present-2.mp3",
+     "formas/m01/hacer-present-3.mp3",
+     "formas/m01/hacer-present-4.mp3",
+     "formas/m01/hacer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/hacer-preterite-0.mp3",
+     "formas/m01/hacer-preterite-1.mp3",
+     "formas/m01/hacer-preterite-2.mp3",
+     "formas/m01/hacer-preterite-3.mp3",
+     "formas/m01/hacer-preterite-4.mp3",
+     "formas/m01/hacer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "dar",
+   "gloss": "to give",
+   "tag": "preterite with no accents; irregular present",
+   "forms": {
+    "present": [
+     "doy",
+     "das",
+     "da",
+     "damos",
+     "dais",
+     "dan"
+    ],
+    "preterite": [
+     "di",
+     "diste",
+     "dio",
+     "dimos",
+     "disteis",
+     "dieron"
+    ]
+   },
+   "pat": {
+    "present": "yo_oy",
+    "preterite": "unique"
+   },
+   "hi": {
+    "present": [
+     "do[y]",
+     "das",
+     "da",
+     "damos",
+     "d[a]is",
+     "dan"
+    ],
+    "preterite": [
+     "d[i]",
+     "d[i]ste",
+     "d[io]",
+     "d[i]mos",
+     "d[i]steis",
+     "d[ie]ron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/dar-present-0.mp3",
+     "formas/m01/dar-present-1.mp3",
+     "formas/m01/dar-present-2.mp3",
+     "formas/m01/dar-present-3.mp3",
+     "formas/m01/dar-present-4.mp3",
+     "formas/m01/dar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/dar-preterite-0.mp3",
+     "formas/m01/dar-preterite-1.mp3",
+     "formas/m01/dar-preterite-2.mp3",
+     "formas/m01/dar-preterite-3.mp3",
+     "formas/m01/dar-preterite-4.mp3",
+     "formas/m01/dar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "leer",
+   "gloss": "to read",
+   "tag": "preterite y in él and ellos",
+   "forms": {
+    "present": [
+     "leo",
+     "lees",
+     "lee",
+     "leemos",
+     "leéis",
+     "leen"
+    ],
+    "preterite": [
+     "leí",
+     "leíste",
+     "leyó",
+     "leímos",
+     "leísteis",
+     "leyeron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "y"
+   },
+   "hi": {
+    "present": [
+     "leo",
+     "lees",
+     "lee",
+     "leemos",
+     "leéis",
+     "leen"
+    ],
+    "preterite": [
+     "leí",
+     "le[í]ste",
+     "le[y]ó",
+     "le[í]mos",
+     "le[í]steis",
+     "le[y]eron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/leer-present-0.mp3",
+     "formas/m01/leer-present-1.mp3",
+     "formas/m01/leer-present-2.mp3",
+     "formas/m01/leer-present-3.mp3",
+     "formas/m01/leer-present-4.mp3",
+     "formas/m01/leer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/leer-preterite-0.mp3",
+     "formas/m01/leer-preterite-1.mp3",
+     "formas/m01/leer-preterite-2.mp3",
+     "formas/m01/leer-preterite-3.mp3",
+     "formas/m01/leer-preterite-4.mp3",
+     "formas/m01/leer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "oír",
+   "gloss": "to hear",
+   "tag": "preterite y in él and ellos; irregular present",
+   "forms": {
+    "present": [
+     "oigo",
+     "oyes",
+     "oye",
+     "oímos",
+     "oís",
+     "oyen"
+    ],
+    "preterite": [
+     "oí",
+     "oíste",
+     "oyó",
+     "oímos",
+     "oísteis",
+     "oyeron"
+    ]
+   },
+   "pat": {
+    "present": "yo_go",
+    "preterite": "y"
+   },
+   "hi": {
+    "present": [
+     "o[ig]o",
+     "o[y]es",
+     "o[y]e",
+     "o[í]mos",
+     "oís",
+     "o[y]en"
+    ],
+    "preterite": [
+     "oí",
+     "o[í]ste",
+     "o[y]ó",
+     "o[í]mos",
+     "o[í]steis",
+     "o[y]eron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/oir-present-0.mp3",
+     "formas/m01/oir-present-1.mp3",
+     "formas/m01/oir-present-2.mp3",
+     "formas/m01/oir-present-3.mp3",
+     "formas/m01/oir-present-4.mp3",
+     "formas/m01/oir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/oir-preterite-0.mp3",
+     "formas/m01/oir-preterite-1.mp3",
+     "formas/m01/oir-preterite-2.mp3",
+     "formas/m01/oir-preterite-3.mp3",
+     "formas/m01/oir-preterite-4.mp3",
+     "formas/m01/oir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "creer",
+   "gloss": "to believe",
+   "tag": "preterite y in él and ellos",
+   "forms": {
+    "present": [
+     "creo",
+     "crees",
+     "cree",
+     "creemos",
+     "creéis",
+     "creen"
+    ],
+    "preterite": [
+     "creí",
+     "creíste",
+     "creyó",
+     "creímos",
+     "creísteis",
+     "creyeron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "y"
+   },
+   "hi": {
+    "present": [
+     "creo",
+     "crees",
+     "cree",
+     "creemos",
+     "creéis",
+     "creen"
+    ],
+    "preterite": [
+     "creí",
+     "cre[í]ste",
+     "cre[y]ó",
+     "cre[í]mos",
+     "cre[í]steis",
+     "cre[y]eron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/creer-present-0.mp3",
+     "formas/m01/creer-present-1.mp3",
+     "formas/m01/creer-present-2.mp3",
+     "formas/m01/creer-present-3.mp3",
+     "formas/m01/creer-present-4.mp3",
+     "formas/m01/creer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/creer-preterite-0.mp3",
+     "formas/m01/creer-preterite-1.mp3",
+     "formas/m01/creer-preterite-2.mp3",
+     "formas/m01/creer-preterite-3.mp3",
+     "formas/m01/creer-preterite-4.mp3",
+     "formas/m01/creer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "caerse",
+   "gloss": "to fall (down)",
+   "tag": "reflexive; preterite y in él and ellos; irregular yo: caigo",
+   "forms": {
+    "present": [
+     "me caigo",
+     "te caes",
+     "se cae",
+     "nos caemos",
+     "os caéis",
+     "se caen"
+    ],
+    "preterite": [
+     "me caí",
+     "te caíste",
+     "se cayó",
+     "nos caímos",
+     "os caísteis",
+     "se cayeron"
+    ]
+   },
+   "pat": {
+    "present": "yo_go",
+    "preterite": "y"
+   },
+   "hi": {
+    "present": [
+     "me ca[ig]o",
+     "te caes",
+     "se cae",
+     "nos caemos",
+     "os caéis",
+     "se caen"
+    ],
+    "preterite": [
+     "me caí",
+     "te ca[í]ste",
+     "se ca[y]ó",
+     "nos ca[í]mos",
+     "os ca[í]steis",
+     "se ca[y]eron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/caerse-present-0.mp3",
+     "formas/m01/caerse-present-1.mp3",
+     "formas/m01/caerse-present-2.mp3",
+     "formas/m01/caerse-present-3.mp3",
+     "formas/m01/caerse-present-4.mp3",
+     "formas/m01/caerse-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/caerse-preterite-0.mp3",
+     "formas/m01/caerse-preterite-1.mp3",
+     "formas/m01/caerse-preterite-2.mp3",
+     "formas/m01/caerse-preterite-3.mp3",
+     "formas/m01/caerse-preterite-4.mp3",
+     "formas/m01/caerse-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "construir",
+   "gloss": "to build",
+   "tag": "preterite y in él and ellos; present y in four forms",
+   "forms": {
+    "present": [
+     "construyo",
+     "construyes",
+     "construye",
+     "construimos",
+     "construís",
+     "construyen"
+    ],
+    "preterite": [
+     "construí",
+     "construiste",
+     "construyó",
+     "construimos",
+     "construisteis",
+     "construyeron"
+    ]
+   },
+   "pat": {
+    "present": "uy",
+    "preterite": "y"
+   },
+   "hi": {
+    "present": [
+     "constru[y]o",
+     "constru[y]es",
+     "constru[y]e",
+     "construimos",
+     "construís",
+     "constru[y]en"
+    ],
+    "preterite": [
+     "construí",
+     "construiste",
+     "constru[y]ó",
+     "construimos",
+     "construisteis",
+     "constru[y]eron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/construir-present-0.mp3",
+     "formas/m01/construir-present-1.mp3",
+     "formas/m01/construir-present-2.mp3",
+     "formas/m01/construir-present-3.mp3",
+     "formas/m01/construir-present-4.mp3",
+     "formas/m01/construir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/construir-preterite-0.mp3",
+     "formas/m01/construir-preterite-1.mp3",
+     "formas/m01/construir-preterite-2.mp3",
+     "formas/m01/construir-preterite-3.mp3",
+     "formas/m01/construir-preterite-4.mp3",
+     "formas/m01/construir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "pedir",
+   "gloss": "to ask for, to order",
+   "tag": "preterite stem change in él and ellos; stem-changing e→i",
+   "forms": {
+    "present": [
+     "pido",
+     "pides",
+     "pide",
+     "pedimos",
+     "pedís",
+     "piden"
+    ],
+    "preterite": [
+     "pedí",
+     "pediste",
+     "pidió",
+     "pedimos",
+     "pedisteis",
+     "pidieron"
+    ]
+   },
+   "pat": {
+    "present": "e_i",
+    "preterite": "ir_sc"
+   },
+   "hi": {
+    "present": [
+     "p[i]do",
+     "p[i]des",
+     "p[i]de",
+     "pedimos",
+     "pedís",
+     "p[i]den"
+    ],
+    "preterite": [
+     "pedí",
+     "pediste",
+     "p[i]dió",
+     "pedimos",
+     "pedisteis",
+     "p[i]dieron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/pedir-present-0.mp3",
+     "formas/m01/pedir-present-1.mp3",
+     "formas/m01/pedir-present-2.mp3",
+     "formas/m01/pedir-present-3.mp3",
+     "formas/m01/pedir-present-4.mp3",
+     "formas/m01/pedir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/pedir-preterite-0.mp3",
+     "formas/m01/pedir-preterite-1.mp3",
+     "formas/m01/pedir-preterite-2.mp3",
+     "formas/m01/pedir-preterite-3.mp3",
+     "formas/m01/pedir-preterite-4.mp3",
+     "formas/m01/pedir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "dormir",
+   "gloss": "to sleep",
+   "tag": "preterite stem change in él and ellos; stem-changing o→ue",
+   "forms": {
+    "present": [
+     "duermo",
+     "duermes",
+     "duerme",
+     "dormimos",
+     "dormís",
+     "duermen"
+    ],
+    "preterite": [
+     "dormí",
+     "dormiste",
+     "durmió",
+     "dormimos",
+     "dormisteis",
+     "durmieron"
+    ]
+   },
+   "pat": {
+    "present": "o_ue",
+    "preterite": "ir_sc"
+   },
+   "hi": {
+    "present": [
+     "d[ue]rmo",
+     "d[ue]rmes",
+     "d[ue]rme",
+     "dormimos",
+     "dormís",
+     "d[ue]rmen"
+    ],
+    "preterite": [
+     "dormí",
+     "dormiste",
+     "d[u]rmió",
+     "dormimos",
+     "dormisteis",
+     "d[u]rmieron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/dormir-present-0.mp3",
+     "formas/m01/dormir-present-1.mp3",
+     "formas/m01/dormir-present-2.mp3",
+     "formas/m01/dormir-present-3.mp3",
+     "formas/m01/dormir-present-4.mp3",
+     "formas/m01/dormir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/dormir-preterite-0.mp3",
+     "formas/m01/dormir-preterite-1.mp3",
+     "formas/m01/dormir-preterite-2.mp3",
+     "formas/m01/dormir-preterite-3.mp3",
+     "formas/m01/dormir-preterite-4.mp3",
+     "formas/m01/dormir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "preferir",
+   "gloss": "to prefer",
+   "tag": "preterite stem change in él and ellos; stem-changing e→ie",
+   "forms": {
+    "present": [
+     "prefiero",
+     "prefieres",
+     "prefiere",
+     "preferimos",
+     "preferís",
+     "prefieren"
+    ],
+    "preterite": [
+     "preferí",
+     "preferiste",
+     "prefirió",
+     "preferimos",
+     "preferisteis",
+     "prefirieron"
+    ]
+   },
+   "pat": {
+    "present": "e_ie",
+    "preterite": "ir_sc"
+   },
+   "hi": {
+    "present": [
+     "pref[i]ero",
+     "pref[i]eres",
+     "pref[i]ere",
+     "preferimos",
+     "preferís",
+     "pref[i]eren"
+    ],
+    "preterite": [
+     "preferí",
+     "preferiste",
+     "pref[i]rió",
+     "preferimos",
+     "preferisteis",
+     "pref[i]rieron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/preferir-present-0.mp3",
+     "formas/m01/preferir-present-1.mp3",
+     "formas/m01/preferir-present-2.mp3",
+     "formas/m01/preferir-present-3.mp3",
+     "formas/m01/preferir-present-4.mp3",
+     "formas/m01/preferir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/preferir-preterite-0.mp3",
+     "formas/m01/preferir-preterite-1.mp3",
+     "formas/m01/preferir-preterite-2.mp3",
+     "formas/m01/preferir-preterite-3.mp3",
+     "formas/m01/preferir-preterite-4.mp3",
+     "formas/m01/preferir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "recordar",
+   "gloss": "to remember",
+   "tag": "stem-changing o→ue",
+   "forms": {
+    "present": [
+     "recuerdo",
+     "recuerdas",
+     "recuerda",
+     "recordamos",
+     "recordáis",
+     "recuerdan"
+    ],
+    "preterite": [
+     "recordé",
+     "recordaste",
+     "recordó",
+     "recordamos",
+     "recordasteis",
+     "recordaron"
+    ]
+   },
+   "pat": {
+    "present": "o_ue",
+    "preterite": "reg"
+   },
+   "hi": {
+    "present": [
+     "rec[ue]rdo",
+     "rec[ue]rdas",
+     "rec[ue]rda",
+     "recordamos",
+     "recordáis",
+     "rec[ue]rdan"
+    ],
+    "preterite": [
+     "recordé",
+     "recordaste",
+     "recordó",
+     "recordamos",
+     "recordasteis",
+     "recordaron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/recordar-present-0.mp3",
+     "formas/m01/recordar-present-1.mp3",
+     "formas/m01/recordar-present-2.mp3",
+     "formas/m01/recordar-present-3.mp3",
+     "formas/m01/recordar-present-4.mp3",
+     "formas/m01/recordar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/recordar-preterite-0.mp3",
+     "formas/m01/recordar-preterite-1.mp3",
+     "formas/m01/recordar-preterite-2.mp3",
+     "formas/m01/recordar-preterite-3.mp3",
+     "formas/m01/recordar-preterite-4.mp3",
+     "formas/m01/recordar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "encontrar",
+   "gloss": "to find",
+   "tag": "stem-changing o→ue",
+   "forms": {
+    "present": [
+     "encuentro",
+     "encuentras",
+     "encuentra",
+     "encontramos",
+     "encontráis",
+     "encuentran"
+    ],
+    "preterite": [
+     "encontré",
+     "encontraste",
+     "encontró",
+     "encontramos",
+     "encontrasteis",
+     "encontraron"
+    ]
+   },
+   "pat": {
+    "present": "o_ue",
+    "preterite": "reg"
+   },
+   "hi": {
+    "present": [
+     "enc[ue]ntro",
+     "enc[ue]ntras",
+     "enc[ue]ntra",
+     "encontramos",
+     "encontráis",
+     "enc[ue]ntran"
+    ],
+    "preterite": [
+     "encontré",
+     "encontraste",
+     "encontró",
+     "encontramos",
+     "encontrasteis",
+     "encontraron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/encontrar-present-0.mp3",
+     "formas/m01/encontrar-present-1.mp3",
+     "formas/m01/encontrar-present-2.mp3",
+     "formas/m01/encontrar-present-3.mp3",
+     "formas/m01/encontrar-present-4.mp3",
+     "formas/m01/encontrar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/encontrar-preterite-0.mp3",
+     "formas/m01/encontrar-preterite-1.mp3",
+     "formas/m01/encontrar-preterite-2.mp3",
+     "formas/m01/encontrar-preterite-3.mp3",
+     "formas/m01/encontrar-preterite-4.mp3",
+     "formas/m01/encontrar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "nacer",
+   "gloss": "to be born",
+   "tag": "irregular yo: nazco",
+   "forms": {
+    "present": [
+     "nazco",
+     "naces",
+     "nace",
+     "nacemos",
+     "nacéis",
+     "nacen"
+    ],
+    "preterite": [
+     "nací",
+     "naciste",
+     "nació",
+     "nacimos",
+     "nacisteis",
+     "nacieron"
+    ]
+   },
+   "pat": {
+    "present": "yo_zco",
+    "preterite": "reg"
+   },
+   "hi": {
+    "present": [
+     "na[z]co",
+     "naces",
+     "nace",
+     "nacemos",
+     "nacéis",
+     "nacen"
+    ],
+    "preterite": [
+     "nací",
+     "naciste",
+     "nació",
+     "nacimos",
+     "nacisteis",
+     "nacieron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/nacer-present-0.mp3",
+     "formas/m01/nacer-present-1.mp3",
+     "formas/m01/nacer-present-2.mp3",
+     "formas/m01/nacer-present-3.mp3",
+     "formas/m01/nacer-present-4.mp3",
+     "formas/m01/nacer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/nacer-preterite-0.mp3",
+     "formas/m01/nacer-preterite-1.mp3",
+     "formas/m01/nacer-preterite-2.mp3",
+     "formas/m01/nacer-preterite-3.mp3",
+     "formas/m01/nacer-preterite-4.mp3",
+     "formas/m01/nacer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "mudarse",
+   "gloss": "to move (house)",
+   "tag": "reflexive; regular -ar verb",
+   "forms": {
+    "present": [
+     "me mudo",
+     "te mudas",
+     "se muda",
+     "nos mudamos",
+     "os mudáis",
+     "se mudan"
+    ],
+    "preterite": [
+     "me mudé",
+     "te mudaste",
+     "se mudó",
+     "nos mudamos",
+     "os mudasteis",
+     "se mudaron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "reg"
+   },
+   "hi": {
+    "present": [
+     "me mudo",
+     "te mudas",
+     "se muda",
+     "nos mudamos",
+     "os mudáis",
+     "se mudan"
+    ],
+    "preterite": [
+     "me mudé",
+     "te mudaste",
+     "se mudó",
+     "nos mudamos",
+     "os mudasteis",
+     "se mudaron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/mudarse-present-0.mp3",
+     "formas/m01/mudarse-present-1.mp3",
+     "formas/m01/mudarse-present-2.mp3",
+     "formas/m01/mudarse-present-3.mp3",
+     "formas/m01/mudarse-present-4.mp3",
+     "formas/m01/mudarse-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/mudarse-preterite-0.mp3",
+     "formas/m01/mudarse-preterite-1.mp3",
+     "formas/m01/mudarse-preterite-2.mp3",
+     "formas/m01/mudarse-preterite-3.mp3",
+     "formas/m01/mudarse-preterite-4.mp3",
+     "formas/m01/mudarse-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "pintar",
+   "gloss": "to paint",
+   "tag": "regular -ar verb",
+   "forms": {
+    "present": [
+     "pinto",
+     "pintas",
+     "pinta",
+     "pintamos",
+     "pintáis",
+     "pintan"
+    ],
+    "preterite": [
+     "pinté",
+     "pintaste",
+     "pintó",
+     "pintamos",
+     "pintasteis",
+     "pintaron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "reg"
+   },
+   "hi": {
+    "present": [
+     "pinto",
+     "pintas",
+     "pinta",
+     "pintamos",
+     "pintáis",
+     "pintan"
+    ],
+    "preterite": [
+     "pinté",
+     "pintaste",
+     "pintó",
+     "pintamos",
+     "pintasteis",
+     "pintaron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/pintar-present-0.mp3",
+     "formas/m01/pintar-present-1.mp3",
+     "formas/m01/pintar-present-2.mp3",
+     "formas/m01/pintar-present-3.mp3",
+     "formas/m01/pintar-present-4.mp3",
+     "formas/m01/pintar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/pintar-preterite-0.mp3",
+     "formas/m01/pintar-preterite-1.mp3",
+     "formas/m01/pintar-preterite-2.mp3",
+     "formas/m01/pintar-preterite-3.mp3",
+     "formas/m01/pintar-preterite-4.mp3",
+     "formas/m01/pintar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "llegar",
+   "gloss": "to arrive",
+   "tag": "preterite spelling change in yo",
+   "forms": {
+    "present": [
+     "llego",
+     "llegas",
+     "llega",
+     "llegamos",
+     "llegáis",
+     "llegan"
+    ],
+    "preterite": [
+     "llegué",
+     "llegaste",
+     "llegó",
+     "llegamos",
+     "llegasteis",
+     "llegaron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "spell"
+   },
+   "hi": {
+    "present": [
+     "llego",
+     "llegas",
+     "llega",
+     "llegamos",
+     "llegáis",
+     "llegan"
+    ],
+    "preterite": [
+     "lleg[u]é",
+     "llegaste",
+     "llegó",
+     "llegamos",
+     "llegasteis",
+     "llegaron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/llegar-present-0.mp3",
+     "formas/m01/llegar-present-1.mp3",
+     "formas/m01/llegar-present-2.mp3",
+     "formas/m01/llegar-present-3.mp3",
+     "formas/m01/llegar-present-4.mp3",
+     "formas/m01/llegar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/llegar-preterite-0.mp3",
+     "formas/m01/llegar-preterite-1.mp3",
+     "formas/m01/llegar-preterite-2.mp3",
+     "formas/m01/llegar-preterite-3.mp3",
+     "formas/m01/llegar-preterite-4.mp3",
+     "formas/m01/llegar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "buscar",
+   "gloss": "to look for",
+   "tag": "preterite spelling change in yo",
+   "forms": {
+    "present": [
+     "busco",
+     "buscas",
+     "busca",
+     "buscamos",
+     "buscáis",
+     "buscan"
+    ],
+    "preterite": [
+     "busqué",
+     "buscaste",
+     "buscó",
+     "buscamos",
+     "buscasteis",
+     "buscaron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "spell"
+   },
+   "hi": {
+    "present": [
+     "busco",
+     "buscas",
+     "busca",
+     "buscamos",
+     "buscáis",
+     "buscan"
+    ],
+    "preterite": [
+     "bus[qu]é",
+     "buscaste",
+     "buscó",
+     "buscamos",
+     "buscasteis",
+     "buscaron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/buscar-present-0.mp3",
+     "formas/m01/buscar-present-1.mp3",
+     "formas/m01/buscar-present-2.mp3",
+     "formas/m01/buscar-present-3.mp3",
+     "formas/m01/buscar-present-4.mp3",
+     "formas/m01/buscar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/buscar-preterite-0.mp3",
+     "formas/m01/buscar-preterite-1.mp3",
+     "formas/m01/buscar-preterite-2.mp3",
+     "formas/m01/buscar-preterite-3.mp3",
+     "formas/m01/buscar-preterite-4.mp3",
+     "formas/m01/buscar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "empezar",
+   "gloss": "to begin",
+   "tag": "preterite spelling change in yo; stem-changing e→ie",
+   "forms": {
+    "present": [
+     "empiezo",
+     "empiezas",
+     "empieza",
+     "empezamos",
+     "empezáis",
+     "empiezan"
+    ],
+    "preterite": [
+     "empecé",
+     "empezaste",
+     "empezó",
+     "empezamos",
+     "empezasteis",
+     "empezaron"
+    ]
+   },
+   "pat": {
+    "present": "e_ie",
+    "preterite": "spell"
+   },
+   "hi": {
+    "present": [
+     "emp[i]ezo",
+     "emp[i]ezas",
+     "emp[i]eza",
+     "empezamos",
+     "empezáis",
+     "emp[i]ezan"
+    ],
+    "preterite": [
+     "empe[c]é",
+     "empezaste",
+     "empezó",
+     "empezamos",
+     "empezasteis",
+     "empezaron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/empezar-present-0.mp3",
+     "formas/m01/empezar-present-1.mp3",
+     "formas/m01/empezar-present-2.mp3",
+     "formas/m01/empezar-present-3.mp3",
+     "formas/m01/empezar-present-4.mp3",
+     "formas/m01/empezar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/empezar-preterite-0.mp3",
+     "formas/m01/empezar-preterite-1.mp3",
+     "formas/m01/empezar-preterite-2.mp3",
+     "formas/m01/empezar-preterite-3.mp3",
+     "formas/m01/empezar-preterite-4.mp3",
+     "formas/m01/empezar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "cocinar",
+   "gloss": "to cook",
+   "tag": "regular -ar verb",
+   "forms": {
+    "present": [
+     "cocino",
+     "cocinas",
+     "cocina",
+     "cocinamos",
+     "cocináis",
+     "cocinan"
+    ],
+    "preterite": [
+     "cociné",
+     "cocinaste",
+     "cocinó",
+     "cocinamos",
+     "cocinasteis",
+     "cocinaron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "reg"
+   },
+   "hi": {
+    "present": [
+     "cocino",
+     "cocinas",
+     "cocina",
+     "cocinamos",
+     "cocináis",
+     "cocinan"
+    ],
+    "preterite": [
+     "cociné",
+     "cocinaste",
+     "cocinó",
+     "cocinamos",
+     "cocinasteis",
+     "cocinaron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/cocinar-present-0.mp3",
+     "formas/m01/cocinar-present-1.mp3",
+     "formas/m01/cocinar-present-2.mp3",
+     "formas/m01/cocinar-present-3.mp3",
+     "formas/m01/cocinar-present-4.mp3",
+     "formas/m01/cocinar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/cocinar-preterite-0.mp3",
+     "formas/m01/cocinar-preterite-1.mp3",
+     "formas/m01/cocinar-preterite-2.mp3",
+     "formas/m01/cocinar-preterite-3.mp3",
+     "formas/m01/cocinar-preterite-4.mp3",
+     "formas/m01/cocinar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "comer",
+   "gloss": "to eat",
+   "tag": "regular -er verb",
+   "forms": {
+    "present": [
+     "como",
+     "comes",
+     "come",
+     "comemos",
+     "coméis",
+     "comen"
+    ],
+    "preterite": [
+     "comí",
+     "comiste",
+     "comió",
+     "comimos",
+     "comisteis",
+     "comieron"
+    ]
+   },
+   "pat": {
+    "present": "reg",
+    "preterite": "reg"
+   },
+   "hi": {
+    "present": [
+     "como",
+     "comes",
+     "come",
+     "comemos",
+     "coméis",
+     "comen"
+    ],
+    "preterite": [
+     "comí",
+     "comiste",
+     "comió",
+     "comimos",
+     "comisteis",
+     "comieron"
+    ]
+   },
+   "audio": {
+    "present": [
+     "formas/m01/comer-present-0.mp3",
+     "formas/m01/comer-present-1.mp3",
+     "formas/m01/comer-present-2.mp3",
+     "formas/m01/comer-present-3.mp3",
+     "formas/m01/comer-present-4.mp3",
+     "formas/m01/comer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/comer-preterite-0.mp3",
+     "formas/m01/comer-preterite-1.mp3",
+     "formas/m01/comer-preterite-2.mp3",
+     "formas/m01/comer-preterite-3.mp3",
+     "formas/m01/comer-preterite-4.mp3",
+     "formas/m01/comer-preterite-5.mp3"
+    ]
+   }
+  }
+ ],
+ "mix": true,
+ "stars": true,
+ "banner": "https://optimaondemand.github.io/world-language-assets/media/spanish2/c1.jpg",
+ "bannerCredit": "José María Velasco, El valle de México desde el cerro de Santa Isabel, 1875",
+ "martina": {
+  "src": "../../martina.js",
+  "img": "../img/guides/",
+  "audio": "../audio/martina/"
+ },
+ "how": "Extra practice with <b>this module's own words and verbs</b>, nothing new. In the <b>Taller de verbos</b> (verb workshop), first choose <b>which verbs</b>: this module's, or the <b>verb library</b> (every verb from Spanish 1 on), always in the tenses you know. Then fill in whole <b>verb tables</b>, drill one <b>pattern</b> at a time (stem changers, new stems, the yo forms…), or take the <b>Mixed challenge</b>. Press <b>🔊</b> to hear any form. Earn a <b>★</b> for each table and pattern you get perfect. Nothing is graded or recorded.",
+ "patterns": [
+  {
+   "id": "present:reg",
+   "tense": "present",
+   "label": "Regular",
+   "rule": "Drop <b>-ar</b>, <b>-er</b> or <b>-ir</b> and add the endings. Nothing else changes.",
+   "verbs": [
+    "leer",
+    "creer",
+    "mudarse",
+    "pintar",
+    "llegar",
+    "buscar",
+    "cocinar",
+    "comer"
+   ]
+  },
+  {
+   "id": "present:e_ie",
+   "tense": "present",
+   "label": "Stem change e → ie",
+   "rule": "The <b>e</b> in the stem becomes <b>ie</b> in yo, tú, él and ellos: the four forms inside the <b>boot</b>. Nosotros keeps the <b>e</b>.",
+   "verbs": [
+    "preferir",
+    "empezar"
+   ]
+  },
+  {
+   "id": "present:o_ue",
+   "tense": "present",
+   "label": "Stem change o → ue",
+   "rule": "The <b>o</b> in the stem becomes <b>ue</b> inside the <b>boot</b> (yo, tú, él, ellos). Nosotros keeps the <b>o</b>.",
+   "verbs": [
+    "dormir",
+    "recordar",
+    "encontrar"
+   ]
+  },
+  {
+   "id": "present:e_i",
+   "tense": "present",
+   "label": "Stem change e → i",
+   "rule": "These <b>-ir</b> verbs change <b>e</b> to <b>i</b> inside the boot (pido, pides, pide, piden). Nosotros keeps the <b>e</b> (pedimos).",
+   "verbs": [
+    "pedir"
+   ]
+  },
+  {
+   "id": "present:uy",
+   "tense": "present",
+   "label": "i → y (-uir verbs)",
+   "rule": "Verbs in <b>-uir</b> add a <b>y</b> in the boot: construyo, construyes, construye, construyen. Nosotros: construimos.",
+   "verbs": [
+    "construir"
+   ]
+  },
+  {
+   "id": "present:yo_go",
+   "tense": "present",
+   "label": "Yo ends in -go",
+   "rule": "Only the <b>yo</b> form is special: it ends in <b>-go</b> (tengo, hago, digo). Some of these, like tener and venir, also change the stem in tú, él and ellos.",
+   "verbs": [
+    "hacer",
+    "oír",
+    "caerse"
+   ]
+  },
+  {
+   "id": "present:yo_zco",
+   "tense": "present",
+   "label": "Yo ends in -zco",
+   "rule": "Verbs ending in <b>-cer</b> or <b>-cir</b> after a vowel: only <b>yo</b> changes, to <b>-zco</b> (conozco, traduzco). The rest are regular.",
+   "verbs": [
+    "nacer"
+   ]
+  },
+  {
+   "id": "present:yo_oy",
+   "tense": "present",
+   "label": "Yo ends in -oy",
+   "rule": "Only the <b>yo</b> form is special: <b>-oy</b> (doy, estoy).",
+   "verbs": [
+    "dar"
+   ]
+  },
+  {
+   "id": "present:unique",
+   "tense": "present",
+   "label": "One of a kind",
+   "rule": "These verbs follow no pattern: learn all five forms as words (soy, eres, es…).",
+   "verbs": [
+    "ser",
+    "ir"
+   ]
+  },
+  {
+   "id": "preterite:reg",
+   "tense": "preterite",
+   "label": "Regular",
+   "rule": "<b>-ar</b>: é, aste, ó, amos, aron. <b>-er/-ir</b>: í, iste, ió, imos, ieron. Watch the accents on yo and él.",
+   "verbs": [
+    "recordar",
+    "encontrar",
+    "nacer",
+    "mudarse",
+    "pintar",
+    "cocinar",
+    "comer"
+   ]
+  },
+  {
+   "id": "preterite:spell",
+   "tense": "preterite",
+   "label": "Spelling change in yo",
+   "rule": "Only <b>yo</b> changes its spelling to keep the sound: <b>-car → -qué</b>, <b>-gar → -gué</b>, <b>-zar → -cé</b> (busqué, llegué, empecé).",
+   "verbs": [
+    "llegar",
+    "buscar",
+    "empezar"
+   ]
+  },
+  {
+   "id": "preterite:y",
+   "tense": "preterite",
+   "label": "i → y in él and ellos",
+   "rule": "When the stem ends in a vowel, the <b>i</b> becomes <b>y</b> in <b>él</b> and <b>ellos</b>: leyó, leyeron; oyó, oyeron.",
+   "verbs": [
+    "leer",
+    "oír",
+    "creer",
+    "caerse",
+    "construir"
+   ]
+  },
+  {
+   "id": "preterite:ir_sc",
+   "tense": "preterite",
+   "label": "-ir stem change in él and ellos",
+   "rule": "Stem-changing <b>-ir</b> verbs change again in the past, but only in <b>él</b> and <b>ellos</b>: e → i (pidió, pidieron), o → u (durmió, durmieron).",
+   "verbs": [
+    "pedir",
+    "dormir",
+    "preferir"
+   ]
+  },
+  {
+   "id": "preterite:i",
+   "tense": "preterite",
+   "label": "New stem with i",
+   "rule": "A new stem with <b>i</b> (quis-, vin-, hic-). No accents. Watch <b>hizo</b>: c becomes z.",
+   "verbs": [
+    "hacer"
+   ]
+  },
+  {
+   "id": "preterite:unique",
+   "tense": "preterite",
+   "label": "One of a kind",
+   "rule": "<b>Ser</b> and <b>ir</b> share the same forms (fui, fuiste, fue, fuimos, fueron). <b>Dar</b> and <b>ver</b> use the -er endings without accents (di, vi).",
+   "verbs": [
+    "ser",
+    "ir",
+    "dar"
+   ]
+  }
+ ],
+ "studio": true,
+ "semester": [
+  {
+   "inf": "ser",
+   "audio": {
+    "present": [
+     "formas/m01/ser-present-0.mp3",
+     "formas/m01/ser-present-1.mp3",
+     "formas/m01/ser-present-2.mp3",
+     "formas/m01/ser-present-3.mp3",
+     "formas/m01/ser-present-4.mp3",
+     "formas/m01/ser-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/ser-preterite-0.mp3",
+     "formas/m01/ser-preterite-1.mp3",
+     "formas/m01/ser-preterite-2.mp3",
+     "formas/m01/ser-preterite-3.mp3",
+     "formas/m01/ser-preterite-4.mp3",
+     "formas/m01/ser-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "ir",
+   "audio": {
+    "present": [
+     "formas/m01/ir-present-0.mp3",
+     "formas/m01/ir-present-1.mp3",
+     "formas/m01/ir-present-2.mp3",
+     "formas/m01/ir-present-3.mp3",
+     "formas/m01/ir-present-4.mp3",
+     "formas/m01/ir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/ir-preterite-0.mp3",
+     "formas/m01/ir-preterite-1.mp3",
+     "formas/m01/ir-preterite-2.mp3",
+     "formas/m01/ir-preterite-3.mp3",
+     "formas/m01/ir-preterite-4.mp3",
+     "formas/m01/ir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "hacer",
+   "audio": {
+    "present": [
+     "formas/m01/hacer-present-0.mp3",
+     "formas/m01/hacer-present-1.mp3",
+     "formas/m01/hacer-present-2.mp3",
+     "formas/m01/hacer-present-3.mp3",
+     "formas/m01/hacer-present-4.mp3",
+     "formas/m01/hacer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/hacer-preterite-0.mp3",
+     "formas/m01/hacer-preterite-1.mp3",
+     "formas/m01/hacer-preterite-2.mp3",
+     "formas/m01/hacer-preterite-3.mp3",
+     "formas/m01/hacer-preterite-4.mp3",
+     "formas/m01/hacer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "dar",
+   "audio": {
+    "present": [
+     "formas/m01/dar-present-0.mp3",
+     "formas/m01/dar-present-1.mp3",
+     "formas/m01/dar-present-2.mp3",
+     "formas/m01/dar-present-3.mp3",
+     "formas/m01/dar-present-4.mp3",
+     "formas/m01/dar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/dar-preterite-0.mp3",
+     "formas/m01/dar-preterite-1.mp3",
+     "formas/m01/dar-preterite-2.mp3",
+     "formas/m01/dar-preterite-3.mp3",
+     "formas/m01/dar-preterite-4.mp3",
+     "formas/m01/dar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "leer",
+   "audio": {
+    "present": [
+     "formas/m01/leer-present-0.mp3",
+     "formas/m01/leer-present-1.mp3",
+     "formas/m01/leer-present-2.mp3",
+     "formas/m01/leer-present-3.mp3",
+     "formas/m01/leer-present-4.mp3",
+     "formas/m01/leer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/leer-preterite-0.mp3",
+     "formas/m01/leer-preterite-1.mp3",
+     "formas/m01/leer-preterite-2.mp3",
+     "formas/m01/leer-preterite-3.mp3",
+     "formas/m01/leer-preterite-4.mp3",
+     "formas/m01/leer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "oír",
+   "audio": {
+    "present": [
+     "formas/m01/oir-present-0.mp3",
+     "formas/m01/oir-present-1.mp3",
+     "formas/m01/oir-present-2.mp3",
+     "formas/m01/oir-present-3.mp3",
+     "formas/m01/oir-present-4.mp3",
+     "formas/m01/oir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/oir-preterite-0.mp3",
+     "formas/m01/oir-preterite-1.mp3",
+     "formas/m01/oir-preterite-2.mp3",
+     "formas/m01/oir-preterite-3.mp3",
+     "formas/m01/oir-preterite-4.mp3",
+     "formas/m01/oir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "creer",
+   "audio": {
+    "present": [
+     "formas/m01/creer-present-0.mp3",
+     "formas/m01/creer-present-1.mp3",
+     "formas/m01/creer-present-2.mp3",
+     "formas/m01/creer-present-3.mp3",
+     "formas/m01/creer-present-4.mp3",
+     "formas/m01/creer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/creer-preterite-0.mp3",
+     "formas/m01/creer-preterite-1.mp3",
+     "formas/m01/creer-preterite-2.mp3",
+     "formas/m01/creer-preterite-3.mp3",
+     "formas/m01/creer-preterite-4.mp3",
+     "formas/m01/creer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "caerse",
+   "audio": {
+    "present": [
+     "formas/m01/caerse-present-0.mp3",
+     "formas/m01/caerse-present-1.mp3",
+     "formas/m01/caerse-present-2.mp3",
+     "formas/m01/caerse-present-3.mp3",
+     "formas/m01/caerse-present-4.mp3",
+     "formas/m01/caerse-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/caerse-preterite-0.mp3",
+     "formas/m01/caerse-preterite-1.mp3",
+     "formas/m01/caerse-preterite-2.mp3",
+     "formas/m01/caerse-preterite-3.mp3",
+     "formas/m01/caerse-preterite-4.mp3",
+     "formas/m01/caerse-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "construir",
+   "audio": {
+    "present": [
+     "formas/m01/construir-present-0.mp3",
+     "formas/m01/construir-present-1.mp3",
+     "formas/m01/construir-present-2.mp3",
+     "formas/m01/construir-present-3.mp3",
+     "formas/m01/construir-present-4.mp3",
+     "formas/m01/construir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/construir-preterite-0.mp3",
+     "formas/m01/construir-preterite-1.mp3",
+     "formas/m01/construir-preterite-2.mp3",
+     "formas/m01/construir-preterite-3.mp3",
+     "formas/m01/construir-preterite-4.mp3",
+     "formas/m01/construir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "pedir",
+   "audio": {
+    "present": [
+     "formas/m01/pedir-present-0.mp3",
+     "formas/m01/pedir-present-1.mp3",
+     "formas/m01/pedir-present-2.mp3",
+     "formas/m01/pedir-present-3.mp3",
+     "formas/m01/pedir-present-4.mp3",
+     "formas/m01/pedir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/pedir-preterite-0.mp3",
+     "formas/m01/pedir-preterite-1.mp3",
+     "formas/m01/pedir-preterite-2.mp3",
+     "formas/m01/pedir-preterite-3.mp3",
+     "formas/m01/pedir-preterite-4.mp3",
+     "formas/m01/pedir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "dormir",
+   "audio": {
+    "present": [
+     "formas/m01/dormir-present-0.mp3",
+     "formas/m01/dormir-present-1.mp3",
+     "formas/m01/dormir-present-2.mp3",
+     "formas/m01/dormir-present-3.mp3",
+     "formas/m01/dormir-present-4.mp3",
+     "formas/m01/dormir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/dormir-preterite-0.mp3",
+     "formas/m01/dormir-preterite-1.mp3",
+     "formas/m01/dormir-preterite-2.mp3",
+     "formas/m01/dormir-preterite-3.mp3",
+     "formas/m01/dormir-preterite-4.mp3",
+     "formas/m01/dormir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "preferir",
+   "audio": {
+    "present": [
+     "formas/m01/preferir-present-0.mp3",
+     "formas/m01/preferir-present-1.mp3",
+     "formas/m01/preferir-present-2.mp3",
+     "formas/m01/preferir-present-3.mp3",
+     "formas/m01/preferir-present-4.mp3",
+     "formas/m01/preferir-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/preferir-preterite-0.mp3",
+     "formas/m01/preferir-preterite-1.mp3",
+     "formas/m01/preferir-preterite-2.mp3",
+     "formas/m01/preferir-preterite-3.mp3",
+     "formas/m01/preferir-preterite-4.mp3",
+     "formas/m01/preferir-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "recordar",
+   "audio": {
+    "present": [
+     "formas/m01/recordar-present-0.mp3",
+     "formas/m01/recordar-present-1.mp3",
+     "formas/m01/recordar-present-2.mp3",
+     "formas/m01/recordar-present-3.mp3",
+     "formas/m01/recordar-present-4.mp3",
+     "formas/m01/recordar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/recordar-preterite-0.mp3",
+     "formas/m01/recordar-preterite-1.mp3",
+     "formas/m01/recordar-preterite-2.mp3",
+     "formas/m01/recordar-preterite-3.mp3",
+     "formas/m01/recordar-preterite-4.mp3",
+     "formas/m01/recordar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "encontrar",
+   "audio": {
+    "present": [
+     "formas/m01/encontrar-present-0.mp3",
+     "formas/m01/encontrar-present-1.mp3",
+     "formas/m01/encontrar-present-2.mp3",
+     "formas/m01/encontrar-present-3.mp3",
+     "formas/m01/encontrar-present-4.mp3",
+     "formas/m01/encontrar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/encontrar-preterite-0.mp3",
+     "formas/m01/encontrar-preterite-1.mp3",
+     "formas/m01/encontrar-preterite-2.mp3",
+     "formas/m01/encontrar-preterite-3.mp3",
+     "formas/m01/encontrar-preterite-4.mp3",
+     "formas/m01/encontrar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "nacer",
+   "audio": {
+    "present": [
+     "formas/m01/nacer-present-0.mp3",
+     "formas/m01/nacer-present-1.mp3",
+     "formas/m01/nacer-present-2.mp3",
+     "formas/m01/nacer-present-3.mp3",
+     "formas/m01/nacer-present-4.mp3",
+     "formas/m01/nacer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/nacer-preterite-0.mp3",
+     "formas/m01/nacer-preterite-1.mp3",
+     "formas/m01/nacer-preterite-2.mp3",
+     "formas/m01/nacer-preterite-3.mp3",
+     "formas/m01/nacer-preterite-4.mp3",
+     "formas/m01/nacer-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "mudarse",
+   "audio": {
+    "present": [
+     "formas/m01/mudarse-present-0.mp3",
+     "formas/m01/mudarse-present-1.mp3",
+     "formas/m01/mudarse-present-2.mp3",
+     "formas/m01/mudarse-present-3.mp3",
+     "formas/m01/mudarse-present-4.mp3",
+     "formas/m01/mudarse-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/mudarse-preterite-0.mp3",
+     "formas/m01/mudarse-preterite-1.mp3",
+     "formas/m01/mudarse-preterite-2.mp3",
+     "formas/m01/mudarse-preterite-3.mp3",
+     "formas/m01/mudarse-preterite-4.mp3",
+     "formas/m01/mudarse-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "pintar",
+   "audio": {
+    "present": [
+     "formas/m01/pintar-present-0.mp3",
+     "formas/m01/pintar-present-1.mp3",
+     "formas/m01/pintar-present-2.mp3",
+     "formas/m01/pintar-present-3.mp3",
+     "formas/m01/pintar-present-4.mp3",
+     "formas/m01/pintar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/pintar-preterite-0.mp3",
+     "formas/m01/pintar-preterite-1.mp3",
+     "formas/m01/pintar-preterite-2.mp3",
+     "formas/m01/pintar-preterite-3.mp3",
+     "formas/m01/pintar-preterite-4.mp3",
+     "formas/m01/pintar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "llegar",
+   "audio": {
+    "present": [
+     "formas/m01/llegar-present-0.mp3",
+     "formas/m01/llegar-present-1.mp3",
+     "formas/m01/llegar-present-2.mp3",
+     "formas/m01/llegar-present-3.mp3",
+     "formas/m01/llegar-present-4.mp3",
+     "formas/m01/llegar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/llegar-preterite-0.mp3",
+     "formas/m01/llegar-preterite-1.mp3",
+     "formas/m01/llegar-preterite-2.mp3",
+     "formas/m01/llegar-preterite-3.mp3",
+     "formas/m01/llegar-preterite-4.mp3",
+     "formas/m01/llegar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "buscar",
+   "audio": {
+    "present": [
+     "formas/m01/buscar-present-0.mp3",
+     "formas/m01/buscar-present-1.mp3",
+     "formas/m01/buscar-present-2.mp3",
+     "formas/m01/buscar-present-3.mp3",
+     "formas/m01/buscar-present-4.mp3",
+     "formas/m01/buscar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/buscar-preterite-0.mp3",
+     "formas/m01/buscar-preterite-1.mp3",
+     "formas/m01/buscar-preterite-2.mp3",
+     "formas/m01/buscar-preterite-3.mp3",
+     "formas/m01/buscar-preterite-4.mp3",
+     "formas/m01/buscar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "empezar",
+   "audio": {
+    "present": [
+     "formas/m01/empezar-present-0.mp3",
+     "formas/m01/empezar-present-1.mp3",
+     "formas/m01/empezar-present-2.mp3",
+     "formas/m01/empezar-present-3.mp3",
+     "formas/m01/empezar-present-4.mp3",
+     "formas/m01/empezar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/empezar-preterite-0.mp3",
+     "formas/m01/empezar-preterite-1.mp3",
+     "formas/m01/empezar-preterite-2.mp3",
+     "formas/m01/empezar-preterite-3.mp3",
+     "formas/m01/empezar-preterite-4.mp3",
+     "formas/m01/empezar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "cocinar",
+   "audio": {
+    "present": [
+     "formas/m01/cocinar-present-0.mp3",
+     "formas/m01/cocinar-present-1.mp3",
+     "formas/m01/cocinar-present-2.mp3",
+     "formas/m01/cocinar-present-3.mp3",
+     "formas/m01/cocinar-present-4.mp3",
+     "formas/m01/cocinar-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/cocinar-preterite-0.mp3",
+     "formas/m01/cocinar-preterite-1.mp3",
+     "formas/m01/cocinar-preterite-2.mp3",
+     "formas/m01/cocinar-preterite-3.mp3",
+     "formas/m01/cocinar-preterite-4.mp3",
+     "formas/m01/cocinar-preterite-5.mp3"
+    ]
+   }
+  },
+  {
+   "inf": "comer",
+   "audio": {
+    "present": [
+     "formas/m01/comer-present-0.mp3",
+     "formas/m01/comer-present-1.mp3",
+     "formas/m01/comer-present-2.mp3",
+     "formas/m01/comer-present-3.mp3",
+     "formas/m01/comer-present-4.mp3",
+     "formas/m01/comer-present-5.mp3"
+    ],
+    "preterite": [
+     "formas/m01/comer-preterite-0.mp3",
+     "formas/m01/comer-preterite-1.mp3",
+     "formas/m01/comer-preterite-2.mp3",
+     "formas/m01/comer-preterite-3.mp3",
+     "formas/m01/comer-preterite-4.mp3",
+     "formas/m01/comer-preterite-5.mp3"
+    ]
+   }
+  }
+ ]
+}
