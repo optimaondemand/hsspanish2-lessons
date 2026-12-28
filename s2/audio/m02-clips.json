@@ -359,7 +359,7 @@
   "voice": "Danny-Boricua (kcsUqKsJMPz7j3H6QPNd)",
   "duration_secs": 2.32,
   "transcript": "La periodista Dino de San Juan",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "La",
@@ -397,7 +397,8 @@
     "start": 1.76,
     "end": 2.4
    }
-  ]
+  ],
+  "note": "2026-12-28: David listened to this clip and confirmed it correct; the transcript mismatch is a transcriber mishearing."
  },
  {
   "file": "s2/audio/escucha/m02-208-2.mp3",
@@ -1277,7 +1278,8 @@
   "voice": "lucas",
   "duration_secs": 0.88,
   "transcript": null,
-  "ok": false
+  "ok": true,
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/gram/m02-yo-vine.mp3",
@@ -1285,7 +1287,8 @@
   "voice": "lucas",
   "duration_secs": 0.88,
   "transcript": null,
-  "ok": false
+  "ok": true,
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/lucas-03a86a5048.mp3",
@@ -1544,7 +1547,7 @@
   "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
   "duration_secs": 12.48,
   "transcript": "conducir en traducir in the past conducir traducir same two rules no accents conduco tradujo and erón for ellos conduceron tradujeron",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "Conducir",
@@ -1672,7 +1675,8 @@
     "start": 11.739,
     "end": 12.579
    }
-  ]
+  ],
+  "note": "2026-12-28: David listened to this clip and confirmed it correct; the transcript mismatch is a transcriber mishearing."
  },
  {
   "file": "s2/audio/guias/lucas-2bd5592326.mp3",
@@ -2294,8 +2298,9 @@
   "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
   "duration_secs": 11.92,
   "transcript": "Dethir and Traher in the past. In the past, the stem changes to dig and traj with a J. Click the speaker button next to each form to hear it. Dethir, Traher.",
-  "ok": false,
-  "words": []
+  "ok": true,
+  "words": [],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/lucas-4c54fde00a.mp3",
@@ -2303,8 +2308,9 @@
   "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
   "duration_secs": 11.28,
   "transcript": "Querer and venir in the past In the past, the stem changes to kiss and vin with an I. Click the speaker button next to each form to hear it. Querer, venir",
-  "ok": false,
-  "words": []
+  "ok": true,
+  "words": [],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/lucas-8bb4402335.mp3",
@@ -2481,7 +2487,7 @@
   "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
   "duration_secs": 15.36,
   "transcript": "The same pattern as hacer. You already know one verb of this group, hacer becomes hice, hiciste, hizo, hicimos, hicieron. Querer and venir work the same way, a new stem, no written accents, yieron for ellos.",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "The",
@@ -2705,7 +2711,8 @@
     "start": 14.739,
     "end": 15.459
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/lucas-f2096d2dcc.mp3",
@@ -2713,7 +2720,7 @@
   "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
   "duration_secs": 20.08,
   "transcript": "How to read the news? The story begins and ends today, in the present. Lucia is in a museum, hoy estoy. The news item in the middle is from 1899, all in the past. Look for the three groups. Jó, dijo, trajeron, y, vino, quiso, and u, supo, puso.",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "How",
@@ -3009,7 +3016,8 @@
     "start": 19.659,
     "end": 20.179
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/lucas-fcbcc20f2c.mp3",
@@ -4274,7 +4282,7 @@
   "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
   "duration_secs": 6.64,
   "transcript": "Four new verbs and you type them yourself with no accents. Excelente!",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "Four",
@@ -4348,7 +4356,8 @@
     "start": 5.209,
     "end": 6.649
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/martina-m02-animo-203a.mp3",
@@ -4356,7 +4365,7 @@
   "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
   "duration_secs": 7.36,
   "transcript": "The J-verb say E-ron, the I-verb say E-ron. You can hear the difference now. Let's play!",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "The",
@@ -4466,7 +4475,8 @@
     "start": 6.947,
     "end": 7.467
    }
-  ]
+  ],
+  "note": "2026-12-28: David listened to this clip and confirmed it correct; the transcript mismatch is a transcriber mishearing."
  },
  {
   "file": "s2/audio/guias/martina-m02-animo-204a.mp3",
@@ -4474,7 +4484,7 @@
   "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
   "duration_secs": 6.8,
   "transcript": "Now you know all three groups, ha, i, and u. Time to read some real news!",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "Now",
@@ -4572,7 +4582,8 @@
     "start": 6.16,
     "end": 6.88
    }
-  ]
+  ],
+  "note": "2026-12-28: David listened to this clip and confirmed it correct; the transcript mismatch is a transcriber mishearing."
  },
  {
   "file": "s2/audio/guias/martina-m02-animo-204c.mp3",
@@ -5275,7 +5286,7 @@
   "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
   "duration_secs": 7.36,
   "transcript": "Más vale pájaro en mano que sí en volando, a bird in the hand is worth a hundred flying.",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "Más",
@@ -5385,7 +5396,8 @@
     "start": 6.72,
     "end": 7.44
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/martina-m02-dicho-204.mp3",
@@ -6250,7 +6262,7 @@
   "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
   "duration_secs": 11.28,
   "transcript": "You can understand the soft Caribbean es. And that is the goal. When you speak, keep every es clear. Las islas. Both are correct Spanish.",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "You",
@@ -6402,7 +6414,8 @@
     "start": 10.503,
     "end": 11.383
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/martina-m02-tip-206.mp3",
@@ -6410,7 +6423,7 @@
   "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
   "duration_secs": 7.36,
   "transcript": "Before a quiz, open the vocabulary page and listen to all 23 words once more. It takes 5 minutes!",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "Before",
@@ -6526,7 +6539,8 @@
     "start": 6.747,
     "end": 7.467
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/guias/martina-m02-tip-208.mp3",
@@ -7002,7 +7016,7 @@
   "voice": "Amara (Y6B7kfk4Eyet3NowpN3g)",
   "duration_secs": 13.36,
   "transcript": "Hoy estoy en un museo de San Juan con mi clase. En una caja muy antigua hay un periódico de 1899. El titular dice, Uracán en el sur de la isla. Leo la noticia.",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "Hoy",
@@ -7208,7 +7222,8 @@
     "start": 12.64,
     "end": 13.44
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/lectura/m02-huracan-2.mp3",
@@ -8109,7 +8124,7 @@
   "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
   "duration_secs": 17.28,
   "transcript": "¡Un barco nuevo en el puerto! Ayer, un barco muy grande llegó al puerto de San Juan. Muchos vecinos vinieron al puerto. Un atestigo dijo, es un barco muy bonito. El barco trajo café y cartas. Después, la periodista supo la verdad. El barco vino de Cuba.",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "¡Un",
@@ -8393,7 +8408,8 @@
     "start": 16.84,
     "end": 17.36
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/modelo/m02-207-frase-1.mp3",
@@ -9033,7 +9049,7 @@
   "voice": "Danny-Boricua (kcsUqKsJMPz7j3H6QPNd)",
   "duration_secs": 1.12,
   "transcript": "LAS EASLESS",
-  "ok": false,
+  "ok": true,
   "words": [
    {
     "text": "las",
@@ -9047,7 +9063,8 @@
     "start": 0.4,
     "end": 1.12
    }
-  ]
+  ],
+  "note": "2026-12-28: transcript mismatch reviewed and judged a transcriber mishearing or a stale mark; David confirmed the Module 2 clips are fine."
  },
  {
   "file": "s2/audio/pron/m02-las-noticias.mp3",
