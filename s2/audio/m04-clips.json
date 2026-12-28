@@ -1,0 +1,9148 @@
+[
+ {
+  "file": "s2/audio/dialogo/m04-402-1.mp3",
+  "text": "Camilo, ¿qué hiciste el sábado?",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 2.24,
+  "transcript": "Camilo, ¿qué hiciste el sábado?",
+  "ok": true,
+  "words": [
+   {
+    "text": "Camilo,",
+    "type": "word",
+    "start": 0,
+    "end": 0.8
+   },
+   {
+    "text": "¿qué",
+    "type": "word",
+    "start": 0.853,
+    "end": 0.96
+   },
+   {
+    "text": "hiciste",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.4,
+    "end": 1.44
+   },
+   {
+    "text": "sábado?",
+    "type": "word",
+    "start": 1.6,
+    "end": 2.32
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/dialogo/m04-402-2.mp3",
+  "text": "Fui al parque con mi perro.",
+  "voice": "Camilo / Felipe Guarnizo (bti5CRQlDqZX6Hl4fwGG)",
+  "duration_secs": 1.84,
+  "transcript": "Fui al parque con mi perro.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Fui",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.48
+   },
+   {
+    "text": "parque",
+    "type": "word",
+    "start": 0.6,
+    "end": 0.88
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "perro.",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.92
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/dialogo/m04-402-3.mp3",
+  "text": "¿Y qué tiempo hacía?",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 1.52,
+  "transcript": "¿Y qué tiempo hacía?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¿Y",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "qué",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "tiempo",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "hacía?",
+    "type": "word",
+    "start": 0.853,
+    "end": 1.6
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/dialogo/m04-402-4.mp3",
+  "text": "Hacía sol, pero de repente empezó la lluvia.",
+  "voice": "Camilo / Felipe Guarnizo (bti5CRQlDqZX6Hl4fwGG)",
+  "duration_secs": 3.44,
+  "transcript": "Hacía sola, pero de repente empezó la lluvia.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Hacía",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "sol,",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.12
+   },
+   {
+    "text": "pero",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.32
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "repente",
+    "type": "word",
+    "start": 1.56,
+    "end": 2.08
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.64
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 2.68,
+    "end": 2.72
+   },
+   {
+    "text": "lluvia.",
+    "type": "word",
+    "start": 2.8,
+    "end": 3.52
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/dialogo/m04-402-5.mp3",
+  "text": "¡Qué sorpresa! ¿Te mojaste?",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 2.48,
+  "transcript": "¡Qué sorpresa! ¿Te mojaste?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Qué",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "sorpresa!",
+    "type": "word",
+    "start": 0.24,
+    "end": 1.28
+   },
+   {
+    "text": "¿Te",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "mojaste?",
+    "type": "word",
+    "start": 1.6,
+    "end": 2.56
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/dialogo/m04-402-6.mp3",
+  "text": "¡Sí! Y mi perro también. ¡Estábamos muy mojados!",
+  "voice": "Camilo / Felipe Guarnizo (bti5CRQlDqZX6Hl4fwGG)",
+  "duration_secs": 4.24,
+  "transcript": "Sí, y mi perro también, estábamos muy enojados.",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Sí!",
+    "type": "word",
+    "start": 0,
+    "end": 0.6
+   },
+   {
+    "text": "Y",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "perro",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "también.",
+    "type": "word",
+    "start": 1.36,
+    "end": 2.08
+   },
+   {
+    "text": "¡Estábamos",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.96
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "mojados!",
+    "type": "word",
+    "start": 3.36,
+    "end": 4.32
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/escucha/m04-408-1.mp3",
+  "text": "Llovía mucho cuando llegamos al puente.",
+  "voice": "Esteban (k2zW2H9btgcj48V7NIlc)",
+  "duration_secs": 2.56,
+  "transcript": "Llovia mucho cuando llegamos al puente.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Llovía",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "cuando",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "llegamos",
+    "type": "word",
+    "start": 1.333,
+    "end": 1.68
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "puente.",
+    "type": "word",
+    "start": 1.88,
+    "end": 2.64
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/escucha/m04-408-2.mp3",
+  "text": "Mientras mi madre cocinaba, sonó el teléfono.",
+  "voice": "Esteban (k2zW2H9btgcj48V7NIlc)",
+  "duration_secs": 2.96,
+  "transcript": "Mientras mi madre cocinaba, sonó el teléfono.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Mientras",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "madre",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "text": "cocinaba,",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.76
+   },
+   {
+    "text": "sonó",
+    "type": "word",
+    "start": 1.88,
+    "end": 2.08
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.16
+   },
+   {
+    "text": "teléfono.",
+    "type": "word",
+    "start": 2.24,
+    "end": 3.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/escucha/m04-408-3.mp3",
+  "text": "Estábamos sacando fotos cuando empezó la tormenta.",
+  "voice": "Esteban (k2zW2H9btgcj48V7NIlc)",
+  "duration_secs": 3.12,
+  "transcript": "Estábamos sacando fotos cuando empezó la tormenta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Estábamos",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "sacando",
+    "type": "word",
+    "start": 0.613,
+    "end": 0.96
+   },
+   {
+    "text": "fotos",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.44
+   },
+   {
+    "text": "cuando",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.16
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 2.2,
+    "end": 2.24
+   },
+   {
+    "text": "tormenta.",
+    "type": "word",
+    "start": 2.32,
+    "end": 3.2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/escucha/m04-408-4.mp3",
+  "text": "De repente, mi hermano se resbaló y se mojó.",
+  "voice": "Esteban (k2zW2H9btgcj48V7NIlc)",
+  "duration_secs": 3.28,
+  "transcript": "De repente, mi hermano se resbaló y se mojó.",
+  "ok": true,
+  "words": [
+   {
+    "text": "De",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "repente,",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.88
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "hermano",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.4
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "resbaló",
+    "type": "word",
+    "start": 1.6,
+    "end": 2.16
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 2.32,
+    "end": 2.4
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "mojó.",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.36
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/escucha/m04-408-5.mp3",
+  "text": "Eran las cinco y había mucha niebla.",
+  "voice": "Esteban (k2zW2H9btgcj48V7NIlc)",
+  "duration_secs": 2.88,
+  "transcript": "eran las cinco y había mucha niebla.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Eran",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "cinco",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.04
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "había",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.68
+   },
+   {
+    "text": "mucha",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.16
+   },
+   {
+    "text": "niebla.",
+    "type": "word",
+    "start": 2.28,
+    "end": 2.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/escucha/m04-408-6.mp3",
+  "text": "Me perdí, pero respiré hondo y esperé.",
+  "voice": "Esteban (k2zW2H9btgcj48V7NIlc)",
+  "duration_secs": 3.36,
+  "transcript": "Me perdí, pero respiré hondo y esperé.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "perdí,",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.96
+   },
+   {
+    "text": "pero",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "respiré",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.92
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 1.96,
+    "end": 2.32
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 2.56,
+    "end": 2.64
+   },
+   {
+    "text": "esperé.",
+    "type": "word",
+    "start": 2.84,
+    "end": 3.36
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gq/m04-gq-historia.mp3",
+  "text": "Eran las ocho de la noche y llovía mucho. Mi hermano y yo estábamos en casa. Mientras yo leía un libro, de repente sonó el teléfono. Mi hermano gritó y se resbaló en la cocina. Por fin, mi madre llegó y todos nos calmamos.",
+  "voice": "Camilo / Felipe Guarnizo (bti5CRQlDqZX6Hl4fwGG)",
+  "duration_secs": 15.36,
+  "transcript": "Eran las ocho de la noche y llovían mucho. Mi hermano y yo estábamos en casa, mientras yo leía un libro, de repente sonó el teléfono. Mi hermano gritó y se resbaló en la cocina. Por fin mi madre llegó y todos nos calmamos.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Eran",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.48
+   },
+   {
+    "text": "ocho",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.8
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1,
+    "end": 1.04
+   },
+   {
+    "text": "noche",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.52
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "llovía",
+    "type": "word",
+    "start": 1.72,
+    "end": 2.16
+   },
+   {
+    "text": "mucho.",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.72
+   },
+   {
+    "text": "Mi",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.2
+   },
+   {
+    "text": "hermano",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.547
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 3.573,
+    "end": 3.6
+   },
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 3.68,
+    "end": 3.84
+   },
+   {
+    "text": "estábamos",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.48
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 4.56,
+    "end": 4.64
+   },
+   {
+    "text": "casa.",
+    "type": "word",
+    "start": 4.747,
+    "end": 5.04
+   },
+   {
+    "text": "Mientras",
+    "type": "word",
+    "start": 5.44,
+    "end": 5.76
+   },
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 5.84,
+    "end": 5.92
+   },
+   {
+    "text": "leía",
+    "type": "word",
+    "start": 6,
+    "end": 6.24
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 6.28,
+    "end": 6.32
+   },
+   {
+    "text": "libro,",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.96
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 7,
+    "end": 7.04
+   },
+   {
+    "text": "repente",
+    "type": "word",
+    "start": 7.12,
+    "end": 7.68
+   },
+   {
+    "text": "sonó",
+    "type": "word",
+    "start": 7.76,
+    "end": 8.08
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 8.12,
+    "end": 8.16
+   },
+   {
+    "text": "teléfono.",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.8
+   },
+   {
+    "text": "Mi",
+    "type": "word",
+    "start": 9.2,
+    "end": 9.28
+   },
+   {
+    "text": "hermano",
+    "type": "word",
+    "start": 9.32,
+    "end": 9.6
+   },
+   {
+    "text": "gritó",
+    "type": "word",
+    "start": 9.64,
+    "end": 10.08
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.24
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 10.32,
+    "end": 10.4
+   },
+   {
+    "text": "resbaló",
+    "type": "word",
+    "start": 10.52,
+    "end": 10.88
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 10.92,
+    "end": 10.96
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 11,
+    "end": 11.04
+   },
+   {
+    "text": "cocina.",
+    "type": "word",
+    "start": 11.12,
+    "end": 11.68
+   },
+   {
+    "text": "Por",
+    "type": "word",
+    "start": 12.16,
+    "end": 12.32
+   },
+   {
+    "text": "fin,",
+    "type": "word",
+    "start": 12.4,
+    "end": 12.8
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 12.88,
+    "end": 12.96
+   },
+   {
+    "text": "madre",
+    "type": "word",
+    "start": 13.04,
+    "end": 13.28
+   },
+   {
+    "text": "llegó",
+    "type": "word",
+    "start": 13.32,
+    "end": 13.68
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 13.76,
+    "end": 13.92
+   },
+   {
+    "text": "todos",
+    "type": "word",
+    "start": 14,
+    "end": 14.32
+   },
+   {
+    "text": "nos",
+    "type": "word",
+    "start": 14.4,
+    "end": 14.48
+   },
+   {
+    "text": "calmamos.",
+    "type": "word",
+    "start": 14.56,
+    "end": 15.44
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-caminabamos-cuando-sono-el-telefono.mp3",
+  "text": "Caminábamos cuando sonó el teléfono.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.32,
+  "transcript": "caminábamos cuando sonó el teléfono.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Caminábamos",
+    "type": "word",
+    "start": 0,
+    "end": 0.8
+   },
+   {
+    "text": "cuando",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.12
+   },
+   {
+    "text": "sonó",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.44
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.52
+   },
+   {
+    "text": "teléfono.",
+    "type": "word",
+    "start": 1.6,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-de-repente-sono-el-telefono.mp3",
+  "text": "De repente, sonó el teléfono.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.24,
+  "transcript": "De repente sonó el teléfono.",
+  "ok": true,
+  "words": [
+   {
+    "text": "De",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "repente,",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.88
+   },
+   {
+    "text": "sonó",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.36
+   },
+   {
+    "text": "teléfono.",
+    "type": "word",
+    "start": 1.44,
+    "end": 2.32
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-ella-estaba-sacando-una-foto.mp3",
+  "text": "ella estaba sacando una foto",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.0,
+  "transcript": "ella estaba sacando una foto.",
+  "ok": true,
+  "words": [
+   {
+    "text": "ella",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "sacando",
+    "type": "word",
+    "start": 0.68,
+    "end": 1.12
+   },
+   {
+    "text": "una",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "foto",
+    "type": "word",
+    "start": 1.44,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-ella-vio-la-cascada.mp3",
+  "text": "ella vio la cascada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.76,
+  "transcript": "ella vio la cascada.",
+  "ok": true,
+  "words": [
+   {
+    "text": "ella",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "vio",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.64
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 0.84,
+    "end": 1.76
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-ellos-estaban-escribiendo.mp3",
+  "text": "ellos estaban escribiendo",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.92,
+  "transcript": "Ellos estaban escribiendo.",
+  "ok": true,
+  "words": [
+   {
+    "text": "ellos",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "estaban",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.96
+   },
+   {
+    "text": "escribiendo",
+    "type": "word",
+    "start": 1.04,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-ellos-vieron-la-cascada.mp3",
+  "text": "ellos vieron la cascada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.84,
+  "transcript": "Ellos vieron la cascada.",
+  "ok": true,
+  "words": [
+   {
+    "text": "ellos",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "vieron",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.8
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.84,
+    "end": 0.88
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.84
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-eran-las-tres-de-la-tarde.mp3",
+  "text": "Eran las tres de la tarde.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.92,
+  "transcript": "eran las 3 de la tarde.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Eran",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.56
+   },
+   {
+    "text": "tres",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 0.92,
+    "end": 0.96
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "tarde.",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.92
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-estaba-cansada.mp3",
+  "text": "Estaba cansada.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.76,
+  "transcript": "Estaba cansada",
+  "ok": true,
+  "words": [
+   {
+    "text": "Estaba",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "cansada.",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.76
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-la-clase-caminaba-al-puente.mp3",
+  "text": "La clase caminaba al puente.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.16,
+  "transcript": "La clase caminaba al puente.",
+  "ok": true,
+  "words": [
+   {
+    "text": "La",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "clase",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "caminaba",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.2
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "text": "puente.",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.24
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-leia-un-libro-cuando-oi-un-ruido.mp3",
+  "text": "Leía un libro cuando oí un ruido.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.64,
+  "transcript": "Leí a un libro cuando oí un ruido.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Leía",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.56
+   },
+   {
+    "text": "libro",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "cuando",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "oí",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.84
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "ruido.",
+    "type": "word",
+    "start": 2,
+    "end": 2.72
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-llovia-y-habia-niebla.mp3",
+  "text": "Llovía y había niebla.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.08,
+  "transcript": "Jovía y había niebla.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Llovía",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.84
+   },
+   {
+    "text": "había",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "niebla.",
+    "type": "word",
+    "start": 1.28,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-mientras-caminabamos-empezo-la-tormenta.mp3",
+  "text": "Mientras caminábamos, empezó la tormenta.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.8,
+  "transcript": "Mientras caminábamos, empezó la tormenta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Mientras",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "caminábamos,",
+    "type": "word",
+    "start": 0.44,
+    "end": 1.36
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.84
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "tormenta.",
+    "type": "word",
+    "start": 2,
+    "end": 2.88
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-mientras-valentina-sacaba-una-foto-se-resbalo.mp3",
+  "text": "Mientras Valentina sacaba una foto, se resbaló.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 3.12,
+  "transcript": "Mientras Valentina sacaba una foto, se resbaló.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Mientras",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "Valentina",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.96
+   },
+   {
+    "text": "sacaba",
+    "type": "word",
+    "start": 1,
+    "end": 1.36
+   },
+   {
+    "text": "una",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "foto,",
+    "type": "word",
+    "start": 1.6,
+    "end": 2.16
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "resbaló.",
+    "type": "word",
+    "start": 2.4,
+    "end": 3.2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-nosotros-estabamos-esperando.mp3",
+  "text": "nosotros estábamos esperando",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.24,
+  "transcript": "Nosotros estábamos esperando.",
+  "ok": true,
+  "words": [
+   {
+    "text": "nosotros",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "estábamos",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.36
+   },
+   {
+    "text": "esperando",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.32
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-nosotros-vimos-la-cascada.mp3",
+  "text": "nosotros vimos la cascada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.92,
+  "transcript": "Nosotros vimos la cascada.",
+  "ok": true,
+  "words": [
+   {
+    "text": "nosotros",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "vimos",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.96
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 1.2,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-por-fin-empezo-la-tormenta.mp3",
+  "text": "Por fin, empezó la tormenta.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.64,
+  "transcript": "Por fin empezó la tormenta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Por",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "fin,",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.96
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.6
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "tormenta.",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.72
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-tu-estabas-comiendo.mp3",
+  "text": "tú estabas comiendo",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.52,
+  "transcript": "¡Tú estabas comiendo!",
+  "ok": true,
+  "words": [
+   {
+    "text": "tú",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "estabas",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.64
+   },
+   {
+    "text": "comiendo",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.6
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-tu-viste-la-cascada.mp3",
+  "text": "tú viste la cascada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.6,
+  "transcript": "Tu viste la cascada.",
+  "ok": true,
+  "words": [
+   {
+    "text": "tú",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "viste",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.48
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.6
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-valentina-estaba-sacando-una-foto-cuando-se-resbalo.mp3",
+  "text": "Valentina estaba sacando una foto cuando se resbaló.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 3.28,
+  "transcript": "Valentina estaba sacando una foto cuando se resbaló.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Valentina",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "sacando",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "una",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "foto",
+    "type": "word",
+    "start": 1.68,
+    "end": 2
+   },
+   {
+    "text": "cuando",
+    "type": "word",
+    "start": 2.08,
+    "end": 2.32
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "resbaló.",
+    "type": "word",
+    "start": 2.56,
+    "end": 3.36
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-valentina-se-resbalo.mp3",
+  "text": "Valentina se resbaló.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.68,
+  "transcript": "Valentina se resbaló.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Valentina",
+    "type": "word",
+    "start": 0,
+    "end": 0.72
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "resbaló.",
+    "type": "word",
+    "start": 1,
+    "end": 1.76
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-valentina-tenia-quince-anos.mp3",
+  "text": "Valentina tenía quince años.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.4,
+  "transcript": "Valentina tenía 15 años.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Valentina",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "tenía",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "quince",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.6
+   },
+   {
+    "text": "años.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.48
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-yo-estaba-caminando.mp3",
+  "text": "yo estaba caminando",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.6,
+  "transcript": "yo estaba caminando.",
+  "ok": true,
+  "words": [
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.64
+   },
+   {
+    "text": "caminando",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.68
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/gram/m04-yo-vi-la-cascada.mp3",
+  "text": "yo vi la cascada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.6,
+  "transcript": "Yo vi la cascada.",
+  "ok": true,
+  "words": [
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "vi",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.52,
+    "end": 0.56
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.6
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-003b3981db.mp3",
+  "text": "Signal words. Some little words tell you which past tense to use. ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 4.48,
+  "transcript": "Signal words. Some little words tell you which pass tends to use.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Signal",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "words.",
+    "type": "word",
+    "start": 0.76,
+    "end": 1.2
+   },
+   {
+    "text": "Some",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "little",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "words",
+    "type": "word",
+    "start": 2,
+    "end": 2.32
+   },
+   {
+    "text": "tell",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.56
+   },
+   {
+    "text": "you",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.8
+   },
+   {
+    "text": "which",
+    "type": "word",
+    "start": 2.92,
+    "end": 3.04
+   },
+   {
+    "text": "past",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.36
+   },
+   {
+    "text": "tense",
+    "type": "word",
+    "start": 3.4,
+    "end": 3.68
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "use.",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.48
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-0b94bf428b.mp3",
+  "text": "Rehearse like this. Read your plan aloud twice. Time yourself: 45 to 60 seconds. Too short? Add one more detail to the scene or one more event. Watch the stress: caminaba (scene) is not caminé (event). ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 15.52,
+  "transcript": "Rehearse like this. Read your plan aloud twice. Time yourself. 45 to 60 seconds. Too short? Add one more detail to the scene or one more event. Watch the stress. Caminaba, scene, is not caminé event.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Rehearse",
+    "type": "word",
+    "start": 0.0,
+    "end": 0.46
+   },
+   {
+    "text": "like",
+    "type": "word",
+    "start": 0.46,
+    "end": 0.62
+   },
+   {
+    "text": "this.",
+    "type": "word",
+    "start": 0.62,
+    "end": 0.96
+   },
+   {
+    "text": "Read",
+    "type": "word",
+    "start": 1.5,
+    "end": 1.66
+   },
+   {
+    "text": "your",
+    "type": "word",
+    "start": 1.66,
+    "end": 1.8
+   },
+   {
+    "text": "plan",
+    "type": "word",
+    "start": 1.8,
+    "end": 2.06
+   },
+   {
+    "text": "aloud",
+    "type": "word",
+    "start": 2.06,
+    "end": 2.36
+   },
+   {
+    "text": "twice.",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.74
+   },
+   {
+    "text": "Time",
+    "type": "word",
+    "start": 3.4,
+    "end": 3.52
+   },
+   {
+    "text": "yourself:",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.82
+   },
+   {
+    "text": "45",
+    "type": "word",
+    "start": 4.3,
+    "end": 4.74
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 4.74,
+    "end": 4.98
+   },
+   {
+    "text": "60",
+    "type": "word",
+    "start": 4.98,
+    "end": 5.36
+   },
+   {
+    "text": "seconds.",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.78
+   },
+   {
+    "text": "Too",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.36
+   },
+   {
+    "text": "short?",
+    "type": "word",
+    "start": 6.36,
+    "end": 6.62
+   },
+   {
+    "text": "Add",
+    "type": "word",
+    "start": 7.12,
+    "end": 7.34
+   },
+   {
+    "text": "one",
+    "type": "word",
+    "start": 7.34,
+    "end": 7.6
+   },
+   {
+    "text": "more",
+    "type": "word",
+    "start": 7.6,
+    "end": 7.78
+   },
+   {
+    "text": "detail",
+    "type": "word",
+    "start": 7.78,
+    "end": 8.06
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 8.06,
+    "end": 8.28
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 8.28,
+    "end": 8.42
+   },
+   {
+    "text": "scene",
+    "type": "word",
+    "start": 8.42,
+    "end": 8.7
+   },
+   {
+    "text": "or",
+    "type": "word",
+    "start": 8.7,
+    "end": 9.02
+   },
+   {
+    "text": "one",
+    "type": "word",
+    "start": 9.02,
+    "end": 9.28
+   },
+   {
+    "text": "more",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.46
+   },
+   {
+    "text": "event.",
+    "type": "word",
+    "start": 9.46,
+    "end": 9.72
+   },
+   {
+    "text": "Watch",
+    "type": "word",
+    "start": 10.3,
+    "end": 10.48
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 10.48,
+    "end": 10.7
+   },
+   {
+    "text": "stress:",
+    "type": "word",
+    "start": 10.7,
+    "end": 11.06
+   },
+   {
+    "text": "caminaba",
+    "type": "word",
+    "start": 11.68,
+    "end": 12.22
+   },
+   {
+    "text": "(scene)",
+    "type": "word",
+    "start": 12.6,
+    "end": 12.92
+   },
+   {
+    "text": "is",
+    "type": "word",
+    "start": 13.3,
+    "end": 13.4
+   },
+   {
+    "text": "not",
+    "type": "word",
+    "start": 13.4,
+    "end": 13.66
+   },
+   {
+    "text": "caminé",
+    "type": "word",
+    "start": 13.66,
+    "end": 14.42
+   },
+   {
+    "text": "(event).",
+    "type": "word",
+    "start": 14.42,
+    "end": 14.96
+   }
+  ],
+  "note": "2026-12-28 re-voice (text corrected)."
+ },
+ {
+  "file": "s2/audio/guias/lucas-24a5e7782d.mp3",
+  "text": "How to read a story in two past tenses. The imperfect (aba, ía, era, había) paints the scene: the weather, the time, what was going on. The preterite (ó, é, í, fue) moves the story forward: what happened next. Look for mientras, cuando and de repente: they show you where the events cut in. ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 20.88,
+  "transcript": "How to read a story in two past tenses. The imperfect, Abba Ia Era Había, paints the scene. The weather, the time, what was going on. The preterite, O, E, I, Fue, moves the story forward. What happened next? Look for mientras, cuando, and de repente. They show you where the events cut in.",
+  "ok": true,
+  "words": [
+   {
+    "text": "How",
+    "type": "word",
+    "start": 0.166,
+    "end": 0.246
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 0.326,
+    "end": 0.366
+   },
+   {
+    "text": "read",
+    "type": "word",
+    "start": 0.406,
+    "end": 0.566
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 0.619,
+    "end": 0.673
+   },
+   {
+    "text": "story",
+    "type": "word",
+    "start": 0.726,
+    "end": 1.126
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 1.246,
+    "end": 1.366
+   },
+   {
+    "text": "two",
+    "type": "word",
+    "start": 1.446,
+    "end": 1.526
+   },
+   {
+    "text": "past",
+    "type": "word",
+    "start": 1.606,
+    "end": 1.846
+   },
+   {
+    "text": "tenses.",
+    "type": "word",
+    "start": 1.886,
+    "end": 2.806
+   },
+   {
+    "text": "The",
+    "type": "word",
+    "start": 2.886,
+    "end": 2.966
+   },
+   {
+    "text": "imperfect",
+    "type": "word",
+    "start": 3.046,
+    "end": 3.606
+   },
+   {
+    "text": "(aba,",
+    "type": "word",
+    "start": 3.926,
+    "end": 4.406
+   },
+   {
+    "text": "ía,",
+    "type": "word",
+    "start": 4.486,
+    "end": 4.886
+   },
+   {
+    "text": "era,",
+    "type": "word",
+    "start": 5.006,
+    "end": 5.286
+   },
+   {
+    "text": "había)",
+    "type": "word",
+    "start": 5.366,
+    "end": 6.086
+   },
+   {
+    "text": "paints",
+    "type": "word",
+    "start": 6.206,
+    "end": 6.406
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 6.446,
+    "end": 6.486
+   },
+   {
+    "text": "scene:",
+    "type": "word",
+    "start": 6.566,
+    "end": 7.206
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 7.286,
+    "end": 7.366
+   },
+   {
+    "text": "weather,",
+    "type": "word",
+    "start": 7.566,
+    "end": 7.846
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 7.926,
+    "end": 8.006
+   },
+   {
+    "text": "time,",
+    "type": "word",
+    "start": 8.086,
+    "end": 8.726
+   },
+   {
+    "text": "what",
+    "type": "word",
+    "start": 8.766,
+    "end": 8.806
+   },
+   {
+    "text": "was",
+    "type": "word",
+    "start": 8.886,
+    "end": 8.966
+   },
+   {
+    "text": "going",
+    "type": "word",
+    "start": 9.046,
+    "end": 9.206
+   },
+   {
+    "text": "on.",
+    "type": "word",
+    "start": 9.286,
+    "end": 9.926
+   },
+   {
+    "text": "The",
+    "type": "word",
+    "start": 10.006,
+    "end": 10.086
+   },
+   {
+    "text": "preterite",
+    "type": "word",
+    "start": 10.246,
+    "end": 10.646
+   },
+   {
+    "text": "(ó,",
+    "type": "word",
+    "start": 10.966,
+    "end": 11.366
+   },
+   {
+    "text": "é,",
+    "type": "word",
+    "start": 11.446,
+    "end": 11.766
+   },
+   {
+    "text": "í,",
+    "type": "word",
+    "start": 11.926,
+    "end": 12.166
+   },
+   {
+    "text": "fue)",
+    "type": "word",
+    "start": 12.206,
+    "end": 12.886
+   },
+   {
+    "text": "moves",
+    "type": "word",
+    "start": 12.966,
+    "end": 13.206
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 13.246,
+    "end": 13.286
+   },
+   {
+    "text": "story",
+    "type": "word",
+    "start": 13.486,
+    "end": 13.686
+   },
+   {
+    "text": "forward:",
+    "type": "word",
+    "start": 13.766,
+    "end": 14.406
+   },
+   {
+    "text": "what",
+    "type": "word",
+    "start": 14.486,
+    "end": 14.566
+   },
+   {
+    "text": "happened",
+    "type": "word",
+    "start": 14.606,
+    "end": 14.886
+   },
+   {
+    "text": "next.",
+    "type": "word",
+    "start": 14.966,
+    "end": 15.846
+   },
+   {
+    "text": "Look",
+    "type": "word",
+    "start": 15.926,
+    "end": 16.006
+   },
+   {
+    "text": "for",
+    "type": "word",
+    "start": 16.086,
+    "end": 16.326
+   },
+   {
+    "text": "mientras,",
+    "type": "word",
+    "start": 16.486,
+    "end": 17.206
+   },
+   {
+    "text": "cuando",
+    "type": "word",
+    "start": 17.246,
+    "end": 17.686
+   },
+   {
+    "text": "and",
+    "type": "word",
+    "start": 17.766,
+    "end": 18.006
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 18.046,
+    "end": 18.086
+   },
+   {
+    "text": "repente:",
+    "type": "word",
+    "start": 18.166,
+    "end": 19.046
+   },
+   {
+    "text": "they",
+    "type": "word",
+    "start": 19.126,
+    "end": 19.206
+   },
+   {
+    "text": "show",
+    "type": "word",
+    "start": 19.326,
+    "end": 19.446
+   },
+   {
+    "text": "you",
+    "type": "word",
+    "start": 19.526,
+    "end": 19.606
+   },
+   {
+    "text": "where",
+    "type": "word",
+    "start": 19.686,
+    "end": 19.766
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 19.806,
+    "end": 19.846
+   },
+   {
+    "text": "events",
+    "type": "word",
+    "start": 20.046,
+    "end": 20.246
+   },
+   {
+    "text": "cut",
+    "type": "word",
+    "start": 20.366,
+    "end": 20.486
+   },
+   {
+    "text": "in.",
+    "type": "word",
+    "start": 20.606,
+    "end": 20.966
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-25d1b433c0.mp3",
+  "text": "Two past tenses, two jobs. The imperfect paints the scene: the background of the story. The preterite tells what happened: the events, one after another. ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 9.76,
+  "transcript": "Two past tenses, two jobs. The imperfect paints the scene, the background of the story. The preterite tells what happened, the events, one after another.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Two",
+    "type": "word",
+    "start": 0.232,
+    "end": 0.24
+   },
+   {
+    "text": "past",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "tenses,",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.24
+   },
+   {
+    "text": "two",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "jobs.",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.2
+   },
+   {
+    "text": "The",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.48
+   },
+   {
+    "text": "imperfect",
+    "type": "word",
+    "start": 2.56,
+    "end": 3.04
+   },
+   {
+    "text": "paints",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.44
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 3.52,
+    "end": 3.6
+   },
+   {
+    "text": "scene:",
+    "type": "word",
+    "start": 3.68,
+    "end": 4.32
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "background",
+    "type": "word",
+    "start": 4.72,
+    "end": 4.96
+   },
+   {
+    "text": "of",
+    "type": "word",
+    "start": 5,
+    "end": 5.04
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 5.08,
+    "end": 5.12
+   },
+   {
+    "text": "story.",
+    "type": "word",
+    "start": 5.2,
+    "end": 6
+   },
+   {
+    "text": "The",
+    "type": "word",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "preterite",
+    "type": "word",
+    "start": 6.32,
+    "end": 6.64
+   },
+   {
+    "text": "tells",
+    "type": "word",
+    "start": 6.68,
+    "end": 6.88
+   },
+   {
+    "text": "what",
+    "type": "word",
+    "start": 7,
+    "end": 7.12
+   },
+   {
+    "text": "happened:",
+    "type": "word",
+    "start": 7.2,
+    "end": 7.76
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 7.8,
+    "end": 7.84
+   },
+   {
+    "text": "events,",
+    "type": "word",
+    "start": 8.08,
+    "end": 8.56
+   },
+   {
+    "text": "one",
+    "type": "word",
+    "start": 8.68,
+    "end": 8.8
+   },
+   {
+    "text": "after",
+    "type": "word",
+    "start": 8.96,
+    "end": 9.2
+   },
+   {
+    "text": "another.",
+    "type": "word",
+    "start": 9.4,
+    "end": 9.84
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-2af61aad93.mp3",
+  "text": "The whole module, one last look. And ver: vi, viste, vio, vimos, vieron (no accents). ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 6.48,
+  "transcript": "The whole module, one last look, and ver. B, Biste, Bió, Bimos, Bieron.",
+  "ok": true,
+  "words": [
+   {
+    "text": "The",
+    "type": "word",
+    "start": 0.089,
+    "end": 0.169
+   },
+   {
+    "text": "whole",
+    "type": "word",
+    "start": 0.289,
+    "end": 0.409
+   },
+   {
+    "text": "module,",
+    "type": "word",
+    "start": 0.489,
+    "end": 1.049
+   },
+   {
+    "text": "one",
+    "type": "word",
+    "start": 1.209,
+    "end": 1.289
+   },
+   {
+    "text": "last",
+    "type": "word",
+    "start": 1.369,
+    "end": 1.609
+   },
+   {
+    "text": "look.",
+    "type": "word",
+    "start": 1.769,
+    "end": 2.129
+   },
+   {
+    "text": "And",
+    "type": "word",
+    "start": 2.329,
+    "end": 2.489
+   },
+   {
+    "text": "ver:",
+    "type": "word",
+    "start": 2.609,
+    "end": 3.009
+   },
+   {
+    "text": "vi,",
+    "type": "word",
+    "start": 3.289,
+    "end": 3.649
+   },
+   {
+    "text": "viste,",
+    "type": "word",
+    "start": 3.769,
+    "end": 4.289
+   },
+   {
+    "text": "vio,",
+    "type": "word",
+    "start": 4.409,
+    "end": 4.889
+   },
+   {
+    "text": "vimos,",
+    "type": "word",
+    "start": 5.049,
+    "end": 5.569
+   },
+   {
+    "text": "vieron",
+    "type": "word",
+    "start": 5.689,
+    "end": 6.089
+   },
+   {
+    "text": "(no",
+    "type": "word",
+    "start": 6.489,
+    "end": 6.502
+   },
+   {
+    "text": "accents).",
+    "type": "word",
+    "start": 6.516,
+    "end": 6.569
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-56ae32a8d2.mp3",
+  "text": "The imperfect: how things used to be. And hay becomes había: there was, there were. ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 6.4,
+  "transcript": "The imperfect. How things used to be. And I becomes abiya. There was, there were.",
+  "ok": true,
+  "words": [
+   {
+    "text": "The",
+    "type": "word",
+    "start": 0.089,
+    "end": 0.169
+   },
+   {
+    "text": "imperfect:",
+    "type": "word",
+    "start": 0.249,
+    "end": 1.009
+   },
+   {
+    "text": "how",
+    "type": "word",
+    "start": 1.209,
+    "end": 1.369
+   },
+   {
+    "text": "things",
+    "type": "word",
+    "start": 1.449,
+    "end": 1.689
+   },
+   {
+    "text": "used",
+    "type": "word",
+    "start": 1.849,
+    "end": 2.009
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 2.049,
+    "end": 2.089
+   },
+   {
+    "text": "be.",
+    "type": "word",
+    "start": 2.169,
+    "end": 2.569
+   },
+   {
+    "text": "And",
+    "type": "word",
+    "start": 2.809,
+    "end": 3.049
+   },
+   {
+    "text": "hay",
+    "type": "word",
+    "start": 3.209,
+    "end": 3.529
+   },
+   {
+    "text": "becomes",
+    "type": "word",
+    "start": 3.609,
+    "end": 4.009
+   },
+   {
+    "text": "había:",
+    "type": "word",
+    "start": 4.249,
+    "end": 4.849
+   },
+   {
+    "text": "there",
+    "type": "word",
+    "start": 5.049,
+    "end": 5.209
+   },
+   {
+    "text": "was,",
+    "type": "word",
+    "start": 5.409,
+    "end": 5.689
+   },
+   {
+    "text": "there",
+    "type": "word",
+    "start": 5.769,
+    "end": 5.929
+   },
+   {
+    "text": "were.",
+    "type": "word",
+    "start": 6.089,
+    "end": 6.489
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-8c6867c2d8.mp3",
+  "text": "Rehearse like this. Read your plan aloud twice. Time yourself: 60 to 75 seconds. Too short? Add one more detail to the scene or one more event. Watch the stress: caminaba (scene) is not caminé (event). ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 15.04,
+  "transcript": "Rehearse like this. Read your plan aloud twice. Time yourself. 60 to 75 seconds. Too short? Add one more detail to the scene or one more event. Watch the stress. Caminaba, scene, is not caminé event.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Rehearse",
+    "type": "word",
+    "start": 0.089,
+    "end": 0.489
+   },
+   {
+    "text": "like",
+    "type": "word",
+    "start": 0.569,
+    "end": 0.649
+   },
+   {
+    "text": "this.",
+    "type": "word",
+    "start": 0.729,
+    "end": 1.289
+   },
+   {
+    "text": "Read",
+    "type": "word",
+    "start": 1.529,
+    "end": 1.689
+   },
+   {
+    "text": "your",
+    "type": "word",
+    "start": 1.769,
+    "end": 1.849
+   },
+   {
+    "text": "plan",
+    "type": "word",
+    "start": 1.969,
+    "end": 2.089
+   },
+   {
+    "text": "aloud",
+    "type": "word",
+    "start": 2.169,
+    "end": 2.489
+   },
+   {
+    "text": "twice.",
+    "type": "word",
+    "start": 2.569,
+    "end": 3.169
+   },
+   {
+    "text": "Time",
+    "type": "word",
+    "start": 3.369,
+    "end": 3.529
+   },
+   {
+    "text": "yourself:",
+    "type": "word",
+    "start": 3.609,
+    "end": 4.249
+   },
+   {
+    "text": "60",
+    "type": "word",
+    "start": 4.329,
+    "end": 4.649
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 4.729,
+    "end": 4.889
+   },
+   {
+    "text": "75",
+    "type": "word",
+    "start": 4.929,
+    "end": 5.369
+   },
+   {
+    "text": "seconds.",
+    "type": "word",
+    "start": 5.449,
+    "end": 6.089
+   },
+   {
+    "text": "Too",
+    "type": "word",
+    "start": 6.249,
+    "end": 6.329
+   },
+   {
+    "text": "short?",
+    "type": "word",
+    "start": 6.409,
+    "end": 6.889
+   },
+   {
+    "text": "Add",
+    "type": "word",
+    "start": 7.049,
+    "end": 7.209
+   },
+   {
+    "text": "one",
+    "type": "word",
+    "start": 7.369,
+    "end": 7.449
+   },
+   {
+    "text": "more",
+    "type": "word",
+    "start": 7.529,
+    "end": 7.609
+   },
+   {
+    "text": "detail",
+    "type": "word",
+    "start": 7.689,
+    "end": 8.009
+   },
+   {
+    "text": "to",
+    "type": "word",
+    "start": 8.089,
+    "end": 8.169
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 8.209,
+    "end": 8.249
+   },
+   {
+    "text": "scene",
+    "type": "word",
+    "start": 8.329,
+    "end": 8.649
+   },
+   {
+    "text": "or",
+    "type": "word",
+    "start": 8.729,
+    "end": 8.969
+   },
+   {
+    "text": "one",
+    "type": "word",
+    "start": 9.049,
+    "end": 9.129
+   },
+   {
+    "text": "more",
+    "type": "word",
+    "start": 9.209,
+    "end": 9.289
+   },
+   {
+    "text": "event.",
+    "type": "word",
+    "start": 9.489,
+    "end": 9.889
+   },
+   {
+    "text": "Watch",
+    "type": "word",
+    "start": 10.089,
+    "end": 10.329
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 10.409,
+    "end": 10.489
+   },
+   {
+    "text": "stress:",
+    "type": "word",
+    "start": 10.569,
+    "end": 11.369
+   },
+   {
+    "text": "caminaba",
+    "type": "word",
+    "start": 11.409,
+    "end": 11.929
+   },
+   {
+    "text": "(scene)",
+    "type": "word",
+    "start": 12.329,
+    "end": 12.969
+   },
+   {
+    "text": "is",
+    "type": "word",
+    "start": 13.089,
+    "end": 13.209
+   },
+   {
+    "text": "not",
+    "type": "word",
+    "start": 13.289,
+    "end": 13.529
+   },
+   {
+    "text": "caminé",
+    "type": "word",
+    "start": 13.689,
+    "end": 14.169
+   },
+   {
+    "text": "(event).",
+    "type": "word",
+    "start": 14.409,
+    "end": 15.129
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-d65ddd3499.mp3",
+  "text": "The interrupted action. mientras + the scene, then the event:. the scene, then cuando + the event:. The long action in the background: imperfect. The short action that cuts in: preterite. ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 13.28,
+  "transcript": "The interrupted action. Mientras plus the scene, then the event. The scene, then guanbo plus the event. The long action in the background, imperfect. The short action that cuts in, preter it.",
+  "ok": true,
+  "words": [
+   {
+    "text": "The",
+    "type": "word",
+    "start": 0.089,
+    "end": 0.169
+   },
+   {
+    "text": "interrupted",
+    "type": "word",
+    "start": 0.409,
+    "end": 0.729
+   },
+   {
+    "text": "action.",
+    "type": "word",
+    "start": 0.809,
+    "end": 1.529
+   },
+   {
+    "text": "mientras",
+    "type": "word",
+    "start": 1.769,
+    "end": 2.329
+   },
+   {
+    "text": "plus",
+    "type": "word",
+    "start": 2.489,
+    "end": 2.729
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 2.809,
+    "end": 2.889
+   },
+   {
+    "text": "scene,",
+    "type": "word",
+    "start": 2.969,
+    "end": 3.529
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 3.609,
+    "end": 3.849
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 3.929,
+    "end": 4.009
+   },
+   {
+    "text": "event:",
+    "type": "word",
+    "start": 4.209,
+    "end": 4.809
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 4.889,
+    "end": 4.969
+   },
+   {
+    "text": "scene,",
+    "type": "word",
+    "start": 5.049,
+    "end": 5.609
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 5.729,
+    "end": 5.849
+   },
+   {
+    "text": "cuando",
+    "type": "word",
+    "start": 6.089,
+    "end": 6.489
+   },
+   {
+    "text": "plus",
+    "type": "word",
+    "start": 6.649,
+    "end": 6.889
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 6.969,
+    "end": 7.049
+   },
+   {
+    "text": "event:",
+    "type": "word",
+    "start": 7.249,
+    "end": 8.009
+   },
+   {
+    "text": "The",
+    "type": "word",
+    "start": 8.089,
+    "end": 8.169
+   },
+   {
+    "text": "long",
+    "type": "word",
+    "start": 8.289,
+    "end": 8.409
+   },
+   {
+    "text": "action",
+    "type": "word",
+    "start": 8.569,
+    "end": 8.729
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 8.769,
+    "end": 8.809
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 8.849,
+    "end": 8.889
+   },
+   {
+    "text": "background:",
+    "type": "word",
+    "start": 8.969,
+    "end": 9.769
+   },
+   {
+    "text": "imperfect.",
+    "type": "word",
+    "start": 9.849,
+    "end": 10.809
+   },
+   {
+    "text": "The",
+    "type": "word",
+    "start": 10.849,
+    "end": 10.889
+   },
+   {
+    "text": "short",
+    "type": "word",
+    "start": 10.969,
+    "end": 11.209
+   },
+   {
+    "text": "action",
+    "type": "word",
+    "start": 11.289,
+    "end": 11.529
+   },
+   {
+    "text": "that",
+    "type": "word",
+    "start": 11.609,
+    "end": 11.689
+   },
+   {
+    "text": "cuts",
+    "type": "word",
+    "start": 11.769,
+    "end": 12.009
+   },
+   {
+    "text": "in:",
+    "type": "word",
+    "start": 12.089,
+    "end": 12.569
+   },
+   {
+    "text": "preterite.",
+    "type": "word",
+    "start": 12.729,
+    "end": 13.369
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-d84f30f873.mp3",
+  "text": "Estaba + ando or iendo: “was doing”. ar verbs take ando (caminando); er or ir verbs take iendo (comiendo, escribiendo). The second word never changes. ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 12.64,
+  "transcript": "Estaba plazando or yendo, was doing. Air verbs take ando, caminando. Ur or ear verbs take yendo, comiendo, escribiendo. The second word never changes.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Estaba",
+    "type": "word",
+    "start": 0.089,
+    "end": 0.569
+   },
+   {
+    "text": "plus",
+    "type": "word",
+    "start": 0.729,
+    "end": 1.049
+   },
+   {
+    "text": "ando",
+    "type": "word",
+    "start": 1.209,
+    "end": 1.689
+   },
+   {
+    "text": "or",
+    "type": "word",
+    "start": 1.769,
+    "end": 2.009
+   },
+   {
+    "text": "iendo:",
+    "type": "word",
+    "start": 2.089,
+    "end": 2.689
+   },
+   {
+    "text": "“was",
+    "type": "word",
+    "start": 2.889,
+    "end": 3.129
+   },
+   {
+    "text": "doing”.",
+    "type": "word",
+    "start": 3.209,
+    "end": 4.089
+   },
+   {
+    "text": "ar",
+    "type": "word",
+    "start": 4.169,
+    "end": 4.249
+   },
+   {
+    "text": "verbs",
+    "type": "word",
+    "start": 4.329,
+    "end": 4.649
+   },
+   {
+    "text": "take",
+    "type": "word",
+    "start": 4.769,
+    "end": 4.889
+   },
+   {
+    "text": "ando",
+    "type": "word",
+    "start": 5.049,
+    "end": 5.369
+   },
+   {
+    "text": "(caminando);",
+    "type": "word",
+    "start": 5.689,
+    "end": 6.649
+   },
+   {
+    "text": "er",
+    "type": "word",
+    "start": 6.729,
+    "end": 6.969
+   },
+   {
+    "text": "or",
+    "type": "word",
+    "start": 7.049,
+    "end": 7.289
+   },
+   {
+    "text": "ir",
+    "type": "word",
+    "start": 7.369,
+    "end": 7.529
+   },
+   {
+    "text": "verbs",
+    "type": "word",
+    "start": 7.609,
+    "end": 7.929
+   },
+   {
+    "text": "take",
+    "type": "word",
+    "start": 8.009,
+    "end": 8.169
+   },
+   {
+    "text": "iendo",
+    "type": "word",
+    "start": 8.329,
+    "end": 8.729
+   },
+   {
+    "text": "(comiendo,",
+    "type": "word",
+    "start": 8.969,
+    "end": 9.689
+   },
+   {
+    "text": "escribiendo).",
+    "type": "word",
+    "start": 9.769,
+    "end": 10.809
+   },
+   {
+    "text": "The",
+    "type": "word",
+    "start": 10.849,
+    "end": 10.889
+   },
+   {
+    "text": "second",
+    "type": "word",
+    "start": 10.969,
+    "end": 11.209
+   },
+   {
+    "text": "word",
+    "type": "word",
+    "start": 11.289,
+    "end": 11.449
+   },
+   {
+    "text": "never",
+    "type": "word",
+    "start": 11.689,
+    "end": 11.929
+   },
+   {
+    "text": "changes.",
+    "type": "word",
+    "start": 12.009,
+    "end": 12.729
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-ec5e064eaa.mp3",
+  "text": "Ver in the preterite. vi, vio: no accents. Not ví, not vió. ",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 6.16,
+  "transcript": "Bear in the presser it, be bio, no accents, not be, not bio.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Ver",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 0.76,
+    "end": 0.8
+   },
+   {
+    "text": "preterite.",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.68
+   },
+   {
+    "text": "vi,",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.36
+   },
+   {
+    "text": "vio:",
+    "type": "word",
+    "start": 2.56,
+    "end": 3.2
+   },
+   {
+    "text": "no",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "accents.",
+    "type": "word",
+    "start": 3.44,
+    "end": 4.12
+   },
+   {
+    "text": "Not",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.48
+   },
+   {
+    "text": "ví,",
+    "type": "word",
+    "start": 4.64,
+    "end": 5.2
+   },
+   {
+    "text": "not",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.44
+   },
+   {
+    "text": "vió.",
+    "type": "word",
+    "start": 5.6,
+    "end": 6.24
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-1.mp3",
+  "text": "¡Hola! Bienvenidos al Módulo 4. Hoy viajamos a Colombia y aprendemos palabras nuevas.",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 5.68,
+  "transcript": "¡Hola! Bienvenidos al módulo 4. Hoy viajamos a Colombia y aprendemos palabras nuevas.",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola!",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "Bienvenidos",
+    "type": "word",
+    "start": 0.76,
+    "end": 1.2
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "Módulo",
+    "type": "word",
+    "start": 1.4,
+    "end": 1.68
+   },
+   {
+    "text": "4.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.48
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 2.52,
+    "end": 2.72
+   },
+   {
+    "text": "viajamos",
+    "type": "word",
+    "start": 2.88,
+    "end": 3.28
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 3.32,
+    "end": 3.36
+   },
+   {
+    "text": "Colombia",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.84
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 4,
+    "end": 4.04
+   },
+   {
+    "text": "aprendemos",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.64
+   },
+   {
+    "text": "palabras",
+    "type": "word",
+    "start": 4.72,
+    "end": 5.04
+   },
+   {
+    "text": "nuevas.",
+    "type": "word",
+    "start": 5.12,
+    "end": 5.76
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-2.mp3",
+  "text": "¡Hola! Hoy usamos los dos tiempos del pasado: la escena y lo que pasó.",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 4.88,
+  "transcript": "Hola, hoy usamos los dos tiempos del pasado, la escena y lo que pasó.",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola!",
+    "type": "word",
+    "start": 0,
+    "end": 0.52
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "usamos",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "los",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.52
+   },
+   {
+    "text": "dos",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.76
+   },
+   {
+    "text": "tiempos",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.16
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "pasado:",
+    "type": "word",
+    "start": 2.4,
+    "end": 3.12
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.28
+   },
+   {
+    "text": "escena",
+    "type": "word",
+    "start": 3.4,
+    "end": 3.76
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 4,
+    "end": 4.08
+   },
+   {
+    "text": "lo",
+    "type": "word",
+    "start": 4.16,
+    "end": 4.24
+   },
+   {
+    "text": "que",
+    "type": "word",
+    "start": 4.28,
+    "end": 4.32
+   },
+   {
+    "text": "pasó.",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-3.mp3",
+  "text": "¡Hola otra vez! Hoy practicamos mientras y cuando. Y después, ¡un juego en la niebla!",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 6.08,
+  "transcript": "¡Hola otra vez! Hoy practicamos mientras y cuando. Y después, ¡un juego en la niebla!",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "otra",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "vez!",
+    "type": "word",
+    "start": 0.64,
+    "end": 1
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "practicamos",
+    "type": "word",
+    "start": 1.4,
+    "end": 2
+   },
+   {
+    "text": "mientras",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.72
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 2.88,
+    "end": 2.96
+   },
+   {
+    "text": "cuando.",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.6
+   },
+   {
+    "text": "Y",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.8
+   },
+   {
+    "text": "después,",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.48
+   },
+   {
+    "text": "¡un",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.8
+   },
+   {
+    "text": "juego",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.2
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 5.24,
+    "end": 5.28
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.4
+   },
+   {
+    "text": "niebla!",
+    "type": "word",
+    "start": 5.44,
+    "end": 6.16
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-4.mp3",
+  "text": "¡Hola! Hoy leemos la historia de Valentina. ¿Qué pasó aquel día en el Tequendama?",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 4.64,
+  "transcript": "¡Hola! Hoy leemos la historia de Valentina. ¿Qué pasó aquel día en el Tequendama?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola!",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 0.68,
+    "end": 0.8
+   },
+   {
+    "text": "leemos",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.28
+   },
+   {
+    "text": "historia",
+    "type": "word",
+    "start": 1.4,
+    "end": 1.6
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.72
+   },
+   {
+    "text": "Valentina.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.72
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 2.773,
+    "end": 2.88
+   },
+   {
+    "text": "pasó",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.2
+   },
+   {
+    "text": "aquel",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "día",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.68
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 3.72,
+    "end": 3.76
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 3.84,
+    "end": 3.88
+   },
+   {
+    "text": "Tequendama?",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.72
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-5.mp3",
+  "text": "¡Hola! Hoy escribes tu historia: aquel día, ¿qué pasó?",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 4.16,
+  "transcript": "¡Hola! Hoy escribes tu historia. ¿Aquel día qué pasó?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola!",
+    "type": "word",
+    "start": 0,
+    "end": 0.52
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "escribes",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.52
+   },
+   {
+    "text": "tu",
+    "type": "word",
+    "start": 1.56,
+    "end": 1.6
+   },
+   {
+    "text": "historia:",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.56
+   },
+   {
+    "text": "aquel",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.88
+   },
+   {
+    "text": "día,",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.44
+   },
+   {
+    "text": "¿qué",
+    "type": "word",
+    "start": 3.493,
+    "end": 3.6
+   },
+   {
+    "text": "pasó?",
+    "type": "word",
+    "start": 3.72,
+    "end": 4.24
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-6.mp3",
+  "text": "¡Hola! Hoy es un día de repaso. ¿Qué recuerdas del módulo?",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 3.92,
+  "transcript": "¡Hola! Hoy es un día de repaso. ¿Qué recuerdas del módulo?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola!",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.96
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.36
+   },
+   {
+    "text": "día",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.6
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.68
+   },
+   {
+    "text": "repaso.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.24
+   },
+   {
+    "text": "¿Qué",
+    "type": "word",
+    "start": 2.64,
+    "end": 2.72
+   },
+   {
+    "text": "recuerdas",
+    "type": "word",
+    "start": 2.8,
+    "end": 3.2
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "módulo?",
+    "type": "word",
+    "start": 3.44,
+    "end": 4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-7.mp3",
+  "text": "¡Hola! Hoy cuentas tu historia: aquel día, ¿qué pasó? ¡Vamos a escuchar tu voz!",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 5.2,
+  "transcript": "Hola. Hoy cuentas tu historia. Aquel día ¿qué pasó? Vamos a escuchar tu voz.",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola!",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.8
+   },
+   {
+    "text": "cuentas",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.2
+   },
+   {
+    "text": "tu",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.32
+   },
+   {
+    "text": "historia:",
+    "type": "word",
+    "start": 1.36,
+    "end": 2.16
+   },
+   {
+    "text": "aquel",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.48
+   },
+   {
+    "text": "día,",
+    "type": "word",
+    "start": 2.6,
+    "end": 2.96
+   },
+   {
+    "text": "¿qué",
+    "type": "word",
+    "start": 2.987,
+    "end": 3.04
+   },
+   {
+    "text": "pasó?",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.92
+   },
+   {
+    "text": "¡Vamos",
+    "type": "word",
+    "start": 3.947,
+    "end": 4.16
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 4.2,
+    "end": 4.24
+   },
+   {
+    "text": "escuchar",
+    "type": "word",
+    "start": 4.28,
+    "end": 4.56
+   },
+   {
+    "text": "tu",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "voz!",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.28
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/lucas-m04-hola-8.mp3",
+  "text": "¡Hola! Hoy es el día del Grammar Quiz. Escucha bien, y ¡vamos!",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 4.64,
+  "transcript": "¡Hola! Hoy es el día del Grammar Quiz. Escucha bien y ¡vamos!",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Hola!",
+    "type": "word",
+    "start": 0,
+    "end": 0.72
+   },
+   {
+    "text": "Hoy",
+    "type": "word",
+    "start": 0.76,
+    "end": 0.88
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.12
+   },
+   {
+    "text": "día",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.36
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.52
+   },
+   {
+    "text": "Grammar",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.92
+   },
+   {
+    "text": "Quiz.",
+    "type": "word",
+    "start": 2,
+    "end": 2.64
+   },
+   {
+    "text": "Escucha",
+    "type": "word",
+    "start": 2.72,
+    "end": 3.04
+   },
+   {
+    "text": "bien,",
+    "type": "word",
+    "start": 3.08,
+    "end": 3.52
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 3.64,
+    "end": 3.76
+   },
+   {
+    "text": "¡vamos!",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.72
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-401a.mp3",
+  "text": "You remember the imperfect! ¡Muy bien! Now let's meet some new words.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 5.68,
+  "transcript": "You remember the imperfect! Muy bien! Now let's meet some new words.",
+  "ok": true,
+  "words": [
+   {
+    "text": "You",
+    "type": "word",
+    "start": 0.321,
+    "end": 0.401
+   },
+   {
+    "text": "remember",
+    "type": "word",
+    "start": 0.481,
+    "end": 0.961
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 1.041,
+    "end": 1.121
+   },
+   {
+    "text": "imperfect!",
+    "type": "word",
+    "start": 1.241,
+    "end": 2.201
+   },
+   {
+    "text": "¡Muy",
+    "type": "word",
+    "start": 2.321,
+    "end": 2.641
+   },
+   {
+    "text": "bien!",
+    "type": "word",
+    "start": 2.681,
+    "end": 3.441
+   },
+   {
+    "text": "Now",
+    "type": "word",
+    "start": 3.681,
+    "end": 3.841
+   },
+   {
+    "text": "let's",
+    "type": "word",
+    "start": 3.921,
+    "end": 4.161
+   },
+   {
+    "text": "meet",
+    "type": "word",
+    "start": 4.241,
+    "end": 4.401
+   },
+   {
+    "text": "some",
+    "type": "word",
+    "start": 4.481,
+    "end": 4.641
+   },
+   {
+    "text": "new",
+    "type": "word",
+    "start": 4.721,
+    "end": 4.961
+   },
+   {
+    "text": "words.",
+    "type": "word",
+    "start": 5.041,
+    "end": 5.761
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-402a.mp3",
+  "text": "Background first, then the action. You think like a painter now!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 4.8,
+  "transcript": "Background first, then the action. You think like a painter now!",
+  "ok": true,
+  "words": [
+   {
+    "text": "Background",
+    "type": "word",
+    "start": 0.627,
+    "end": 0.64
+   },
+   {
+    "text": "first,",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.36
+   },
+   {
+    "text": "then",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.76
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 1.84,
+    "end": 1.92
+   },
+   {
+    "text": "action.",
+    "type": "word",
+    "start": 2,
+    "end": 2.6
+   },
+   {
+    "text": "You",
+    "type": "word",
+    "start": 2.8,
+    "end": 2.96
+   },
+   {
+    "text": "think",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.2
+   },
+   {
+    "text": "like",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.36
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.6
+   },
+   {
+    "text": "painter",
+    "type": "word",
+    "start": 3.76,
+    "end": 4.08
+   },
+   {
+    "text": "now!",
+    "type": "word",
+    "start": 4.16,
+    "end": 4.8
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-402b.mp3",
+  "text": "Scene, event, scene, event. You are telling stories now. ¡Excelente!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 6.64,
+  "transcript": "Sin event, sin event, you are telling stories now, excelente!",
+  "ok": true,
+  "words": [
+   {
+    "text": "Scene,",
+    "type": "word",
+    "start": 0.263,
+    "end": 0.823
+   },
+   {
+    "text": "event,",
+    "type": "word",
+    "start": 0.983,
+    "end": 1.743
+   },
+   {
+    "text": "scene,",
+    "type": "word",
+    "start": 1.943,
+    "end": 2.463
+   },
+   {
+    "text": "event.",
+    "type": "word",
+    "start": 2.583,
+    "end": 3.383
+   },
+   {
+    "text": "You",
+    "type": "word",
+    "start": 3.623,
+    "end": 3.703
+   },
+   {
+    "text": "are",
+    "type": "word",
+    "start": 3.783,
+    "end": 3.863
+   },
+   {
+    "text": "telling",
+    "type": "word",
+    "start": 3.903,
+    "end": 4.183
+   },
+   {
+    "text": "stories",
+    "type": "word",
+    "start": 4.263,
+    "end": 4.663
+   },
+   {
+    "text": "now.",
+    "type": "word",
+    "start": 4.823,
+    "end": 5.223
+   },
+   {
+    "text": "¡Excelente!",
+    "type": "word",
+    "start": 5.383,
+    "end": 6.743
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-403.mp3",
+  "text": "Background, interruption, background, interruption. You have got it! Now let's walk in the fog.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 8.64,
+  "transcript": "Background. Background interruption. Background interruption. You have got it! Now let's walk in the fog.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Background,",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.96
+   },
+   {
+    "text": "interruption,",
+    "type": "word",
+    "start": 2.08,
+    "end": 3.04
+   },
+   {
+    "text": "background,",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.92
+   },
+   {
+    "text": "interruption.",
+    "type": "word",
+    "start": 4,
+    "end": 5.08
+   },
+   {
+    "text": "You",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.44
+   },
+   {
+    "text": "have",
+    "type": "word",
+    "start": 5.52,
+    "end": 5.76
+   },
+   {
+    "text": "got",
+    "type": "word",
+    "start": 5.84,
+    "end": 6.08
+   },
+   {
+    "text": "it!",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.6
+   },
+   {
+    "text": "Now",
+    "type": "word",
+    "start": 6.8,
+    "end": 6.96
+   },
+   {
+    "text": "let's",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.36
+   },
+   {
+    "text": "walk",
+    "type": "word",
+    "start": 7.44,
+    "end": 7.6
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 7.68,
+    "end": 7.76
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 7.84,
+    "end": 7.92
+   },
+   {
+    "text": "fog.",
+    "type": "word",
+    "start": 8,
+    "end": 8.64
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-404.mp3",
+  "text": "You read a whole story in two past tenses and sorted every verb. ¡Excelente!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 6.56,
+  "transcript": "You read a whole story in two past tenses and sorted every verb. Excelente!",
+  "ok": true,
+  "words": [
+   {
+    "text": "You",
+    "type": "word",
+    "start": 0.249,
+    "end": 0.329
+   },
+   {
+    "text": "read",
+    "type": "word",
+    "start": 0.409,
+    "end": 0.569
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 0.649,
+    "end": 0.809
+   },
+   {
+    "text": "whole",
+    "type": "word",
+    "start": 0.889,
+    "end": 1.129
+   },
+   {
+    "text": "story",
+    "type": "word",
+    "start": 1.289,
+    "end": 1.689
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 1.769,
+    "end": 2.009
+   },
+   {
+    "text": "two",
+    "type": "word",
+    "start": 2.089,
+    "end": 2.249
+   },
+   {
+    "text": "past",
+    "type": "word",
+    "start": 2.409,
+    "end": 2.649
+   },
+   {
+    "text": "tenses",
+    "type": "word",
+    "start": 2.729,
+    "end": 3.129
+   },
+   {
+    "text": "and",
+    "type": "word",
+    "start": 3.249,
+    "end": 3.369
+   },
+   {
+    "text": "sorted",
+    "type": "word",
+    "start": 3.609,
+    "end": 3.849
+   },
+   {
+    "text": "every",
+    "type": "word",
+    "start": 4.009,
+    "end": 4.329
+   },
+   {
+    "text": "verb.",
+    "type": "word",
+    "start": 4.409,
+    "end": 4.969
+   },
+   {
+    "text": "¡Excelente!",
+    "type": "word",
+    "start": 5.129,
+    "end": 6.569
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-405.mp3",
+  "text": "The scene, the events, and a calm ending. That is a real story! ¡Muy bien!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 7.44,
+  "transcript": "The scene, the events, and a calm ending. That is a real story! Muy bien!",
+  "ok": true,
+  "words": [
+   {
+    "text": "The",
+    "type": "word",
+    "start": 0.249,
+    "end": 0.409
+   },
+   {
+    "text": "scene,",
+    "type": "word",
+    "start": 0.489,
+    "end": 1.049
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 1.209,
+    "end": 1.289
+   },
+   {
+    "text": "events,",
+    "type": "word",
+    "start": 1.369,
+    "end": 2.089
+   },
+   {
+    "text": "and",
+    "type": "word",
+    "start": 2.169,
+    "end": 2.249
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 2.329,
+    "end": 2.449
+   },
+   {
+    "text": "calm",
+    "type": "word",
+    "start": 2.569,
+    "end": 3.049
+   },
+   {
+    "text": "ending.",
+    "type": "word",
+    "start": 3.129,
+    "end": 3.929
+   },
+   {
+    "text": "That",
+    "type": "word",
+    "start": 4.249,
+    "end": 4.569
+   },
+   {
+    "text": "is",
+    "type": "word",
+    "start": 4.649,
+    "end": 4.729
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 4.809,
+    "end": 4.969
+   },
+   {
+    "text": "real",
+    "type": "word",
+    "start": 5.049,
+    "end": 5.369
+   },
+   {
+    "text": "story!",
+    "type": "word",
+    "start": 5.449,
+    "end": 6.129
+   },
+   {
+    "text": "¡Muy",
+    "type": "word",
+    "start": 6.329,
+    "end": 6.569
+   },
+   {
+    "text": "bien!",
+    "type": "word",
+    "start": 6.649,
+    "end": 7.449
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-406.mp3",
+  "text": "You studied the words, you sorted the scene and the events, you read the story. You are ready. ¡Tú puedes!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 7.68,
+  "transcript": "You studied the words. You sorted the scene and the events. You read the story. You are ready. Tu puedes.",
+  "ok": true,
+  "words": [
+   {
+    "text": "You",
+    "type": "word",
+    "start": 0.31,
+    "end": 0.32
+   },
+   {
+    "text": "studied",
+    "type": "word",
+    "start": 0.331,
+    "end": 0.731
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 0.771,
+    "end": 0.811
+   },
+   {
+    "text": "words,",
+    "type": "word",
+    "start": 0.891,
+    "end": 1.491
+   },
+   {
+    "text": "you",
+    "type": "word",
+    "start": 1.611,
+    "end": 1.771
+   },
+   {
+    "text": "sorted",
+    "type": "word",
+    "start": 1.851,
+    "end": 2.171
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 2.251,
+    "end": 2.331
+   },
+   {
+    "text": "scene",
+    "type": "word",
+    "start": 2.411,
+    "end": 2.651
+   },
+   {
+    "text": "and",
+    "type": "word",
+    "start": 2.731,
+    "end": 2.811
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 2.851,
+    "end": 2.891
+   },
+   {
+    "text": "events,",
+    "type": "word",
+    "start": 3.171,
+    "end": 3.611
+   },
+   {
+    "text": "you",
+    "type": "word",
+    "start": 3.771,
+    "end": 3.931
+   },
+   {
+    "text": "read",
+    "type": "word",
+    "start": 4.011,
+    "end": 4.251
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 4.331,
+    "end": 4.411
+   },
+   {
+    "text": "story.",
+    "type": "word",
+    "start": 4.491,
+    "end": 5.211
+   },
+   {
+    "text": "You",
+    "type": "word",
+    "start": 5.451,
+    "end": 5.531
+   },
+   {
+    "text": "are",
+    "type": "word",
+    "start": 5.611,
+    "end": 5.851
+   },
+   {
+    "text": "ready.",
+    "type": "word",
+    "start": 5.931,
+    "end": 6.491
+   },
+   {
+    "text": "¡Tú",
+    "type": "word",
+    "start": 6.651,
+    "end": 6.851
+   },
+   {
+    "text": "puedes!",
+    "type": "word",
+    "start": 6.971,
+    "end": 7.771
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-407.mp3",
+  "text": "Your voice, your day, your story. I can't wait to hear it! ¡Muy bien!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 6.64,
+  "transcript": "Your voice, your day, your story. I can't wait to hear it! Muy bien! (re-take)",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-animo-408.mp3",
+  "text": "Six sentences by ear! Your ears are ready for the quiz. ¡Excelente!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 6.08,
+  "transcript": "Six sentences by ear. Your ears are ready for the quiz. Excelente.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Six",
+    "type": "word",
+    "start": 0.263,
+    "end": 0.503
+   },
+   {
+    "text": "sentences",
+    "type": "word",
+    "start": 0.583,
+    "end": 1.223
+   },
+   {
+    "text": "by",
+    "type": "word",
+    "start": 1.303,
+    "end": 1.463
+   },
+   {
+    "text": "ear!",
+    "type": "word",
+    "start": 1.623,
+    "end": 2.263
+   },
+   {
+    "text": "Your",
+    "type": "word",
+    "start": 2.503,
+    "end": 2.663
+   },
+   {
+    "text": "ears",
+    "type": "word",
+    "start": 2.823,
+    "end": 3.063
+   },
+   {
+    "text": "are",
+    "type": "word",
+    "start": 3.143,
+    "end": 3.303
+   },
+   {
+    "text": "ready",
+    "type": "word",
+    "start": 3.463,
+    "end": 3.703
+   },
+   {
+    "text": "for",
+    "type": "word",
+    "start": 3.783,
+    "end": 3.863
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 3.903,
+    "end": 3.943
+   },
+   {
+    "text": "quiz.",
+    "type": "word",
+    "start": 4.023,
+    "end": 4.623
+   },
+   {
+    "text": "¡Excelente!",
+    "type": "word",
+    "start": 4.743,
+    "end": 6.103
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-401.mp3",
+  "text": "No hay mal que dure cien años. No bad thing lasts a hundred years.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 5.36,
+  "transcript": "No hay mal que dure 100 años. No bad thing lasts a hundred years.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-402.mp3",
+  "text": "Cada cosa a su tiempo. Everything in its own time.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 4.48,
+  "transcript": "Cada cosa a su tiempo. Everything in its own time.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Cada",
+    "type": "word",
+    "start": 0.107,
+    "end": 0.427
+   },
+   {
+    "text": "cosa",
+    "type": "word",
+    "start": 0.587,
+    "end": 0.987
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 1.067,
+    "end": 1.147
+   },
+   {
+    "text": "su",
+    "type": "word",
+    "start": 1.227,
+    "end": 1.307
+   },
+   {
+    "text": "tiempo.",
+    "type": "word",
+    "start": 1.387,
+    "end": 2.267
+   },
+   {
+    "text": "Everything",
+    "type": "word",
+    "start": 2.587,
+    "end": 3.147
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 3.227,
+    "end": 3.307
+   },
+   {
+    "text": "its",
+    "type": "word",
+    "start": 3.427,
+    "end": 3.547
+   },
+   {
+    "text": "own",
+    "type": "word",
+    "start": 3.627,
+    "end": 3.867
+   },
+   {
+    "text": "time.",
+    "type": "word",
+    "start": 3.947,
+    "end": 4.587
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-403.mp3",
+  "text": "Vísteme despacio, que tengo prisa. Dress me slowly, because I am in a hurry.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 5.84,
+  "transcript": "Vísteme despacio, que tengo prisa. Dress me slowly, because I am in a hurry.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Vísteme",
+    "type": "word",
+    "start": 0.893,
+    "end": 0.933
+   },
+   {
+    "text": "despacio,",
+    "type": "word",
+    "start": 0.947,
+    "end": 1.44
+   },
+   {
+    "text": "que",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "tengo",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.92
+   },
+   {
+    "text": "prisa.",
+    "type": "word",
+    "start": 2,
+    "end": 2.76
+   },
+   {
+    "text": "Dress",
+    "type": "word",
+    "start": 3.04,
+    "end": 3.28
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.52
+   },
+   {
+    "text": "slowly,",
+    "type": "word",
+    "start": 3.6,
+    "end": 4.24
+   },
+   {
+    "text": "because",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.56
+   },
+   {
+    "text": "I",
+    "type": "word",
+    "start": 4.8,
+    "end": 4.827
+   },
+   {
+    "text": "am",
+    "type": "word",
+    "start": 4.853,
+    "end": 4.88
+   },
+   {
+    "text": "in",
+    "type": "word",
+    "start": 4.96,
+    "end": 5.04
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.227
+   },
+   {
+    "text": "hurry.",
+    "type": "word",
+    "start": 5.253,
+    "end": 5.92
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-404.mp3",
+  "text": "Agua que no has de beber, déjala correr. If you are not going to drink the water, let it run.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 6.56,
+  "transcript": "agua que no has de beber, deja la correr. If you are not going to drink the water, let it run.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-405.mp3",
+  "text": "Despacio y buena letra. Slowly, and in your best handwriting.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 5.44,
+  "transcript": "Despacio y buena letra, slowly and in your best handwriting.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-406.mp3",
+  "text": "Más vale prevenir que lamentar. Better safe than sorry.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 4.4,
+  "transcript": "Más vale prevenir que lamentar. Better safe than sorry.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-407.mp3",
+  "text": "Quien mucho abarca, poco aprieta. If you grab too much, you hold on to little.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 5.76,
+  "transcript": "Quien mucho abarca, poco aprieta. If you grab too much, you hold on to little.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-dicho-408.mp3",
+  "text": "Donde una puerta se cierra, otra se abre. Where one door closes, another one opens.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 6.88,
+  "transcript": "donde una puerta se cierra, otra se abre, where one door closes, another one opens.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-tip-402.mp3",
+  "text": "Here is a tip: vi and vio are so short they don't need an accent, just like di and dio. One syllable, no accent!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 9.28,
+  "transcript": "Here is a tip. V and vio are so short, they don't need an accent. Just like the and vio. One syllable, no accent. (re-take)",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-tip-403a.mp3",
+  "text": "A trick: after mientras comes the scene, so the imperfect. After cuando in these sentences comes the surprise, so the preterite!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 9.36,
+  "transcript": "After mientras comes the scene, so the imperfect. After cuándo in these sentences comes the surprise, so the preterite.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-tip-404.mp3",
+  "text": "Valentina is invented, but Alexander von Humboldt is real: this famous traveler visited the falls in 1801 and drew them!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 9.44,
+  "transcript": "Valentina is inventive, but Alexander von Humboldt is real. This famous traveler visited the falls in 1801 and drew them.",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-tip-406.mp3",
+  "text": "Before a quiz, open the vocabulary page and listen to all 22 words once more. It takes five minutes!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 7.36,
+  "transcript": "Before a quiz, open the vocabulary page and listen to all 22 words once more. It takes 5 minutes!",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-tip-408.mp3",
+  "text": "A whole module of rain, fog and surprises, and you kept calm through all of it. ¡Bravo!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 7.2,
+  "transcript": "A whole module of rain, fog and surprises and you kept calm through all of it. Bravo!",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-tip-voc-a.mp3",
+  "text": "El relámpago is the flash you see; el trueno is the boom you hear. First the light, then the noise!",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 7.84,
+  "transcript": "El relámpago is the flash you see. El trueno is the boom you hear. First the light, then the noise!",
+  "ok": true,
+  "words": []
+ },
+ {
+  "file": "s2/audio/guias/martina-m04-tip-voc-b.mp3",
+  "text": "Most of these verbs are reflexive, like levantarse: me resbalé, se rompió, nos mojamos, me perdí. In the past they are all regular. Only darse cuenta uses dar: me di cuenta.",
+  "voice": "Martina / Candy (Nggzl2QAXh3OijoXD116)",
+  "duration_secs": 14.64,
+  "transcript": "Most of these verbs are reflexive, like levantarse. Me resvalé, se rompió, nos mojamos, me perdí. In the past, they are all regular. Only darse cuenta uses dar. Me di cuenta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Most",
+    "type": "word",
+    "start": 0.249,
+    "end": 0.489
+   },
+   {
+    "text": "of",
+    "type": "word",
+    "start": 0.529,
+    "end": 0.569
+   },
+   {
+    "text": "these",
+    "type": "word",
+    "start": 0.649,
+    "end": 0.809
+   },
+   {
+    "text": "verbs",
+    "type": "word",
+    "start": 0.889,
+    "end": 1.129
+   },
+   {
+    "text": "are",
+    "type": "word",
+    "start": 1.209,
+    "end": 1.289
+   },
+   {
+    "text": "reflexive,",
+    "type": "word",
+    "start": 1.369,
+    "end": 2.209
+   },
+   {
+    "text": "like",
+    "type": "word",
+    "start": 2.329,
+    "end": 2.569
+   },
+   {
+    "text": "levantarse:",
+    "type": "word",
+    "start": 2.729,
+    "end": 3.769
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 4.009,
+    "end": 4.089
+   },
+   {
+    "text": "resbalé,",
+    "type": "word",
+    "start": 4.169,
+    "end": 4.969
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 5.129,
+    "end": 5.209
+   },
+   {
+    "text": "rompió,",
+    "type": "word",
+    "start": 5.289,
+    "end": 6.049
+   },
+   {
+    "text": "nos",
+    "type": "word",
+    "start": 6.169,
+    "end": 6.329
+   },
+   {
+    "text": "mojamos,",
+    "type": "word",
+    "start": 6.409,
+    "end": 7.209
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 7.289,
+    "end": 7.449
+   },
+   {
+    "text": "perdí.",
+    "type": "word",
+    "start": 7.569,
+    "end": 8.209
+   },
+   {
+    "text": "In",
+    "type": "word",
+    "start": 8.489,
+    "end": 8.569
+   },
+   {
+    "text": "the",
+    "type": "word",
+    "start": 8.649,
+    "end": 8.729
+   },
+   {
+    "text": "past",
+    "type": "word",
+    "start": 8.809,
+    "end": 9.209
+   },
+   {
+    "text": "they",
+    "type": "word",
+    "start": 9.369,
+    "end": 9.449
+   },
+   {
+    "text": "are",
+    "type": "word",
+    "start": 9.569,
+    "end": 9.689
+   },
+   {
+    "text": "all",
+    "type": "word",
+    "start": 9.769,
+    "end": 9.929
+   },
+   {
+    "text": "regular.",
+    "type": "word",
+    "start": 10.009,
+    "end": 10.729
+   },
+   {
+    "text": "Only",
+    "type": "word",
+    "start": 10.969,
+    "end": 11.289
+   },
+   {
+    "text": "darse",
+    "type": "word",
+    "start": 11.369,
+    "end": 11.769
+   },
+   {
+    "text": "cuenta",
+    "type": "word",
+    "start": 11.849,
+    "end": 12.329
+   },
+   {
+    "text": "uses",
+    "type": "word",
+    "start": 12.489,
+    "end": 12.729
+   },
+   {
+    "text": "dar:",
+    "type": "word",
+    "start": 12.809,
+    "end": 13.329
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 13.609,
+    "end": 13.769
+   },
+   {
+    "text": "di",
+    "type": "word",
+    "start": 13.889,
+    "end": 14.009
+   },
+   {
+    "text": "cuenta.",
+    "type": "word",
+    "start": 14.049,
+    "end": 14.729
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/lectura/m04-tequendama-1.mp3",
+  "text": "Me llamo Valentina y vivo en Bogotá. El año pasado, mi clase fue de excursión al Salto del Tequendama. Era un sábado por la mañana. Hacía mucho frío y había niebla en la montaña.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 12.56,
+  "transcript": "Me llamo Valentina y vivo en Bogotá. El año pasado mi clase fue de excursión al Salto del Tequendama. Era un sábado por la mañana. Hacía mucho frío y había niebla en la montaña.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "llamo",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "Valentina",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.2
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "vivo",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.68
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.72,
+    "end": 1.76
+   },
+   {
+    "text": "Bogotá.",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.32
+   },
+   {
+    "text": "El",
+    "type": "word",
+    "start": 2.8,
+    "end": 2.88
+   },
+   {
+    "text": "año",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.12
+   },
+   {
+    "text": "pasado,",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.76
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 3.84,
+    "end": 3.92
+   },
+   {
+    "text": "clase",
+    "type": "word",
+    "start": 4,
+    "end": 4.32
+   },
+   {
+    "text": "fue",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.48
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 4.52,
+    "end": 4.56
+   },
+   {
+    "text": "excursión",
+    "type": "word",
+    "start": 4.64,
+    "end": 5.28
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 5.4,
+    "end": 5.52
+   },
+   {
+    "text": "Salto",
+    "type": "word",
+    "start": 5.6,
+    "end": 5.92
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 6,
+    "end": 6.08
+   },
+   {
+    "text": "Tequendama.",
+    "type": "word",
+    "start": 6.16,
+    "end": 7
+   },
+   {
+    "text": "Era",
+    "type": "word",
+    "start": 7.2,
+    "end": 7.36
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 7.44,
+    "end": 7.6
+   },
+   {
+    "text": "sábado",
+    "type": "word",
+    "start": 7.64,
+    "end": 8
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 8.08,
+    "end": 8.16
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.32
+   },
+   {
+    "text": "mañana.",
+    "type": "word",
+    "start": 8.4,
+    "end": 8.96
+   },
+   {
+    "text": "Hacía",
+    "type": "word",
+    "start": 9.12,
+    "end": 9.52
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 9.68,
+    "end": 10.08
+   },
+   {
+    "text": "frío",
+    "type": "word",
+    "start": 10.24,
+    "end": 10.56
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 10.72,
+    "end": 10.8
+   },
+   {
+    "text": "había",
+    "type": "word",
+    "start": 10.88,
+    "end": 11.12
+   },
+   {
+    "text": "niebla",
+    "type": "word",
+    "start": 11.2,
+    "end": 11.52
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 11.6,
+    "end": 11.64
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 11.68,
+    "end": 11.76
+   },
+   {
+    "text": "montaña.",
+    "type": "word",
+    "start": 11.88,
+    "end": 12.64
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/lectura/m04-tequendama-2.mp3",
+  "text": "La clase caminaba al puente mientras el guía hablaba de Alexander von Humboldt. Yo estaba sacando una foto de la cascada cuando, de repente, empezó a llover. Sonó un trueno muy fuerte. Me resbalé y mi teléfono se cayó al agua.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 15.68,
+  "transcript": "La clase caminaba al puente mientras el guía hablaba de Alexander von Humboldt. Yo estaba sacando una foto de la cascada cuando, de repente, empezó a llover. Sonó un trueno muy fuerte. Me resbalé y mi teléfono se cayó al agua.",
+  "ok": true,
+  "words": [
+   {
+    "text": "La",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "clase",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "caminaba",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.04
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "puente",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.68
+   },
+   {
+    "text": "mientras",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.16
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 2.24,
+    "end": 2.32
+   },
+   {
+    "text": "guía",
+    "type": "word",
+    "start": 2.4,
+    "end": 2.64
+   },
+   {
+    "text": "hablaba",
+    "type": "word",
+    "start": 2.72,
+    "end": 3.12
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 3.2,
+    "end": 3.24
+   },
+   {
+    "text": "Alexander",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.84
+   },
+   {
+    "text": "von",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.08
+   },
+   {
+    "text": "Humboldt.",
+    "type": "word",
+    "start": 4.12,
+    "end": 4.92
+   },
+   {
+    "text": "Yo",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.36
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 5.44,
+    "end": 5.68
+   },
+   {
+    "text": "sacando",
+    "type": "word",
+    "start": 5.76,
+    "end": 6.08
+   },
+   {
+    "text": "una",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.24
+   },
+   {
+    "text": "foto",
+    "type": "word",
+    "start": 6.4,
+    "end": 6.64
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 6.68,
+    "end": 6.72
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 6.76,
+    "end": 6.8
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 6.88,
+    "end": 7.44
+   },
+   {
+    "text": "cuando,",
+    "type": "word",
+    "start": 7.6,
+    "end": 8.24
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 8.28,
+    "end": 8.32
+   },
+   {
+    "text": "repente,",
+    "type": "word",
+    "start": 8.4,
+    "end": 9.2
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 9.32,
+    "end": 9.72
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 9.76,
+    "end": 9.8
+   },
+   {
+    "text": "llover.",
+    "type": "word",
+    "start": 9.84,
+    "end": 10.48
+   },
+   {
+    "text": "Sonó",
+    "type": "word",
+    "start": 10.72,
+    "end": 10.96
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 11.04,
+    "end": 11.12
+   },
+   {
+    "text": "trueno",
+    "type": "word",
+    "start": 11.16,
+    "end": 11.44
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 11.68,
+    "end": 11.84
+   },
+   {
+    "text": "fuerte.",
+    "type": "word",
+    "start": 12,
+    "end": 12.8
+   },
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 12.88,
+    "end": 12.96
+   },
+   {
+    "text": "resbalé",
+    "type": "word",
+    "start": 13.08,
+    "end": 13.6
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 13.76,
+    "end": 13.84
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 13.92,
+    "end": 14
+   },
+   {
+    "text": "teléfono",
+    "type": "word",
+    "start": 14.08,
+    "end": 14.48
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 14.56,
+    "end": 14.64
+   },
+   {
+    "text": "cayó",
+    "type": "word",
+    "start": 14.68,
+    "end": 14.96
+   },
+   {
+    "text": "al",
+    "type": "word",
+    "start": 15.04,
+    "end": 15.12
+   },
+   {
+    "text": "agua.",
+    "type": "word",
+    "start": 15.28,
+    "end": 15.76
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/lectura/m04-tequendama-3.mp3",
+  "text": "Entonces me di cuenta de algo terrible: ¡La clase no estaba allí! Me asusté mucho. Llovía y yo estaba sola. Pero mi abuela siempre decía: Con calma, todo es más fácil.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 13.44,
+  "transcript": "Entonces me di cuenta de algo terrible, la clase no estaba allí, me asusté mucho, yo vía y yo estaba sola, pero mi abuela siempre decía, con calma, todo es más fácil.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Entonces",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.88
+   },
+   {
+    "text": "di",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.08
+   },
+   {
+    "text": "cuenta",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "algo",
+    "type": "word",
+    "start": 1.72,
+    "end": 1.84
+   },
+   {
+    "text": "terrible:",
+    "type": "word",
+    "start": 2,
+    "end": 3.12
+   },
+   {
+    "text": "¡La",
+    "type": "word",
+    "start": 3.147,
+    "end": 3.2
+   },
+   {
+    "text": "clase",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.68
+   },
+   {
+    "text": "no",
+    "type": "word",
+    "start": 3.76,
+    "end": 3.84
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 3.96,
+    "end": 4.24
+   },
+   {
+    "text": "allí!",
+    "type": "word",
+    "start": 4.36,
+    "end": 4.72
+   },
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 5.2,
+    "end": 5.28
+   },
+   {
+    "text": "asusté",
+    "type": "word",
+    "start": 5.36,
+    "end": 5.76
+   },
+   {
+    "text": "mucho.",
+    "type": "word",
+    "start": 5.84,
+    "end": 6.52
+   },
+   {
+    "text": "Llovía",
+    "type": "word",
+    "start": 6.72,
+    "end": 7.28
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 7.36,
+    "end": 7.44
+   },
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 7.52,
+    "end": 7.68
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 7.76,
+    "end": 8.08
+   },
+   {
+    "text": "sola.",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.76
+   },
+   {
+    "text": "Pero",
+    "type": "word",
+    "start": 8.96,
+    "end": 9.12
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 9.16,
+    "end": 9.2
+   },
+   {
+    "text": "abuela",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.6
+   },
+   {
+    "text": "siempre",
+    "type": "word",
+    "start": 9.76,
+    "end": 10.16
+   },
+   {
+    "text": "decía:",
+    "type": "word",
+    "start": 10.28,
+    "end": 10.84
+   },
+   {
+    "text": "Con",
+    "type": "word",
+    "start": 11.04,
+    "end": 11.2
+   },
+   {
+    "text": "calma,",
+    "type": "word",
+    "start": 11.28,
+    "end": 12
+   },
+   {
+    "text": "todo",
+    "type": "word",
+    "start": 12.2,
+    "end": 12.4
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 12.48,
+    "end": 12.56
+   },
+   {
+    "text": "más",
+    "type": "word",
+    "start": 12.64,
+    "end": 12.8
+   },
+   {
+    "text": "fácil.",
+    "type": "word",
+    "start": 12.88,
+    "end": 13.52
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/lectura/m04-tequendama-4.mp3",
+  "text": "Respiré hondo y me calmé. Después de un rato, mientras esperaba cerca del puente, oí un grito:",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 7.28,
+  "transcript": "respire hondo y me calmé después de un rato mientras esperaba cerca del puente oí un grito",
+  "ok": true,
+  "words": [
+   {
+    "text": "Respiré",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.12
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "calmé.",
+    "type": "word",
+    "start": 1.72,
+    "end": 2.16
+   },
+   {
+    "text": "Después",
+    "type": "word",
+    "start": 2.8,
+    "end": 3.12
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 3.16,
+    "end": 3.2
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 3.24,
+    "end": 3.28
+   },
+   {
+    "text": "rato,",
+    "type": "word",
+    "start": 3.36,
+    "end": 3.92
+   },
+   {
+    "text": "mientras",
+    "type": "word",
+    "start": 4,
+    "end": 4.32
+   },
+   {
+    "text": "esperaba",
+    "type": "word",
+    "start": 4.4,
+    "end": 4.8
+   },
+   {
+    "text": "cerca",
+    "type": "word",
+    "start": 4.88,
+    "end": 5.2
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 5.28,
+    "end": 5.36
+   },
+   {
+    "text": "puente,",
+    "type": "word",
+    "start": 5.44,
+    "end": 6.08
+   },
+   {
+    "text": "oí",
+    "type": "word",
+    "start": 6.16,
+    "end": 6.4
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 6.48,
+    "end": 6.56
+   },
+   {
+    "text": "grito:",
+    "type": "word",
+    "start": 6.64,
+    "end": 7.36
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/lectura/m04-tequendama-5.mp3",
+  "text": "¡Valentina! ¿Dónde estás?",
+  "voice": "Esteban (k2zW2H9btgcj48V7NIlc)",
+  "duration_secs": 2.0,
+  "transcript": "Valentina, ¿dónde estás?",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Valentina!",
+    "type": "word",
+    "start": 0,
+    "end": 0.72
+   },
+   {
+    "text": "¿Dónde",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "estás?",
+    "type": "word",
+    "start": 1.36,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/lectura/m04-tequendama-6.mp3",
+  "text": "Era el guía. ¡Toda la clase me buscaba! Aquel día aprendí algo importante: con paciencia y calma, todo es más fácil.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 9.04,
+  "transcript": "Era el guía, toda la clase me buscaba, aquel día aprendí algo importante, con paciencia y calma todo es más fácil.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Era",
+    "type": "word",
+    "start": 0,
+    "end": 0.2
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.32
+   },
+   {
+    "text": "guía.",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.96
+   },
+   {
+    "text": "¡Toda",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.44
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "clase",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.08
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.24
+   },
+   {
+    "text": "buscaba!",
+    "type": "word",
+    "start": 2.36,
+    "end": 2.96
+   },
+   {
+    "text": "Aquel",
+    "type": "word",
+    "start": 3.44,
+    "end": 3.76
+   },
+   {
+    "text": "día",
+    "type": "word",
+    "start": 3.84,
+    "end": 4.16
+   },
+   {
+    "text": "aprendí",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.64
+   },
+   {
+    "text": "algo",
+    "type": "word",
+    "start": 4.76,
+    "end": 4.88
+   },
+   {
+    "text": "importante:",
+    "type": "word",
+    "start": 5.08,
+    "end": 6
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 6.08,
+    "end": 6.16
+   },
+   {
+    "text": "paciencia",
+    "type": "word",
+    "start": 6.24,
+    "end": 6.8
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 6.88,
+    "end": 6.96
+   },
+   {
+    "text": "calma,",
+    "type": "word",
+    "start": 7.04,
+    "end": 7.68
+   },
+   {
+    "text": "todo",
+    "type": "word",
+    "start": 7.84,
+    "end": 8
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 8.08,
+    "end": 8.16
+   },
+   {
+    "text": "más",
+    "type": "word",
+    "start": 8.24,
+    "end": 8.4
+   },
+   {
+    "text": "fácil.",
+    "type": "word",
+    "start": 8.48,
+    "end": 9.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/modelo/m04-405-lucas.mp3",
+  "text": "Era un sábado por la tarde y hacía mucho frío. Yo estaba caminando en el parque con mi perro. De repente, empezó la tormenta y oí un trueno muy fuerte. Mi perro se asustó y yo me resbalé. Me mojé y me di cuenta de que mi teléfono no estaba en mi mochila. Respiré hondo, me calmé y por fin lo encontré.",
+  "voice": "Lucas / Marcos (xzxVrqNhp3tZxFSpR2jv)",
+  "duration_secs": 18.96,
+  "transcript": "Era un sábado por la tarde y hacía mucho frío. Yo estaba caminando en el parque con mi perro. De repente empezó la tormenta y oí un trueno muy fuerte. Mi perro se asustó y yo me resbalé. Me mojé y me di cuenta de que mi teléfono no estaba en mi mochila. Respiré hondo, me calmé y por fin lo encontré.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Era",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.24
+   },
+   {
+    "text": "sábado",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "tarde",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.28
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "hacía",
+    "type": "word",
+    "start": 1.48,
+    "end": 1.92
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 2,
+    "end": 2.24
+   },
+   {
+    "text": "frío.",
+    "type": "word",
+    "start": 2.32,
+    "end": 3.12
+   },
+   {
+    "text": "Yo",
+    "type": "word",
+    "start": 3.16,
+    "end": 3.2
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 3.28,
+    "end": 3.52
+   },
+   {
+    "text": "caminando",
+    "type": "word",
+    "start": 3.6,
+    "end": 3.92
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 3.96,
+    "end": 4
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 4.08,
+    "end": 4.16
+   },
+   {
+    "text": "parque",
+    "type": "word",
+    "start": 4.24,
+    "end": 4.4
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 4.48,
+    "end": 4.56
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 4.64,
+    "end": 4.72
+   },
+   {
+    "text": "perro.",
+    "type": "word",
+    "start": 4.8,
+    "end": 5.44
+   },
+   {
+    "text": "De",
+    "type": "word",
+    "start": 5.48,
+    "end": 5.52
+   },
+   {
+    "text": "repente,",
+    "type": "word",
+    "start": 5.6,
+    "end": 6.293
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 6.347,
+    "end": 6.6
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 6.64,
+    "end": 6.72
+   },
+   {
+    "text": "tormenta",
+    "type": "word",
+    "start": 6.8,
+    "end": 7.28
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 7.36,
+    "end": 7.44
+   },
+   {
+    "text": "oí",
+    "type": "word",
+    "start": 7.48,
+    "end": 7.68
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 7.76,
+    "end": 7.84
+   },
+   {
+    "text": "trueno",
+    "type": "word",
+    "start": 7.88,
+    "end": 8.32
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 8.4,
+    "end": 8.56
+   },
+   {
+    "text": "fuerte.",
+    "type": "word",
+    "start": 8.6,
+    "end": 9.36
+   },
+   {
+    "text": "Mi",
+    "type": "word",
+    "start": 9.44,
+    "end": 9.52
+   },
+   {
+    "text": "perro",
+    "type": "word",
+    "start": 9.6,
+    "end": 9.76
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 9.8,
+    "end": 9.84
+   },
+   {
+    "text": "asustó",
+    "type": "word",
+    "start": 9.92,
+    "end": 10.4
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 10.48,
+    "end": 10.56
+   },
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 10.64,
+    "end": 10.72
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 10.8,
+    "end": 10.88
+   },
+   {
+    "text": "resbalé.",
+    "type": "word",
+    "start": 10.96,
+    "end": 11.76
+   },
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 11.8,
+    "end": 11.84
+   },
+   {
+    "text": "mojé",
+    "type": "word",
+    "start": 11.92,
+    "end": 12.32
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 12.4,
+    "end": 12.44
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 12.48,
+    "end": 12.56
+   },
+   {
+    "text": "di",
+    "type": "word",
+    "start": 12.64,
+    "end": 12.72
+   },
+   {
+    "text": "cuenta",
+    "type": "word",
+    "start": 12.76,
+    "end": 13.04
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 13.08,
+    "end": 13.12
+   },
+   {
+    "text": "que",
+    "type": "word",
+    "start": 13.16,
+    "end": 13.2
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 13.28,
+    "end": 13.36
+   },
+   {
+    "text": "teléfono",
+    "type": "word",
+    "start": 13.44,
+    "end": 13.92
+   },
+   {
+    "text": "no",
+    "type": "word",
+    "start": 14,
+    "end": 14.08
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 14.2,
+    "end": 14.4
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 14.44,
+    "end": 14.48
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 14.56,
+    "end": 14.64
+   },
+   {
+    "text": "mochila.",
+    "type": "word",
+    "start": 14.72,
+    "end": 15.6
+   },
+   {
+    "text": "Respiré",
+    "type": "word",
+    "start": 15.68,
+    "end": 16
+   },
+   {
+    "text": "hondo,",
+    "type": "word",
+    "start": 16.08,
+    "end": 16.72
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 16.8,
+    "end": 16.88
+   },
+   {
+    "text": "calmé",
+    "type": "word",
+    "start": 17,
+    "end": 17.28
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 17.76,
+    "end": 17.84
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 17.92,
+    "end": 18
+   },
+   {
+    "text": "fin",
+    "type": "word",
+    "start": 18.08,
+    "end": 18.24
+   },
+   {
+    "text": "lo",
+    "type": "word",
+    "start": 18.28,
+    "end": 18.32
+   },
+   {
+    "text": "encontré.",
+    "type": "word",
+    "start": 18.36,
+    "end": 19.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/modelo/m04-407-domingo.mp3",
+  "text": "Era un domingo por la mañana. Hacía sol y yo estaba en el parque con mi hermana. Mientras caminábamos cerca del río, de repente empezó a llover. Oímos un trueno muy fuerte y mi hermana se asustó. Yo me resbalé y me mojé. Entonces me di cuenta de algo: ¡olvidé mi paraguas en casa! Respiré hondo y me calmé. Esperamos con paciencia. Por fin, la lluvia terminó y volvimos a casa.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 28.08,
+  "transcript": "Era un domingo por la mañana. Hacía sol y yo estaba en el parque con mi hermana. Mientras caminábamos cerca del río, de repente empezó a llover. Oímos un trueno muy fuerte y mi hermana se asustó. Yo me resbalé y me mojé. Entonces me di cuenta de algo. ¡Olvidé mi paraguas en casa! Respiré hondo y me calmé. Esperamos con paciencia. Por fin, la lluvia terminó y volvimos a casa.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Era",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.32
+   },
+   {
+    "text": "domingo",
+    "type": "word",
+    "start": 0.4,
+    "end": 0.8
+   },
+   {
+    "text": "por",
+    "type": "word",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.12
+   },
+   {
+    "text": "mañana.",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.8
+   },
+   {
+    "text": "Hacía",
+    "type": "word",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "sol",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.8
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 2.96,
+    "end": 3.04
+   },
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 3.12,
+    "end": 3.28
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 3.4,
+    "end": 3.68
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 3.72,
+    "end": 3.76
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 3.8,
+    "end": 3.84
+   },
+   {
+    "text": "parque",
+    "type": "word",
+    "start": 3.92,
+    "end": 4.24
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 4.32,
+    "end": 4.4
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 4.44,
+    "end": 4.48
+   },
+   {
+    "text": "hermana.",
+    "type": "word",
+    "start": 4.56,
+    "end": 5.2
+   },
+   {
+    "text": "Mientras",
+    "type": "word",
+    "start": 5.52,
+    "end": 5.84
+   },
+   {
+    "text": "caminábamos",
+    "type": "word",
+    "start": 5.88,
+    "end": 6.56
+   },
+   {
+    "text": "cerca",
+    "type": "word",
+    "start": 6.68,
+    "end": 6.88
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 6.96,
+    "end": 7.04
+   },
+   {
+    "text": "río,",
+    "type": "word",
+    "start": 7.12,
+    "end": 7.68
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 7.76,
+    "end": 7.84
+   },
+   {
+    "text": "repente",
+    "type": "word",
+    "start": 7.96,
+    "end": 8.48
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 8.64,
+    "end": 9.12
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 9.2,
+    "end": 9.24
+   },
+   {
+    "text": "llover.",
+    "type": "word",
+    "start": 9.28,
+    "end": 9.92
+   },
+   {
+    "text": "Oímos",
+    "type": "word",
+    "start": 10.16,
+    "end": 10.56
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 10.64,
+    "end": 10.72
+   },
+   {
+    "text": "trueno",
+    "type": "word",
+    "start": 10.76,
+    "end": 11.2
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 11.24,
+    "end": 11.52
+   },
+   {
+    "text": "fuerte",
+    "type": "word",
+    "start": 11.6,
+    "end": 12.08
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 12.16,
+    "end": 12.24
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 12.28,
+    "end": 12.32
+   },
+   {
+    "text": "hermana",
+    "type": "word",
+    "start": 12.4,
+    "end": 12.72
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 12.8,
+    "end": 12.88
+   },
+   {
+    "text": "asustó.",
+    "type": "word",
+    "start": 12.96,
+    "end": 13.92
+   },
+   {
+    "text": "Yo",
+    "type": "word",
+    "start": 14,
+    "end": 14.08
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 14.12,
+    "end": 14.16
+   },
+   {
+    "text": "resbalé",
+    "type": "word",
+    "start": 14.24,
+    "end": 14.8
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 14.96,
+    "end": 15
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 15.04,
+    "end": 15.12
+   },
+   {
+    "text": "mojé.",
+    "type": "word",
+    "start": 15.2,
+    "end": 16
+   },
+   {
+    "text": "Entonces",
+    "type": "word",
+    "start": 16.16,
+    "end": 16.64
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 16.68,
+    "end": 16.72
+   },
+   {
+    "text": "di",
+    "type": "word",
+    "start": 16.8,
+    "end": 16.96
+   },
+   {
+    "text": "cuenta",
+    "type": "word",
+    "start": 17.067,
+    "end": 17.28
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 17.36,
+    "end": 17.44
+   },
+   {
+    "text": "algo:",
+    "type": "word",
+    "start": 17.64,
+    "end": 18.24
+   },
+   {
+    "text": "¡olvidé",
+    "type": "word",
+    "start": 18.293,
+    "end": 18.64
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 18.72,
+    "end": 18.8
+   },
+   {
+    "text": "paraguas",
+    "type": "word",
+    "start": 18.88,
+    "end": 19.28
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 19.36,
+    "end": 19.44
+   },
+   {
+    "text": "casa!",
+    "type": "word",
+    "start": 19.52,
+    "end": 20
+   },
+   {
+    "text": "Respiré",
+    "type": "word",
+    "start": 20.56,
+    "end": 21.04
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 21.08,
+    "end": 21.52
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 21.76,
+    "end": 21.84
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 21.92,
+    "end": 22
+   },
+   {
+    "text": "calmé.",
+    "type": "word",
+    "start": 22.12,
+    "end": 22.48
+   },
+   {
+    "text": "Esperamos",
+    "type": "word",
+    "start": 22.96,
+    "end": 23.52
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 23.6,
+    "end": 23.68
+   },
+   {
+    "text": "paciencia.",
+    "type": "word",
+    "start": 23.76,
+    "end": 24.4
+   },
+   {
+    "text": "Por",
+    "type": "word",
+    "start": 24.8,
+    "end": 24.96
+   },
+   {
+    "text": "fin,",
+    "type": "word",
+    "start": 25.12,
+    "end": 25.52
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 25.6,
+    "end": 25.68
+   },
+   {
+    "text": "lluvia",
+    "type": "word",
+    "start": 25.76,
+    "end": 26
+   },
+   {
+    "text": "terminó",
+    "type": "word",
+    "start": 26.08,
+    "end": 26.56
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 26.72,
+    "end": 26.8
+   },
+   {
+    "text": "volvimos",
+    "type": "word",
+    "start": 26.88,
+    "end": 27.36
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 27.4,
+    "end": 27.44
+   },
+   {
+    "text": "casa.",
+    "type": "word",
+    "start": 27.52,
+    "end": 28.16
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/modelo/m04-407-frase-1.mp3",
+  "text": "Era un sábado y hacía frío.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 2.4,
+  "transcript": "Era un sábado y hacía frío.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Era",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.48
+   },
+   {
+    "text": "sábado",
+    "type": "word",
+    "start": 0.52,
+    "end": 1.04
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "hacía",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.6
+   },
+   {
+    "text": "frío.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.48
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/modelo/m04-407-frase-2.mp3",
+  "text": "Yo estaba caminando en el parque.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 2.16,
+  "transcript": "Yo estaba caminando en el parque.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Yo",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "estaba",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.64
+   },
+   {
+    "text": "caminando",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.2
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.28
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "parque.",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.24
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/modelo/m04-407-frase-3.mp3",
+  "text": "De repente, empezó la tormenta.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 2.56,
+  "transcript": "De repente empezó la tormenta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "De",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "repente,",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.96
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.52
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "tormenta.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.64
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/modelo/m04-407-frase-4.mp3",
+  "text": "Respiré hondo y me calmé.",
+  "voice": "Valentina (kd5kUGaa17tlaf9G7ZXj)",
+  "duration_secs": 2.32,
+  "transcript": "Respiré hondo y me calmé.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Respiré",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 0.56,
+    "end": 1.04
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "calmé.",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-cansada.mp3",
+  "text": "cansada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "cansada",
+  "ok": true,
+  "words": [
+   {
+    "text": "cansada",
+    "type": "word",
+    "start": 0,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-el-llegaba.mp3",
+  "text": "él llegaba",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "El Jejava.",
+  "ok": true,
+  "words": [
+   {
+    "text": "él",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "llegaba",
+    "type": "word",
+    "start": 0.28,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-el-llego.mp3",
+  "text": "él llegó",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.04,
+  "transcript": "él llegó.",
+  "ok": true,
+  "words": [
+   {
+    "text": "él",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "llegó",
+    "type": "word",
+    "start": 0.4,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-ella-hablaba.mp3",
+  "text": "ella hablaba",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.28,
+  "transcript": "Ella hablaba.",
+  "ok": true,
+  "words": [
+   {
+    "text": "ella",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "hablaba",
+    "type": "word",
+    "start": 0.6,
+    "end": 1.36
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-ella-hablo.mp3",
+  "text": "ella habló",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.2,
+  "transcript": "ella habló.",
+  "ok": true,
+  "words": [
+   {
+    "text": "ella",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "habló",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-la-tarde.mp3",
+  "text": "la tarde",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.88,
+  "transcript": "la tarde.",
+  "ok": true,
+  "words": [
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "tarde",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-mojado.mp3",
+  "text": "mojado",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.88,
+  "transcript": "mojado.",
+  "ok": true,
+  "words": [
+   {
+    "text": "mojado",
+    "type": "word",
+    "start": 0,
+    "end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-nada.mp3",
+  "text": "nada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.88,
+  "transcript": "nada.",
+  "ok": true,
+  "words": [
+   {
+    "text": "nada",
+    "type": "word",
+    "start": 0,
+    "end": 0.88
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-nublado.mp3",
+  "text": "nublado",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.88,
+  "transcript": "nublado.",
+  "ok": true,
+  "words": [
+   {
+    "text": "nublado",
+    "type": "word",
+    "start": 0,
+    "end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-todo.mp3",
+  "text": "todo",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.72,
+  "transcript": "Todo.",
+  "ok": true,
+  "words": [
+   {
+    "text": "todo",
+    "type": "word",
+    "start": 0,
+    "end": 0.72
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-yo-caminaba.mp3",
+  "text": "yo caminaba",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "Yo caminaba.",
+  "ok": true,
+  "words": [
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "caminaba",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/pron/m04-yo-camine.mp3",
+  "text": "yo caminé",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.04,
+  "transcript": "Yo camine.",
+  "ok": true,
+  "words": [
+   {
+    "text": "yo",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "caminé",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vc/m04-vc-1.mp3",
+  "text": "Me resbalé en el puente y me mojé.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.48,
+  "transcript": "Me resbalé en el puente y me mojé.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "resbalé",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.64
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "puente",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.44
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.64
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 1.68,
+    "end": 1.76
+   },
+   {
+    "text": "mojé.",
+    "type": "word",
+    "start": 1.84,
+    "end": 2.56
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vc/m04-vc-2.mp3",
+  "text": "Sonó el teléfono a las tres.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.16,
+  "transcript": "Sonó el teléfono a las tres.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Sonó",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.4
+   },
+   {
+    "text": "teléfono",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.04
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.2
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 1.32,
+    "end": 1.44
+   },
+   {
+    "text": "tres.",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.24
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vc/m04-vc-3.mp3",
+  "text": "Hay mucha niebla en la montaña.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.08,
+  "transcript": "Hay mucha niebla en la montaña.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Hay",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "mucha",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "niebla",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.12
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.24
+   },
+   {
+    "text": "montaña.",
+    "type": "word",
+    "start": 1.28,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vc/m04-vc-4.mp3",
+  "text": "El niño se asustó con el trueno.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.32,
+  "transcript": "El niño se asustó con el trueno.",
+  "ok": true,
+  "words": [
+   {
+    "text": "El",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "niño",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "asustó",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "trueno.",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vc/m04-vc-5.mp3",
+  "text": "Mi abuela respiró hondo y se calmó.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.72,
+  "transcript": "Mi abuela respiró hondo y se calmó.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Mi",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "abuela",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "respiró",
+    "type": "word",
+    "start": 0.68,
+    "end": 1.04
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.6
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.08
+   },
+   {
+    "text": "calmó.",
+    "type": "word",
+    "start": 2.2,
+    "end": 2.8
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vc/m04-vc-6.mp3",
+  "text": "Esperamos con paciencia cerca del puente.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.8,
+  "transcript": "Esperamos con paciencia cerca del puente.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Esperamos",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "paciencia",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.44
+   },
+   {
+    "text": "cerca",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.92
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 2,
+    "end": 2.08
+   },
+   {
+    "text": "puente.",
+    "type": "word",
+    "start": 2.16,
+    "end": 2.88
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-asustarse-ej.mp3",
+  "text": "El niño se asustó con el trueno.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.32,
+  "transcript": "El niño se asustó con el trueno.",
+  "ok": true,
+  "words": [
+   {
+    "text": "El",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "niño",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "se",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.72
+   },
+   {
+    "text": "asustó",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.28
+   },
+   {
+    "text": "con",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "trueno.",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-asustarse.mp3",
+  "text": "asustarse",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "asustarse.",
+  "ok": true,
+  "words": [
+   {
+    "text": "asustarse",
+    "type": "word",
+    "start": 0,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-calmarse-ej.mp3",
+  "text": "Respiré hondo y me calmé.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.32,
+  "transcript": "respire hondo y me calmé.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Respiré",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 0.64,
+    "end": 1.12
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "me",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.6
+   },
+   {
+    "text": "calmé.",
+    "type": "word",
+    "start": 1.68,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-calmarse.mp3",
+  "text": "calmarse",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "Calmarse.",
+  "ok": true,
+  "words": [
+   {
+    "text": "calmarse",
+    "type": "word",
+    "start": 0,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-cascada-ej.mp3",
+  "text": "La cascada es muy alta.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.24,
+  "transcript": "La cascada es muy alta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "La",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.8
+   },
+   {
+    "text": "es",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.52
+   },
+   {
+    "text": "alta.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.32
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-cascada.mp3",
+  "text": "la cascada",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.2,
+  "transcript": "La Cascada.",
+  "ok": true,
+  "words": [
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "cascada",
+    "type": "word",
+    "start": 0.24,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-darse-cuenta-ej.mp3",
+  "text": "Me di cuenta de mi error.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.68,
+  "transcript": "Me vi cuenta de mi error.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "di",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.4
+   },
+   {
+    "text": "cuenta",
+    "type": "word",
+    "start": 0.44,
+    "end": 0.8
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 0.84,
+    "end": 0.88
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "error.",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.76
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-darse-cuenta.mp3",
+  "text": "darse cuenta",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.28,
+  "transcript": "Darse cuenta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "darse",
+    "type": "word",
+    "start": 0,
+    "end": 0.4
+   },
+   {
+    "text": "cuenta",
+    "type": "word",
+    "start": 0.48,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-esperar-ej.mp3",
+  "text": "Esperamos a mi hermano en el puente.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.16,
+  "transcript": "Esperamos a mi hermano en el puente.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Esperamos",
+    "type": "word",
+    "start": 0,
+    "end": 0.56
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 0.6,
+    "end": 0.64
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.76
+   },
+   {
+    "text": "hermano",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.2
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.28
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1.36,
+    "end": 1.44
+   },
+   {
+    "text": "puente.",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.24
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-esperar.mp3",
+  "text": "esperar",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.88,
+  "transcript": "Esperar.",
+  "ok": true,
+  "words": [
+   {
+    "text": "esperar",
+    "type": "word",
+    "start": 0,
+    "end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-gritar-ej.mp3",
+  "text": "El guía gritó mi nombre.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.68,
+  "transcript": "El guía gritó mi nombre.",
+  "ok": true,
+  "words": [
+   {
+    "text": "El",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "guía",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.48
+   },
+   {
+    "text": "gritó",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.88
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "nombre.",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.76
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-gritar.mp3",
+  "text": "gritar",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.04,
+  "transcript": "gritar.",
+  "ok": true,
+  "words": [
+   {
+    "text": "gritar",
+    "type": "word",
+    "start": 0,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-lluvia-ej.mp3",
+  "text": "En Bogotá hay lluvia casi todas las tardes.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 3.36,
+  "transcript": "En Bogotá hay lluvia casi todas las tardes.",
+  "ok": true,
+  "words": [
+   {
+    "text": "En",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "Bogotá",
+    "type": "word",
+    "start": 0.2,
+    "end": 0.72
+   },
+   {
+    "text": "hay",
+    "type": "word",
+    "start": 0.88,
+    "end": 1.04
+   },
+   {
+    "text": "lluvia",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.44
+   },
+   {
+    "text": "casi",
+    "type": "word",
+    "start": 1.52,
+    "end": 1.84
+   },
+   {
+    "text": "todas",
+    "type": "word",
+    "start": 2,
+    "end": 2.4
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 2.48,
+    "end": 2.56
+   },
+   {
+    "text": "tardes.",
+    "type": "word",
+    "start": 2.64,
+    "end": 3.36
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-lluvia.mp3",
+  "text": "la lluvia",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "la lluvia.",
+  "ok": true,
+  "words": [
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "lluvia",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-mojarse-ej.mp3",
+  "text": "Nos mojamos en la lluvia.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.0,
+  "transcript": "Nos mojamos en la lluvia.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Nos",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "mojamos",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.88
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.04
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.12
+   },
+   {
+    "text": "lluvia.",
+    "type": "word",
+    "start": 1.2,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-mojarse.mp3",
+  "text": "mojarse",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.96,
+  "transcript": "mojarse.",
+  "ok": true,
+  "words": [
+   {
+    "text": "mojarse",
+    "type": "word",
+    "start": 0,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-niebla-ej.mp3",
+  "text": "Hay mucha niebla en la montaña.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.08,
+  "transcript": "Hay mucha niebla en la montaña.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Hay",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "mucha",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.64
+   },
+   {
+    "text": "niebla",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.04
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.12
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.24
+   },
+   {
+    "text": "montaña.",
+    "type": "word",
+    "start": 1.28,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-niebla.mp3",
+  "text": "la niebla",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "la niebla.",
+  "ok": true,
+  "words": [
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "niebla",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-olvidar-ej.mp3",
+  "text": "Olvidé mi paraguas en casa.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.0,
+  "transcript": "Olvide mi paraguas en casa.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Olvidé",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.56,
+    "end": 0.64
+   },
+   {
+    "text": "paraguas",
+    "type": "word",
+    "start": 0.72,
+    "end": 1.12
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "casa.",
+    "type": "word",
+    "start": 1.36,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-olvidar.mp3",
+  "text": "olvidar",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.04,
+  "transcript": "olvidar.",
+  "ok": true,
+  "words": [
+   {
+    "text": "olvidar",
+    "type": "word",
+    "start": 0,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-paciencia-ej.mp3",
+  "text": "Mi abuela tiene mucha paciencia.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.32,
+  "transcript": "Mi abuela tiene mucha paciencia.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Mi",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "abuela",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.56
+   },
+   {
+    "text": "tiene",
+    "type": "word",
+    "start": 0.64,
+    "end": 0.88
+   },
+   {
+    "text": "mucha",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.36
+   },
+   {
+    "text": "paciencia.",
+    "type": "word",
+    "start": 1.44,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-paciencia.mp3",
+  "text": "la paciencia",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.36,
+  "transcript": "la paciencia.",
+  "ok": true,
+  "words": [
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "paciencia",
+    "type": "word",
+    "start": 0.24,
+    "end": 1.36
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-perderse-ej.mp3",
+  "text": "Me perdí en la ciudad.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.84,
+  "transcript": "me perdí en la ciudad.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "perdí",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 0.68,
+    "end": 0.72
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0.8,
+    "end": 0.88
+   },
+   {
+    "text": "ciudad.",
+    "type": "word",
+    "start": 0.96,
+    "end": 1.84
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-perderse.mp3",
+  "text": "perderse",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.04,
+  "transcript": "perderse.",
+  "ok": true,
+  "words": [
+   {
+    "text": "perderse",
+    "type": "word",
+    "start": 0,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-puente-ej.mp3",
+  "text": "El puente está cerca del río.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.32,
+  "transcript": "El puente está cerca del río.",
+  "ok": true,
+  "words": [
+   {
+    "text": "El",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "puente",
+    "type": "word",
+    "start": 0.28,
+    "end": 0.72
+   },
+   {
+    "text": "está",
+    "type": "word",
+    "start": 0.84,
+    "end": 1.12
+   },
+   {
+    "text": "cerca",
+    "type": "word",
+    "start": 1.24,
+    "end": 1.52
+   },
+   {
+    "text": "del",
+    "type": "word",
+    "start": 1.6,
+    "end": 1.68
+   },
+   {
+    "text": "río.",
+    "type": "word",
+    "start": 1.76,
+    "end": 2.4
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-puente.mp3",
+  "text": "el puente",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.96,
+  "transcript": "el puente.",
+  "ok": true,
+  "words": [
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "puente",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.04
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-relampago-ej.mp3",
+  "text": "Vi un relámpago y oí un trueno.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.56,
+  "transcript": "Vi un relámpago y oí un trueno.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Vi",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.4
+   },
+   {
+    "text": "relámpago",
+    "type": "word",
+    "start": 0.52,
+    "end": 1.2
+   },
+   {
+    "text": "y",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "oí",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.84
+   },
+   {
+    "text": "trueno.",
+    "type": "word",
+    "start": 1.92,
+    "end": 2.64
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-relampago.mp3",
+  "text": "el relámpago",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.28,
+  "transcript": "El relámpago.",
+  "ok": true,
+  "words": [
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "relámpago",
+    "type": "word",
+    "start": 0.24,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-resbalarse-ej.mp3",
+  "text": "Me resbalé en el puente.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.0,
+  "transcript": "me resbalé en el puente.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Me",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "resbalé",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.8
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 0.88,
+    "end": 0.96
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 1,
+    "end": 1.04
+   },
+   {
+    "text": "puente.",
+    "type": "word",
+    "start": 1.12,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-resbalarse.mp3",
+  "text": "resbalarse",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.28,
+  "transcript": "resbalarse.",
+  "ok": true,
+  "words": [
+   {
+    "text": "resbalarse",
+    "type": "word",
+    "start": 0,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-respirar-hondo-ej.mp3",
+  "text": "Siempre respiro hondo antes de un examen.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.8,
+  "transcript": "siempre respiro hondo antes de un examen.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Siempre",
+    "type": "word",
+    "start": 0,
+    "end": 0.48
+   },
+   {
+    "text": "respiro",
+    "type": "word",
+    "start": 0.6,
+    "end": 0.96
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 1,
+    "end": 1.44
+   },
+   {
+    "text": "antes",
+    "type": "word",
+    "start": 1.64,
+    "end": 1.84
+   },
+   {
+    "text": "de",
+    "type": "word",
+    "start": 1.88,
+    "end": 1.92
+   },
+   {
+    "text": "un",
+    "type": "word",
+    "start": 1.96,
+    "end": 2
+   },
+   {
+    "text": "examen.",
+    "type": "word",
+    "start": 2.12,
+    "end": 2.88
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-respirar-hondo.mp3",
+  "text": "respirar hondo",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.68,
+  "transcript": "respirar hondo.",
+  "ok": true,
+  "words": [
+   {
+    "text": "respirar",
+    "type": "word",
+    "start": 0,
+    "end": 0.64
+   },
+   {
+    "text": "hondo",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.68
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-romperse-ej.mp3",
+  "text": "Se rompió mi paraguas.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.84,
+  "transcript": "se rompió mi paraguas.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Se",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "rompió",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "text": "mi",
+    "type": "word",
+    "start": 0.72,
+    "end": 0.8
+   },
+   {
+    "text": "paraguas.",
+    "type": "word",
+    "start": 0.92,
+    "end": 1.92
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-romperse.mp3",
+  "text": "romperse",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.04,
+  "transcript": "romperse.",
+  "ok": true,
+  "words": [
+   {
+    "text": "romperse",
+    "type": "word",
+    "start": 0,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-ruido-ej.mp3",
+  "text": "Hay mucho ruido en la calle.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.0,
+  "transcript": "Hay mucho ruido en la calle.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Hay",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "mucho",
+    "type": "word",
+    "start": 0.32,
+    "end": 0.72
+   },
+   {
+    "text": "ruido",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.04
+   },
+   {
+    "text": "en",
+    "type": "word",
+    "start": 1.08,
+    "end": 1.12
+   },
+   {
+    "text": "la",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.28
+   },
+   {
+    "text": "calle.",
+    "type": "word",
+    "start": 1.36,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-ruido.mp3",
+  "text": "el ruido",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "el ruido",
+  "ok": true,
+  "words": [
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "ruido",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-sonar-ej.mp3",
+  "text": "Sonó el teléfono a las seis.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.92,
+  "transcript": "Sonó el teléfono a las seis.",
+  "ok": true,
+  "words": [
+   {
+    "text": "Sonó",
+    "type": "word",
+    "start": 0,
+    "end": 0.32
+   },
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0.36,
+    "end": 0.4
+   },
+   {
+    "text": "teléfono",
+    "type": "word",
+    "start": 0.48,
+    "end": 0.96
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 1,
+    "end": 1.04
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 1.12,
+    "end": 1.28
+   },
+   {
+    "text": "seis.",
+    "type": "word",
+    "start": 1.36,
+    "end": 2
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-sonar.mp3",
+  "text": "sonar",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.88,
+  "transcript": "SONNAR",
+  "ok": true,
+  "words": [
+   {
+    "text": "sonar",
+    "type": "word",
+    "start": 0,
+    "end": 0.96
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-sorpresa-ej.mp3",
+  "text": "¡Qué sorpresa! Mi abuela está aquí.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.48,
+  "transcript": "¡Qué sorpresa! ¡Mi abuela está aquí!",
+  "ok": true,
+  "words": [
+   {
+    "text": "¡Qué",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "sorpresa!",
+    "type": "word",
+    "start": 0.24,
+    "end": 1.12
+   },
+   {
+    "text": "Mi",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.36
+   },
+   {
+    "text": "abuela",
+    "type": "word",
+    "start": 1.44,
+    "end": 1.68
+   },
+   {
+    "text": "está",
+    "type": "word",
+    "start": 1.76,
+    "end": 1.92
+   },
+   {
+    "text": "aquí.",
+    "type": "word",
+    "start": 2,
+    "end": 2.56
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-sorpresa.mp3",
+  "text": "la sorpresa",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.12,
+  "transcript": "la sorpresa.",
+  "ok": true,
+  "words": [
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "sorpresa",
+    "type": "word",
+    "start": 0.24,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-tormenta-ej.mp3",
+  "text": "La tormenta empezó a las tres.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.08,
+  "transcript": "La tormenta empezó a las tres.",
+  "ok": true,
+  "words": [
+   {
+    "text": "La",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "tormenta",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.72
+   },
+   {
+    "text": "empezó",
+    "type": "word",
+    "start": 0.8,
+    "end": 1.16
+   },
+   {
+    "text": "a",
+    "type": "word",
+    "start": 1.2,
+    "end": 1.24
+   },
+   {
+    "text": "las",
+    "type": "word",
+    "start": 1.28,
+    "end": 1.44
+   },
+   {
+    "text": "tres.",
+    "type": "word",
+    "start": 1.52,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-tormenta.mp3",
+  "text": "la tormenta",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 1.28,
+  "transcript": "la tormenta.",
+  "ok": true,
+  "words": [
+   {
+    "text": "la",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "tormenta",
+    "type": "word",
+    "start": 0.24,
+    "end": 1.12
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-trueno-ej.mp3",
+  "text": "El trueno fue muy fuerte.",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 2.08,
+  "transcript": "El trueno fue muy fuerte.",
+  "ok": true,
+  "words": [
+   {
+    "text": "El",
+    "type": "word",
+    "start": 0,
+    "end": 0.16
+   },
+   {
+    "text": "trueno",
+    "type": "word",
+    "start": 0.24,
+    "end": 0.64
+   },
+   {
+    "text": "fue",
+    "type": "word",
+    "start": 0.693,
+    "end": 0.8
+   },
+   {
+    "text": "muy",
+    "type": "word",
+    "start": 1.04,
+    "end": 1.28
+   },
+   {
+    "text": "fuerte.",
+    "type": "word",
+    "start": 1.36,
+    "end": 2.08
+   }
+  ]
+ },
+ {
+  "file": "s2/audio/vocab/m04-trueno.mp3",
+  "text": "el trueno",
+  "voice": "Nani (ns0NIIHj91pPryigxWWq)",
+  "duration_secs": 0.96,
+  "transcript": "el trueno.",
+  "ok": true,
+  "words": [
+   {
+    "text": "el",
+    "type": "word",
+    "start": 0,
+    "end": 0.24
+   },
+   {
+    "text": "trueno",
+    "type": "word",
+    "start": 0.32,
+    "end": 1.04
+   }
+  ]
+ }
+]
