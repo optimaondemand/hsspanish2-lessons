@@ -2979,149 +2979,10 @@
   "file": "s2/audio/guias/lucas-de58995189.mp3",
   "text": "Scene or event? Signal words: siempre, todos los días, mientras for the scene; de repente, una vez, ayer, por fin for the events. ",
   "voice": "Marcos (xzxVrqNhp3tZxFSpR2jv)",
-  "duration_secs": 10.96,
-  "transcript": "Scene or event? Scene or words? Siempre, todos los días, mientras for the scene. De repente, una vez, ayer, por fin, for the events.",
+  "duration_secs": 11.67,
+  "transcript": "Scene or event? Signal words. Siempre, todos los días, mientras for the scene. De repente, una vez, ayer, por fin, for the events.",
   "ok": true,
-  "words": [
-   {
-    "text": "Scene",
-    "type": "word",
-    "start": 0.242,
-    "end": 0.642
-   },
-   {
-    "text": "or",
-    "type": "word",
-    "start": 0.802,
-    "end": 0.962
-   },
-   {
-    "text": "event?",
-    "type": "word",
-    "start": 1.042,
-    "end": 1.842
-   },
-   {
-    "text": "Signal",
-    "type": "word",
-    "start": 2.162,
-    "end": 2.482
-   },
-   {
-    "text": "words:",
-    "type": "word",
-    "start": 2.562,
-    "end": 3.202
-   },
-   {
-    "text": "siempre,",
-    "type": "word",
-    "start": 3.442,
-    "end": 4.082
-   },
-   {
-    "text": "todos",
-    "type": "word",
-    "start": 4.242,
-    "end": 4.402
-   },
-   {
-    "text": "los",
-    "type": "word",
-    "start": 4.482,
-    "end": 4.562
-   },
-   {
-    "text": "días,",
-    "type": "word",
-    "start": 4.642,
-    "end": 5.202
-   },
-   {
-    "text": "mientras",
-    "type": "word",
-    "start": 5.362,
-    "end": 5.922
-   },
-   {
-    "text": "for",
-    "type": "word",
-    "start": 6.002,
-    "end": 6.082
-   },
-   {
-    "text": "the",
-    "type": "word",
-    "start": 6.162,
-    "end": 6.242
-   },
-   {
-    "text": "scene;",
-    "type": "word",
-    "start": 6.322,
-    "end": 6.842
-   },
-   {
-    "text": "de",
-    "type": "word",
-    "start": 7.042,
-    "end": 7.122
-   },
-   {
-    "text": "repente,",
-    "type": "word",
-    "start": 7.242,
-    "end": 7.802
-   },
-   {
-    "text": "una",
-    "type": "word",
-    "start": 7.922,
-    "end": 8.082
-   },
-   {
-    "text": "vez,",
-    "type": "word",
-    "start": 8.162,
-    "end": 8.562
-   },
-   {
-    "text": "ayer,",
-    "type": "word",
-    "start": 8.722,
-    "end": 9.202
-   },
-   {
-    "text": "por",
-    "type": "word",
-    "start": 9.362,
-    "end": 9.522
-   },
-   {
-    "text": "fin",
-    "type": "word",
-    "start": 9.602,
-    "end": 9.842
-   },
-   {
-    "text": "for",
-    "type": "word",
-    "start": 10.082,
-    "end": 10.162
-   },
-   {
-    "text": "the",
-    "type": "word",
-    "start": 10.202,
-    "end": 10.242
-   },
-   {
-    "text": "events.",
-    "type": "word",
-    "start": 10.322,
-    "end": 11.042
-   }
-  ]
+  "note": "2026-12-28 re-voice after David heard an error by ear. The old take said \"Scene or words\". David approved the new take 2026-12-29."
  },
  {
   "file": "s2/audio/guias/lucas-e7baa74833.mp3",
@@ -9333,17 +9194,10 @@
   "file": "s2/audio/pron/m05-atitlan.mp3",
   "text": "Atitlán",
   "voice": "Cristian (F1SMDtOTbvqlHI6wVNVa)",
-  "duration_secs": 0.88,
-  "transcript": "¡Hapitlang!",
+  "duration_secs": 0.93,
+  "transcript": "¡A titlan!",
   "ok": true,
-  "words": [
-   {
-    "text": "Atitlán",
-    "type": "word",
-    "start": 0,
-    "end": 0.96
-   }
-  ]
+  "note": "2026-12-28 re-voice after David heard an error by ear. Cut from a take of several readings; whisper writes it \"A titlan\". David approved the new take 2026-12-29."
  },
  {
   "file": "s2/audio/pron/m05-quetzal.mp3",
